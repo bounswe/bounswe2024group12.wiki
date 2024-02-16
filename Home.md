@@ -1,4 +1,3 @@
-Welcome to the bounswe2024group12 wiki!
 # Welcome to Group 12's wiki!
 
 ## 🚀 About Project
