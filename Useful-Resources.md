@@ -21,6 +21,12 @@ Resources that might be useful and referred throughout the project.
 
 ***
 
+## The Git Book (Pro Git)
+* This is the official Git book. Could be useful for deeper understanding or reference.
+* [Link of the resource](https://git-scm.com/book/en/v2)
+
+***
+
 ## Conventional Commits
 * A specification for adding human and machine readable meaning to commit messages.
 * We can use this convention when we start making commits to keep them consistent. We won't be using this for a while, it is included for further reference. 
