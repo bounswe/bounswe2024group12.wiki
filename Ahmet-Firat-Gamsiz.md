@@ -1,5 +1,5 @@
 # About Me
-
+<img align="right" src="https://avatars.githubusercontent.com/u/69598652?v=4" width="100" height="100" title="Obviously, this is not me. This is my Github pfp and it is an AI generated David Bowie picture but I like it pretty much.">
 Hello there! I am a junior computer engineering student at Bogazici University. My main interest of domain is machine learning. I am currently working at CoLoRs Lab as research assistant.
 
 # Programming Languages
