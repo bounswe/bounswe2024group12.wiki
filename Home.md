@@ -23,3 +23,4 @@ Information about the project will be added to this section in the forthcoming d
 ## 🔎 Research
 Research topics will be added.
 ## 💬 Communication Plan
+[Communication Plan](./Communication%20Plan)
