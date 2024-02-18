@@ -1,1 +1,1 @@
-[Plan Table](./CommunicationPlan)
+[Plan Table](./Communication Plan)
