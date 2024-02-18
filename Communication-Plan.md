@@ -1,4 +1,4 @@
-# Communication Plan
+# Plan Table
 
 |  | Platform | Purposes | Time | Participants |
 | ------------- | ------------- | ------------- | ------------- |------------- |
