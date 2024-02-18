@@ -9,7 +9,7 @@ Information about the project will be added to this section in the forthcoming d
 * Ahmet Bayir 
 * Ahmet Fırat Gamsız
 * Asya Su Sen
-* Arda Yalcindag
+* [Arda Yalcindag]((./Arda%20Yalcindag))
 * Isıl Su Karakuzu
 * Mehmet Batuhan Cok 
 * Orhan Unuvar
