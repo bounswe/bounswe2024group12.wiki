@@ -1,1 +1,1 @@
-![Communication Plan](./CommunicationPlan)
+[Communication Plan](./CommunicationPlan)
