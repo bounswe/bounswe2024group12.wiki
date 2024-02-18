@@ -1,0 +1,46 @@
+# About Me
+
+Hello there! I am a junior computer engineering student at Bogazici University. My main interest of domain is machine learning. I am currently working at CoLoRs Lab as research assistant.
+
+# Programming Languages
+
+* Python
+* Java
+* C#
+* C / C++
+* Javascript
+* HTML / CSS (_come on, don't boo)_
+
+# Contact
+
+* Mail: ahmet.gamsiz@boun.edu.tr
+* [GitHub](https://github.com/ahmetfirat23)
+* [LinkedIn](https://www.linkedin.com/in/firatgam/)
+
+# Weekly Effort
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Type | Time Taken |
+|------|------|------------|
+| Attending to the group meeting | Meeting | 105 min |
+| Creating research pages and templates for the pages | Wiki | 20 min |
+| Adding useful resources and writing descriptions | Wiki | 30 min |
+| Opening, closing and checking completeness of some issues | Issues | 30 min |
+| Researching repositories, selecting one and writing the report on it | Wiki | 60 min |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Time Taken |
+|------|------|------------|
+| Attending to the group meeting | Meeting | 105 min |
+| task | type | time taken |
+| task | type | time taken |
+
+</details>
