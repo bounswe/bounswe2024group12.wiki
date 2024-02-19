@@ -33,6 +33,6 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 | Setting up the wiki sidebar. | Documentation | 15 min |
 | Exploring and documenting a GitHub repository of interest. | Research | 30 min |
 | Viewing the Git video in the assignment and conducting research on Git. | Research | 180 min |
-| Opening, closing and checking completeness of issues. | Issues | 20 min |
+| Opening, closing and checking completeness of issues. | Issues | 60 min |
 
 </details>
