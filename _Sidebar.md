@@ -1,18 +1,18 @@
 🏠 [Home](https://github.com/bounswe/bounswe2022group6/wiki)
-
+---
 - [Communication Plan](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
 
 🔎 Research
-
+---
 - [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
 
 📝 Meeting Notes
-
+---
 - [Meeting Notes Template]()
 - [Meeting #1 - 16.02.2024]()
 
 🎓 Who We Are
-
+---
 - [Ahmet Bayir]()
 - [Ahmet Fırat Gamsız]()
 - [Asya Su Sen]()
