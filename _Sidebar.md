@@ -21,7 +21,7 @@
 - Mehmet Batuhan Cok
 - [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
 - [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
-- Taha Ensar Kukul
+- [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
 - Yusuf Aygun
 
 📂 Templates
