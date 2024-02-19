@@ -25,6 +25,7 @@ Hello! It's Batuhan. As a computer engineering student at Boğaziçi University,
 | Creating Wiki Page| Documentation|45 min |
 | Setting up a personal page| Documentation|20 min |
 | Learning the Git and GitHub| Research| 90 min |
+| Exploring and documenting a GitHub repository of interest| Research| 60 min |
 
 </details>
 
