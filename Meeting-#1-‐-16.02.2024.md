@@ -3,6 +3,7 @@ Meeting Details
 - 📆 Date: 16.02.2024
 - ⌛ Duration: 20:00 - 21:45
 - 📍 Location/Platform: Google Meet
+- 📝 Note-taker: Isil Su Karakuzu
 
 Participants
 ---
