@@ -13,7 +13,7 @@
 🎓 Who We Are
 ---
 - [Ahmet Bayir]()
-- [Ahmet Fırat Gamsız]()
+- [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
 - [Asya Su Sen]()
 - [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag)
 - [Isıl Su Karakuzu]()
