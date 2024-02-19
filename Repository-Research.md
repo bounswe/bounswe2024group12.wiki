@@ -32,7 +32,8 @@ The Python repository is a part of the larger project known as TheAlgorithms. Th
 ## Python
 ### Manim
 <img align="right" src="https://www.manim.community/logo.png" width="256" height="256">
-The Python repository started as of a personal tool for the Mathematics Youtuber 3blue1brown. He wanted to create beautiful visuals using Python to make teaching math easier. Afterwards people kept on asking for his tools so he published them. Right now the Manim community is functioning without 3blue1brown and is being used in many mathemathics videos.
+The Python repository started as of a personal tool for the Mathematics Youtuber 3blue1brown. He wanted to create beautiful visuals using Python to make teaching math easier. Afterwards people kept on asking for his tools so he published them. Right now the Manim community is functioning without 3blue1brown and is being used in many mathematics videos.
+
 ### Why?
 * This repo became so easy to use and so popular that most of the quality math videos create their visuals using Manim
 * This is an example of how little projects can create a community around them. Manim is a community maintained Python library for creating mathematical animations.
