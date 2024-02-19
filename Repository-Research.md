@@ -128,7 +128,7 @@ The term "awesome" in the context of GitHub repositories typically refers to cur
 
 <a href="https://github.com/sindresorhus/awesome/tree/main">Page link for main awesome repository</a><br><br>
 
-##Example Repositories
+## Example Repositories
 <a href="https://github.com/vinta/awesome-python">Page link for Python awesome repository</a><br><br>
 <a href="https://github.com/RyanNielson/awesome-unity">Page link for Unity awesome repository</a><br><br>
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
