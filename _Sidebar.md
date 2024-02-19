@@ -1,4 +1,4 @@
-🏠 [Home](https://github.com/bounswe/bounswe2022group6/wiki)
+🏠 [Home](https://github.com/bounswe/bounswe2024group12/wiki)
 ---
 - [Communication Plan](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
 
