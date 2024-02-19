@@ -6,7 +6,7 @@
 
 - [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
 
-📋 Meeting Notes
+📝 Meeting Notes
 
 - [Meeting Notes Template]()
 - [Meeting #1 - 16.02.2024]()
