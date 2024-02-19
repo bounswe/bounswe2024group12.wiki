@@ -6,16 +6,16 @@ Meeting Details
 
 Participants
 ---
-- [ ] Ahmet Bayir
-- [ ] Ahmet Fırat Gamsız
-- [ ] Arda Yalcindag
-- [ ] Asya Su Sen
-- [ ] Mehmet Batuhan Cok
-- [ ] Isil Su Karakuzu
-- [ ] Orhan Unuvar
-- [ ] Soner Kuyar
-- [ ] Taha Ensar Kukul
-- [ ] Yusuf Aygun
+- ✅ Ahmet Bayir
+- ✅ Ahmet Fırat Gamsız
+- ✅ Arda Yalcindag
+- ✅ Asya Su Sen
+- ✅ Mehmet Batuhan Cok
+- ✅ Isil Su Karakuzu
+- ✅ Orhan Unuvar
+- ✅ Soner Kuyar
+- ✅ Taha Ensar Kukul
+- ✅ Yusuf Aygun
 
 Objectives
 ---
@@ -24,6 +24,8 @@ Objectives
 
 Outcomes
 ---
-| # | Details | Responsible | Due Date |
-| -- | -- | -- | -- |
-| 1 | Explanation | Asignee | Date and Time |
+| # | Details | Responsible | Due Date | Done? |
+| -- | -- | -- | -- | -- |
+| 1 | Explanation 1 | Assignee 1 | Date and time | ✅ |
+| 2 | Explanation 2 | Assignee 2 | Date and time | ✅ |
+| 3 | Explanation 3 | Assignee 3 | Ex: 19.02.2024 at 23.59 | ⬜️ |
