@@ -5,6 +5,7 @@
 🔎 Research
 ---
 - [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
+- [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 
 📝 Meeting Notes
 ---
