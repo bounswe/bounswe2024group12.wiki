@@ -59,3 +59,14 @@ React is a JavaScript library for building user interfaces, and it is particular
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar">Soner Kuyar</a>
 
 ***
+## Home Assistant / Core
+### What?
+<img align="right" src="https://usercontent.one/wp/tech-addict.de/wp-content/uploads/2020/11/Home_Assistant_Logo.svg_.png" width="200" height="200">
+Home Assistant is one of the world's most popular open-source home automation systems. A worldwide DIY enthusiast powers it. You can run it on a dockerized platform and use it to control your home from a computer or a phone. Some parts of it are in different repositories, and this repository is the Home Assistant Core's repository. Home Assistant Core serves as the backbone of the Home Assistant ecosystem. It primarily operates as a server that communicates with smart home devices using various protocols such as Zigbee, Z-Wave, MQTT, Wi-Fi, and others. It aggregates data from these devices and presents them through a user-friendly interface, allowing users to monitor and control their smart home environment from a centralized location.
+
+### Why?
+* It's been maintained for more than 10 years and has nearly 44k closed issues and 2k labels (there is a label for every integration and while most of the labels are these, the remaining ones are very helpful for us to learn more about labeling) 
+* Development for it is very systematic and its documentation for contributing to it is very detailed.
+
+<a href="https://github.com/home-assistant/core">Page link to Home Assistant Core</a><br><br>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul">Taha Ensar Kukul</a>
