@@ -17,7 +17,7 @@ Transformers is an open-source state-of-the-art machine learning library develop
 
 ## Python
 ### What?
-<img align="right" src="https://avatars.githubusercontent.com/u/20487725?s=200&v=4" width="120" height="120">
+<img align="right" src="https://avatars.githubusercontent.com/u/20487725?s=200&v=4" width="130" height="130">
 The Python repository is a part of the larger project known as TheAlgorithms. The overall objective of The Algorithms project is to serve as an open-source resource for learning Data Structures & Algorithms and their implementation in any Programming Language. The community consists of programmers collaborating to build various things, from machine learning to physics. Their primary aim is to work collectively in documenting and modeling algorithms using code. The project includes a wide range of algorithms on various topics and implemented in different programming languages, with the Python repository being just one of many.
 
 ### Why?
@@ -26,6 +26,6 @@ The Python repository is a part of the larger project known as TheAlgorithms. Th
 * Popular with 176k stars and 43.9k forks. Clear labels make issues and pull requests easy to understand.
 
 <a href="https://github.com/TheAlgorithms/Python">Page link for Python repository</a><br><br>
-<a href="google.com">Isil Su Karakuzu</a>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu">Isil Su Karakuzu</a>
 
 ***
