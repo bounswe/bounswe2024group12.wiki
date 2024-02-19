@@ -1,6 +1,6 @@
 This page is all about our favorite repositories. We aim to answer "What is this repository about?" and "Why do you like it?".
 ***
-## Repo name
+## Transformers
 ### What?
 <img align="right" src="https://camo.githubusercontent.com/19694a747faa4c55cbdb1cab99086099c6cf961930712f87ab3469e9bf706a4f/68747470733a2f2f68756767696e67666163652e636f2f64617461736574732f68756767696e67666163652f646f63756d656e746174696f6e2d696d616765732f7261772f6d61696e2f7472616e73666f726d6572732d6c6f676f2d6c696768742e737667" width="200" height="50">
 Transformers is an open-source state-of-the-art machine learning library developed by 🤗HuggingFace. Transformers provides a great number of pre-trained models for developers and scientist to easily train and use. These models can be used in tasks from varying domains including natural language processing, computer vision and audio.
@@ -10,7 +10,7 @@ Transformers is an open-source state-of-the-art machine learning library develop
 * Transformers is an open-source project with an enormous developer community. Currently it has 700 open issues and 13,000 closed ones. We can check these issues and learn interesting details about issuing. Also, there are management lessons to be learned from a repository that is maintained by that many people.
 * Transformers doesn't have a wiki; however, it has very detailed documentation on 🤗HuggingFace website. The website has a great tutorial for the library too.
 
-<a href="https://github.com/huggingface/transformers">Page link for transformers repository</a><br><br>
-<a href="google.com">Ahmet Firat Gamsiz</a>
+<a href="https://github.com/huggingface/transformers">Page link for Transformers repository</a><br><br>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz">Ahmet Firat Gamsiz</a>
 
 ***
