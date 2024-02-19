@@ -24,5 +24,6 @@ Objectives
 
 Outcomes
 ---
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec felis erat, mollis tincidunt tempus quis, lobortis nec est.
-- Curabitur sed ante mi. In sed nunc vel lectus luctus accumsan in a ligula. Morbi vitae vulputate ex. 
+| # | Details | Responsible | Due Date |
+| -- | -- | -- | -- |
+| 1 | Explanation | Asignee | Date and Time |
