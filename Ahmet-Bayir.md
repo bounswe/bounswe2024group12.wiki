@@ -1,6 +1,6 @@
 # About Me
 
-I am Ahmet Bayır and I am interested in making games. I usually developing with Unity Engine, lastly trying to make PC style games.
+I am Ahmet Bayir and I am interested in making games. I usually developing with Unity Engine, lastly trying to make PC style games.
 
 # Programming Languages
 
