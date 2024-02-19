@@ -4,7 +4,7 @@
 Information about the project will be added to this section in the forthcoming days.
 
 ## 💬 Communication Plan
-[Communication Plan](./Communication%20Plan)
+Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan](./Communication%20Plan) page._
 
 ## 🔎 Research
 * [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
