@@ -11,8 +11,8 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 # Contact
 
 * Mail: ounuva@gmail.com
-* [GitHub] (https://github.com/ounuvar)
-* [LinkedIn] (https://www.linkedin.com/in/ounuvar/)
+* [GitHub](https://github.com/ounuvar)
+* [LinkedIn](https://www.linkedin.com/in/ounuvar/)
 
 # Weekly Effort
 
