@@ -22,7 +22,9 @@ I am a junior computer engineering student at Bogazici University. In addition t
 
 | Task | Type | Time Taken |
 |------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| Learning how to create Wiki pages and creating template for personal page template | Documentation | 90 min |
+| Attended to the group meeting | Meeting | 105 min |
+| Learned how to create Wiki pages | Research | 60 min |
+| Created template for personal pages | Documentation | 30 min |
+| Created my own personal page | Documentation | 5 min |
 
 </details>
