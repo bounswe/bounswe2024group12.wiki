@@ -85,3 +85,18 @@ Developer Roadmap is a repository aims to guide both beginner and experienced de
 
 <a href="https://github.com/kamranahmedse/developer-roadmap">Page link for Developer Roadmap repository</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda-Yalcindag">Arda Yalcindag</a>
+
+
+***
+## TensorFlow
+### What?
+<img align="right" src="https://yt3.googleusercontent.com/ytc/AIf8zZQBFDfluTKZU3Midp5ma4M0fRsBaQXolWub6-PKZA=s900-c-k-c0x00ffffff-no-rj" width="200" height="200">
+TensorFlow is developed by Google and it's an open-source machine learning framework that enables developers and researchers to easily build and deploy ML-powered applications. TensorFlow stands out for its flexible ecosystem that supports a wide range of tasks in machine learning, including training deep neural networks for the fields of natural language processing, computer vision, and predictive analytics.
+
+### Why?
+* Even though it was developed by Google, it's open source and it actively welcomes contributions from the community to its ongoing development.
+* With 180k stars and 89k forks, it is an extremely popular repository and ranks as the 6th most forked repository on GitHub.
+* It's well-organized and easy to read, showcasing a clear structure that enhances its usability.
+
+<a href="https://github.com/tensorflow/tensorflow">Page link for TensorFlow</a><br><br>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok">Mehmet Batuhan Cok</a>
