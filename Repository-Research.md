@@ -105,13 +105,13 @@ TensorFlow is developed by Google and it's an open-source machine learning frame
 ## Verilator
 ### What?
 <img align="right" src="https://camo.githubusercontent.com/23462d3fed841dbb5b052cac7feceed144dcb8b4a259f35579ca08f2de140ee8/68747470733a2f2f7777772e76657269706f6f6c2e6f72672f696d672f766572696c61746f725f3235365f3230305f6d696e2e706e67" width="200" height="200">
-Verilator is world's fastest Verilog/SystemVerilog simulator. It accepts Verilog or SystemVerilog files, performs lint code-quality checks, and compiles it into multithreaded C++ or SystemC. It also creates XML so you can front-end your own tools. It is open-source and outperforms many closed-source commercial simulators. It is widely used both in the industry and academia. Notable companies that use it are Intel, AMD, Arm, Tesla, Oracle, NXP, and Western Digital. It is community driven and openly licensed. It is guided by the CHIPS Alliance and Linux Foundation. It is open, and free, as in both speech and beer.
+Verilator is the world's fastest Verilog/SystemVerilog simulator. It accepts Verilog or SystemVerilog files, performs lint code-quality checks, and compiles it into multithreaded C++ or SystemC. It also creates XML so you can front-end your own tools. It is open-source and outperforms many closed-source commercial simulators. It is widely used both in industry and academia. Notable companies that use it include Intel, AMD, Arm, Tesla, Oracle, NXP, and Western Digital. It is community-driven and openly licensed. It is guided by the CHIPS Alliance and the Linux Foundation. It is open and free, as in both speech and beer.
 
 ### Why?
 * I use this tool for my own digital design simulations.
-* At time of writing, it has 2k stars and 499 forks on GitHub. So, it is widely used (for digital design tools standards).
-* It has 2864 closed issues and 284 open issues, so it is actively developed.
-* It has code coverage and regression tests actively running, so it exemplifies good development practices.
+* At time of writing, it has 2k stars and 499 forks on GitHub, indicating it is widely used (for digital design tools standards).
+* It has 2,864 closed issues and 284 open issues, showing it is actively developed.
+* It has code coverage and regression tests actively running, exemplifying good development practices.
 
 <a href="https://github.com/verilator/verilator">Page link for Verilator</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a>
