@@ -3,6 +3,7 @@ Meeting Details
 - 📆 Date: 
 - ⌛ Duration: 
 - 📍 Location/Platform: 
+- 📝 Note-taker:
 
 Participants
 ---
