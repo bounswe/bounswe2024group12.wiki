@@ -43,3 +43,19 @@ The Python repository started as of a personal tool for the Mathematics Youtuber
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a>
 
 ***
+## React
+### What?
+<img align="right" src="https://avatars.githubusercontent.com/u/69631?s=48&v=4" width="130" height="130">
+React is a JavaScript library for building user interfaces, and it is particularly popular for building single-page applications where user interfaces need to be dynamic and responsive. It was developed and is maintained by Facebook, but it is open source, and the community actively contributes to its development.
+
+
+### Why?
+* This repo illustrates practical algorithms, much like built-in functions and library imports. Valuable for learning without intending to replace existing functions.
+* It is ease-to-use and  has well structured folder tree.
+* Popular with 219k stars and 46.2k forks. Clear labels make issues and pull requests easy to understand.
+* Due to its a open source project anyone can contribute and problems can be solved by collaboration in this repository
+
+<a href="https://github.com/facebook/react">Page link for React repository</a><br><br>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar">Soner Kuyar</a>
+
+***
