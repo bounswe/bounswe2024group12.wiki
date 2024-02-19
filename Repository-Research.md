@@ -115,3 +115,16 @@ Verilator is world's fastest Verilog/SystemVerilog simulator. It accepts Verilog
 
 <a href="https://github.com/verilator/verilator">Page link for Verilator</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a>
+
+***
+## Awesome
+### What?
+<img align="right" src="https://yt3.googleusercontent.com/ytc/AIf8zZQBFDfluTKZU3Midp5ma4M0fRsBaQXolWub6-PKZA=s900-c-k-c0x00ffffff-no-rj" width="200" height="200">
+The term "awesome" in the context of GitHub repositories typically refers to curated lists of resources, tools, or information on a particular topic. These repositories are usually maintained by the community and serve as valuable references for developers, researchers, or enthusiasts interested in a specific subject area. This repository contains lots of them.
+
+### Why?
+* It well-categorized and easy to find any repository about any topic 
+
+
+<a href="https://github.com/tensorflow/tensorflow">Page link for main awesome repository</a><br><br>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahme-Bayir">Ahmet Bayir</a>
