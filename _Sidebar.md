@@ -8,7 +8,7 @@
 
 📝 Meeting Notes
 ---
-- [Meeting #1 - 16.02.2024]()
+- [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024)
 
 🎓 Who We Are
 ---
