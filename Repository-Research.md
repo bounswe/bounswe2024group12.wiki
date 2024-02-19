@@ -21,7 +21,7 @@ Transformers is an open-source state-of-the-art machine learning library develop
 The Python repository is a part of the larger project known as TheAlgorithms. The overall objective of The Algorithms project is to serve as an open-source resource for learning Data Structures & Algorithms and their implementation in any Programming Language. The community consists of programmers collaborating to build various things, from machine learning to physics. Their primary aim is to work collectively in documenting and modeling algorithms using code. The project includes a wide range of algorithms on various topics and implemented in different programming languages, with the Python repository being just one of many.
 
 ### Why?
-* This repo illustrates practical algorithms, much like built-in functions and library imports. Valuable for learning without intending to replace existing functions.
+
 * Well-organized project and repository with clear contribution guidelines. While lacking an extensive wiki, you can find details in DIRECTORY.md.
 * Popular with 176k stars and 43.9k forks. Clear labels make issues and pull requests easy to understand.
 
