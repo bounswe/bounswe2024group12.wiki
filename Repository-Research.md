@@ -101,6 +101,7 @@ TensorFlow is developed by Google and it's an open-source machine learning frame
 <a href="https://github.com/tensorflow/tensorflow">Page link for TensorFlow repository</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok">Mehmet Batuhan Cok</a>
 
+***
 ## Verilator
 ### What?
 <img align="right" src="https://camo.githubusercontent.com/23462d3fed841dbb5b052cac7feceed144dcb8b4a259f35579ca08f2de140ee8/68747470733a2f2f7777772e76657269706f6f6c2e6f72672f696d672f766572696c61746f725f3235365f3230305f6d696e2e706e67" width="200" height="200">
