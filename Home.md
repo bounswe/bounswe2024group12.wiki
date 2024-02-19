@@ -7,7 +7,7 @@ Information about the project will be added to this section in the forthcoming d
 [Communication Plan](./Communication%20Plan)
 
 ## 🔎 Research
-Research topics will be added.
+* [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
 
 ## 📝 Meeting Notes
 * Meeting 1 - 17/02/2023
