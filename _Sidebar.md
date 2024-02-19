@@ -12,16 +12,16 @@
 
 🎓 Who We Are
 ---
-- [Ahmet Bayir]()
+- Ahmet Bayir
 - [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
-- [Asya Su Sen]()
+- Asya Su Sen
 - [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag)
-- [Isıl Su Karakuzu]()
-- [Mehmet Batuhan Cok]()
-- [Orhan Unuvar]()
-- [Soner Kuyar]()
-- [Taha Ensar Kukul]()
-- [Yusuf Aygun]()
+- Isıl Su Karakuzu
+- Mehmet Batuhan Cok
+- Orhan Unuvar
+- Soner Kuyar
+- Taha Ensar Kukul
+- Yusuf Aygun
 
 📂 Templates
 ---
