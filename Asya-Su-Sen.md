@@ -29,7 +29,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 | Creating Labels | Documentation | 35 min |
 | Exploring and documenting a GitHub repository of interest | Research | 60 min |
 | Creating a wiki page | Wiki | 45 min |
-| Viewing the Git video in the assignment and conducting research on Git | Research | 90 min |
+| Conducting research on Git | Research | 30 min |
 
 </details>
 
