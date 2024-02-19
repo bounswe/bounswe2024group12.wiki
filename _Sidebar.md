@@ -2,7 +2,7 @@
 
 - [Communication Plan](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
 
-🔬 Research
+🔎 Research
 
 - [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
 
