@@ -1,4 +1,3 @@
-# Repository Research Template
 ## Repo name
 ### What?
 <img align="right" src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_light_color_272x92dp.png" width="200" height="200">
@@ -9,11 +8,3 @@ Sed vitae mauris purus. Pellentesque auctor ipsum quam, ac tempus massa bibendum
 
 <a href="google.com">Page link</a><br><br>
 <a href="google.com">Name of the contributor</a>
-
-***
-
-# Useful Resource Template
-## Name of the resource
-* Short description
-* Why it can be useful
-* <a href="google.com">Link of the resource</a>
