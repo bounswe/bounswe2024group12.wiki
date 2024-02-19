@@ -14,7 +14,7 @@ Information about the project will be added to this section in the forthcoming d
 
 ## 🎓 Who We Are
 * Ahmet Bayir 
-* Ahmet Fırat Gamsız
+* [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
 * Asya Su Sen
 * [Arda Yalcindag](./Arda%20Yalcindag)
 * Isıl Su Karakuzu
