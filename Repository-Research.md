@@ -126,5 +126,5 @@ The term "awesome" in the context of GitHub repositories typically refers to cur
 * It well-categorized and easy to find any repository about any topic 
 
 
-<a href="https://github.com/tensorflow/tensorflow">Page link for main awesome repository</a><br><br>
+<a href="https://github.com/sindresorhus/awesome/tree/main">Page link for main awesome repository</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahme-Bayir">Ahmet Bayir</a>
