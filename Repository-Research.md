@@ -29,8 +29,8 @@ The Python repository is a part of the larger project known as TheAlgorithms. Th
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu">Isil Su Karakuzu</a>
 
 ***
-## Python
-### Manim
+## Manim
+### What?
 <img align="right" src="https://www.manim.community/logo.png" width="256" height="256">
 The Python repository started as of a personal tool for the Mathematics Youtuber 3blue1brown. He wanted to create beautiful visuals using Python to make teaching math easier. Afterwards people kept on asking for his tools so he published them. Right now the Manim community is functioning without 3blue1brown and is being used in many mathematics videos.
 
