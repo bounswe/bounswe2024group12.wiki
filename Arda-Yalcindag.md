@@ -23,9 +23,13 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Task | Type | Time Taken |
 |------|------|------------|
 | Attended to the group meeting | Meeting | 105 min |
-| Learned how to create Wiki pages | Research | 60 min |
-| Created template for personal pages | Documentation | 30 min |
-| Created my own personal page | Documentation | 5 min |
+| Learned how to create Wiki pages | Research | 1 hour |
+| Created template for personal pages in the [Personal Page Template](https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template)| Documentation | 30 min |
+| Created my own personal page in [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda-Yalcindag)| Documentation | 5 min |
 | Watched Git For Ages 4 And Up | Research | 100 min |
+| Discovered some repositories | Research | 1 hour |
+| Documented my research in the [Repository Research Page](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research) | Documentation | 20 min |
+| Learned about how to open and manage issues | Research | 10 min |
+| Opening, closing and checking completeness of issues | Issues | 10 min |
 
 </details>
