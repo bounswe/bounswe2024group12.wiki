@@ -139,7 +139,7 @@ The term "awesome" in the context of GitHub repositories typically refers to cur
 
 ## ChatterBot
 ### What?
-<img align="right" src="https://camo.githubusercontent.com/99afc9690953106a6cf67815f6b797dca208c658e01cc300a5a86b8697649c31/68747470733a2f2f692e696d6775722e636f6d2f623353436d47542e706e67" width="200" height="200">
+<img align="right" src="https://camo.githubusercontent.com/99afc9690953106a6cf67815f6b797dca208c658e01cc300a5a86b8697649c31/68747470733a2f2f692e696d6775722e636f6d2f623353436d47542e706e67" width="300" height="200">
 ChatterBot is an open-source Python library designed for building chatbots. It is a powerful tool for developers seeking to implement chatbot functionality in their applications. Developed by Gunther Cox, this library enables developers to create conversational agents with natural language processing (NLP) capabilities. 
 
 ### Why?
