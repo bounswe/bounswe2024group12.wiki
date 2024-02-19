@@ -33,5 +33,4 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 
 </details>
 
-<details>
 
