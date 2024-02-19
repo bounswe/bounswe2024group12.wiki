@@ -25,3 +25,6 @@ Research topics will be added.
 * Yusuf Aygun
 
 ## 📂 Templates
+* [Personal Page Template](https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template)
+* [Repository Research Template](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research-Template)
+* [Useful Resource Template](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resource-Template)
