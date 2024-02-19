@@ -98,5 +98,5 @@ TensorFlow is developed by Google and it's an open-source machine learning frame
 * With 180k stars and 89k forks, it is an extremely popular repository and ranks as the 6th most forked repository on GitHub.
 * It's well-organized and easy to read, showcasing a clear structure that enhances its usability.
 
-<a href="https://github.com/tensorflow/tensorflow">Page link for TensorFlow</a><br><br>
+<a href="https://github.com/tensorflow/tensorflow">Page link for TensorFlow repository</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok">Mehmet Batuhan Cok</a>
