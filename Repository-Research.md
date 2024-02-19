@@ -70,3 +70,18 @@ Home Assistant is one of the world's most popular open-source home automation sy
 
 <a href="https://github.com/home-assistant/core">Page link to Home Assistant Core</a><br><br>
 <a href="https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul">Taha Ensar Kukul</a>
+
+***
+## Developer Roadmap
+### What?
+<img align="right" src="https://roadmap.sh/images/brand-square.png" width="200" height="200">
+Developer Roadmap is a repository aims to guide both beginner and experienced developers on their learning journey. It has a web page, roadmap.sh, which contains a very wide range of roadmaps both in role based such as frontend, backend, game developing and in skill based such as python, java, react. In addition to the roadmaps, there are also best practices for some topics and there are questions that help developers to test their skills and improve them. All roadmaps are community-driven and interactive which makes them easy to follow and easy to keep track of the progress. The contents of roadmaps include videos, articles, websites, and anything that is helpful for improving a developer's skills.
+
+### Why?
+* It has 267k GitHub stars and 850k registered users which makes it 6th most starred project on GitHub.
+* Since its contents are being driven by the community, the resources are simple, straightforward, and honest, which is a lifesaver for a developer in the current endless pool of information.
+* It is interactive, so it is easy to use and it is very easy to track progress which makes learning much faster and effective.
+* Perfect if you are indecisive about the career path since it provides guides for many different areas for developers.
+
+<a href="https://github.com/kamranahmedse/developer-roadmap">Page link for Developer Roadmap repository</a><br><br>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda-Yalcindag">Arda Yalcindag</a>
