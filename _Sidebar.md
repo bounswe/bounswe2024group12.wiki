@@ -11,7 +11,7 @@
 - [Meeting Notes Template]()
 - [Meeting #1 - 16.02.2024]()
 
-👥 Team Members
+🎓 Who We Are
 
 - [Ahmet Bayir]()
 - [Ahmet Fırat Gamsız]()
