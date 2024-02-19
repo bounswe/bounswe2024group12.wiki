@@ -8,7 +8,6 @@
 
 📝 Meeting Notes
 ---
-- [Meeting Notes Template]()
 - [Meeting #1 - 16.02.2024]()
 
 🎓 Who We Are
@@ -29,3 +28,4 @@
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template)
 - [Repository Research Template](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research-Template)
 - [Useful Resource Template](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resource-Template)
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-Notes-Template)
