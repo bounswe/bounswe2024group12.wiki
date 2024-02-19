@@ -22,7 +22,7 @@
 - [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
 - [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
 - [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
-- [Yusuf Aygun] (https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
+- [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
 
 📂 Templates
 ---
