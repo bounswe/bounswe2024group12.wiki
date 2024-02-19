@@ -26,5 +26,6 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Learned how to create Wiki pages | Research | 60 min |
 | Created template for personal pages | Documentation | 30 min |
 | Created my own personal page | Documentation | 5 min |
+| Watched Git For Ages 4 And Up | Research | 100 min |
 
 </details>
