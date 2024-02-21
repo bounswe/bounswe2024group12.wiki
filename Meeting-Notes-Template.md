@@ -18,15 +18,15 @@ Participants
 - ✅ Taha Ensar Kukul
 - ✅ Yusuf Aygun
 
-Objectives
+Agenda
 ---
 - Morbi vitae vulputate ex. Quisque eu volutpat metus. Pellentesque lobortis tellus et tincidunt lobortis. Aliquam ut porta odio.
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec felis erat, mollis tincidunt tempus quis, lobortis nec est. 
 
-Outcomes
+Action Items
 ---
-| # | Details | Responsible | Due Date | Done? |
+| # | Details | Responsible | Due Date | Issue |
 | -- | -- | -- | -- | -- |
-| 1 | Explanation 1 | Assignee 1 | Date and time | ✅ |
-| 2 | Explanation 2 | Assignee 2 | Date and time | ✅ |
-| 3 | Explanation 3 | Assignee 3 | Ex: 19.02.2024 at 23.59 | ⬜️ |
+| 1 | Explanation 1 | Assignee 1 | Date and time | #<issue-link> |
+| 2 | Explanation 2 | Assignee 2 | Date and time | #<issue-link> |
+| 3 | Explanation 3 | Assignee 3 | Ex: 19.02.2024 at 23.59 | Ex: #28 |
