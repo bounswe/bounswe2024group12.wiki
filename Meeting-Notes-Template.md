@@ -14,9 +14,9 @@ Participants
 - ✅ Mehmet Batuhan Cok
 - ✅ Isil Su Karakuzu
 - ✅ Orhan Unuvar
-- ✅ Soner Kuyar
-- ✅ Taha Ensar Kukul
-- ✅ Yusuf Aygun
+- ⬜️ Soner Kuyar
+- ⬜️ Taha Ensar Kukul
+- ⬜️ Yusuf Aygun
 
 Agenda
 ---
