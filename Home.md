@@ -11,6 +11,7 @@ Communication will take place through a series of online and face-to-face meetin
 * [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 
 ## 📝 Meeting Notes
+* [Meeting #2 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-16.02.2024)
 * [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024)
 
 ## 🎓 Who We Are
