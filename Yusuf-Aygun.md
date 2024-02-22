@@ -25,6 +25,8 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Attending to the group meeting | Meeting | 105 min |
 | Learning the Git and GitHub | Research | 100 min |
 | Setting up a personal page | Documentation | 30 min |
+| Researching and reporting about a repository | Research | 90 min |
+
 
 
 </details>
