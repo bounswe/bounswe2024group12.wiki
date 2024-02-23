@@ -34,7 +34,7 @@ Action Items
 | 1 | Adjust meeting template titles per lecture feedback. | Isil Su Karakuzu | 23.02.2024 at 23.59 | #47 |
 | 2 | Refining [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024) notes with updated titles and added issues based on the new template and lecture feedback. | Taha Ensar Kukul | 23.02.2024 at 23.59 | #48 |
 | 3 | Adding Meeting 2 notes to wiki. | Isil Su Karakuzu | 23.02.2024 at 23.59 | #49 |
-| 4 | Adapting weekly effort table on personal page according to lecture feedback. | Arda Yalcindag | 23.02.2024 at 23.59 |  |
+| 4 | Adapting weekly effort table on personal page according to lecture feedback. | Arda Yalcindag | 23.02.2024 at 23.59 | #52 |
 | 5 | Restricting and categorizing types for consistency in the weekly effort table on personal page. | Asya Su Sen | 23.02.2024 at 23.59 |  |
 | 6 | Updating personal weekly effort tables with the latest changes. | Everyone | 24.02.2024 at 23.59 |  |
 | 7 | Creating a temporary issue template in the wiki until we transfer the templates to the repository. | Ahmet First Gamsiz | 24.02.2024 at 23.59 |  |
