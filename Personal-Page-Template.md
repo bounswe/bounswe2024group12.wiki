@@ -20,11 +20,12 @@ Brief personal information and experiences.
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| task | type | time taken |
-| task | type | time taken |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 105 min |
+| task | type | estimated time | time taken |
+| task | type | estimated time | time taken |
+
 
 </details>
 
@@ -32,10 +33,10 @@ Brief personal information and experiences.
 <summary>Week 2</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| task | type | time taken |
-| task | type | time taken |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 105 min |
+| task | type | estimated time | time taken |
+| task | type | estimated time | time taken |
 
 </details>
