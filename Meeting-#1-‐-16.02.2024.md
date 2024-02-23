@@ -28,19 +28,19 @@ Objectives
 
 Outcomes
 ---
-| # | Details | Responsible | Due Date | Done? |
+| # | Details | Responsible | Due Date | Issue |
 | -- | -- | -- | -- | -- |
 | 1 | Establishing a Discord server for communication. | Isil Su Karakuzu | 16.02.2024 at 23.59 | ✅ |
-| 2 | Initiating the Wiki page. | Mehmet Batuhan Cok | 17.02.2024 at 23.59 | ✅ |
-| 3 | Creating a wiki page for our communication plan. | Soner Kuyar | 18.02.2024 at 23.59 | ✅ |
-| 4 | Initiating a README for our repository. | Isil Su Karakuzu | 19.02.2024 at 23.59 | ✅ |
-| 5 | Drafting and improving the Wiki homepage. | Isil Su Karakuzu | 19.02.2024 at 23.59 | ✅ |
+| 2 | Initiating the Wiki page. | Mehmet Batuhan Cok | 17.02.2024 at 23.59 | [#2](../../issues/2) |
+| 3 | Creating a wiki page for our communication plan. | Soner Kuyar | 18.02.2024 at 23.59 | [#17](../../issues/17) |
+| 4 | Initiating a README for our repository. | Isil Su Karakuzu | 19.02.2024 at 23.59 | [#8](../../issues/8) |
+| 5 | Drafting and improving the Wiki homepage. | Isil Su Karakuzu | 19.02.2024 at 23.59 | [#9](../../issues/9) |
 | 6 | Collecting emails from team members and scheduling periodic Google Meet sessions. | Ahmet Bayir | 19.02.2024 at 23.59 | ⬜️ |
 | 7 | Creating issue labels, researching conventions, and sharing the information with the team. | Asya Su Sen | 17.02.2024 at 23.59 | ✅ |
 | 8 | Labeling and opening the discussed issues following the creation of labels. | Orhan Unuvar | 17.02.2024 at 23.59 | ✅ |
-| 9 | Preparing the meeting template and creating the Wiki page for the first meeting. | Isil Su Karakuzu | 19.02.2024 at 23.59 | ✅ |
-| 10 | Creating the research Wiki page and developing templates for useful links and GitHub repository research. | Ahmet Fırat Gamsız | 17.02.2024 at 23.59 | ✅ |
-| 11 | Exploring and documenting a GitHub repository of interest. | Everyone | 19.02.2024 at 23.59 | ✅ |
-| 12 | Viewing the Git video in the assignment or conducting research on Git. | Everyone | 19.02.2024 at 23.59 | ⬜️ |
-| 13 | Creating a template for personal pages. | Arda Yalcindag | 18.02.2024 at 23.59 | ✅ |
-| 14 | Setting up personal pages. | Everyone | 19.02.2024 at 23.59 | ✅ |
+| 9 | Preparing the meeting template and creating the Wiki page for the first meeting. | Isil Su Karakuzu | 19.02.2024 at 23.59 | [#11](../../issues/11) |
+| 10 | Creating the research Wiki page and developing templates for useful links and GitHub repository research. | Ahmet Fırat Gamsız | 17.02.2024 at 23.59 | [#5](../../issues/5) |
+| 11 | Exploring and documenting a GitHub repository of interest. | Everyone | 19.02.2024 at 23.59 | [#1](../../issues/1) |
+| 12 | Viewing the Git video in the assignment or conducting research on Git. | Everyone | 19.02.2024 at 23.59 | [#10](../../issues/10) |
+| 13 | Creating a template for personal pages. | Arda Yalcindag | 18.02.2024 at 23.59 | [#13](../../issues/13) |
+| 14 | Setting up personal pages. | Everyone | 19.02.2024 at 23.59 | [#17](../../issues/17) |
