@@ -39,6 +39,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 |------|------|----------------|------------|
 | Attending to the group meeting | Meeting | 60 min | 90 min |
 | Off-meeting discussion with team members on Discord | Discussion | - | 30 min |
+| Reading about the closed and open issues | Issues | 15 min | 15 min |
 | Leaning about GitHub issue templates | Research | 30 min | 45 min |
 | Leaning about GitHub Projects | Research | 30 min | 45 min |
 
