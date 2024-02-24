@@ -23,8 +23,12 @@ Brief personal information and experiences.
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending to the group meeting | Meeting | 1 hour | 105 min |
-| task | type | estimated time | time taken |
-| task | type | estimated time | time taken |
+| task | Wiki | estimated time | time taken |
+| task | Research | estimated time | time taken |
+| task | Issues | estimated time | time taken |
+| task | Documentation | estimated time | time taken |
+| task | Discussion | estimated time | time taken |
+
 
 
 </details>
