@@ -28,6 +28,7 @@ Brief personal information and experiences.
 | task | Issues | estimated time | time taken |
 | task | Documentation | estimated time | time taken |
 | task | Discussion | estimated time | time taken |
+| task | Organizing | estimated time | time taken |
 
 
 
