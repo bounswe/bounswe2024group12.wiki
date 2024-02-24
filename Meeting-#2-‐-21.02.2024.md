@@ -37,7 +37,7 @@ Action Items
 | 4 | Adapting weekly effort table on personal page according to lecture feedback. | Arda Yalcindag | 23.02.2024 at 23.59 | #52 |
 | 5 | Restricting and categorizing types for consistency in the weekly effort table on personal page. | Asya Su Sen | 23.02.2024 at 23.59 |  |
 | 6 | Updating personal weekly effort tables with the latest changes. | Everyone | 24.02.2024 at 23.59 |  |
-| 7 | Creating a temporary issue template in the wiki until we transfer the templates to the repository. | Ahmet First Gamsiz | 24.02.2024 at 23.59 |  |
+| 7 | Creating a temporary issue template in the wiki until we transfer the templates to the repository. | Ahmet First Gamsiz | 24.02.2024 at 23.59 | #12 |
 | 8 | Researching and working on creating issue templates within the repository code. | Isil Su Karakuzu | 27.02.2024 at 23.59 | #50 |
 | 9 | Researching issue conventions, sharing findings with the team, and adding them to the useful resources page. | Ahmet Bayir | 24.02.2024 at 23.59 |  |
 | 10 | Reviewing the ongoing research and work done on issue templates. | Orhan Unuvar | 24.02.2024 at 23.59 |  |
