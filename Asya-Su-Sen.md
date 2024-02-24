@@ -22,15 +22,25 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| Researching label conventions | Research | 25 min |
-| Creating Labels | Documentation | 35 min |
-| Exploring and documenting a GitHub repository of interest | Research | 60 min |
-| Creating a wiki page | Wiki | 45 min |
-| Conducting research on Git | Research | 30 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Researching label conventions | Research | 30 min | 25 min |
+| Creating Labels | Documentation | 30 min | 35 min |
+| Exploring and documenting a GitHub repository of interest | Research | 60 min | 60 min |
+| Creating a wiki page | Wiki | 40 min | 45 min |
+| Conducting research on Git | Research | 40 min | 30 min |
 
 </details>
+<summary>Week 2</summary>
+<br>
 
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 90 min |
+| Creating types for weekly efforts | Wiki | 30 min | 20 min |
+| Cleaning wiki pages according to weekly efforts types  | Wiki | 20 min | 20 min |
+| Learning about our templates | Research | 20 min | 20 min |
+
+</details>
 
