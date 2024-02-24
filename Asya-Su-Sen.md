@@ -32,6 +32,8 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 | Conducting research on Git | Research | 40 min | 30 min |
 
 </details>
+
+<details>
 <summary>Week 2</summary>
 <br>
 
