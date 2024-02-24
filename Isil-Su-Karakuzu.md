@@ -23,8 +23,8 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 
 | Task | Type | Time Taken |
 |------|------|------------|
-| Scheduling the initial group meeting. | Communication | NA |
-| Establishing a Discord server for communication. | Communication | 5 min |
+| Scheduling the initial group meeting. | Organizing | NA |
+| Establishing a Discord server for communication. | Organizing | 5 min |
 | Attending to the group meeting. | Meeting | 105 min |
 | Initiating a README for our repository. | Documentation | 15 min |
 | Drafting and improving the Wiki homepage. | Documentation | 15 min |
