@@ -25,7 +25,7 @@ I'm a computer engineer in Bogazici University. I worked as a part-time mobile a
 |------|------|------------|
 | Attending to the group meeting | Meeting | 105 min |
 | Learning the Git | Research | 90 min |
-| Making the "Personal Information" page | Editing | 30 min |
+| Making the "Personal Information" page | Wiki | 30 min |
 | Research for a useful repository | Research | 80 min |
 
 </details>
