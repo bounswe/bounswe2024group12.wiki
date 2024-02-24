@@ -25,7 +25,7 @@ I am Ahmet Bayir and I am interested in making games. I usually developing with 
 | Task | Type | Time Taken |
 |------|------|------------|
 | Attending to the group meeting | Meeting | 105 min |
-| Making the "Personal Information" page | Editing | 30 min |
+| Making the "Personal Information" page | Wiki | 30 min |
 | Research for a useful repository | Research | 80 min |
 | Arranging meeting link | Organizing | 10 min |
 
