@@ -27,7 +27,8 @@ Communication will take place through a series of online and face-to-face meetin
 * [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
 
 ## 📂 Templates
+* [Issue Template](https://github.com/bounswe/bounswe2024group12/wiki/Issue-Template)
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-Notes-Template)
 * [Personal Page Template](https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template)
 * [Repository Research Template](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research-Template)
 * [Useful Resource Template](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resource-Template)
-* [Meeting Notes Template](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-Notes-Template)
