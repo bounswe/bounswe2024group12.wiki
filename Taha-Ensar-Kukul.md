@@ -21,13 +21,23 @@ I'm a computer engineer in Bogazici University. I worked as a part-time mobile a
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| Learning the Git | Research | 90 min |
-| Making the "Personal Information" page | Wiki | 30 min |
-| Research for a useful repository | Research | 80 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Learning the Git | Research | 90 min | 90 min |
+| Making the "Personal Information" page | Wiki | 20 min | 30 min |
+| Research for a useful repository | Research | 60 min | 80 min |
 
 </details>
 
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Linking the issues to the Meeting Notes | Wiki | 10 min | 30 min |
+
+</details>
 
