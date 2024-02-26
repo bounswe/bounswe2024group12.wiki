@@ -23,13 +23,13 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| Creating research pages and templates for the pages | Wiki | 20 min |
-| Adding useful resources and writing descriptions | Wiki | 30 min |
-| Opening, closing and checking completeness of some issues | Issues | 30 min |
-| Researching repositories, selecting one and writing the report on it | Wiki | 60 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Creating research pages and templates for the pages | Wiki | 30 min | 20 min |
+| Adding useful resources and writing descriptions | Wiki | 30 min | 30 min |
+| Opening, closing and checking completeness of some issues | Issues | 15 min | 30 min |
+| Researching repositories, selecting one and writing the report on it | Wiki | 60 min | 60 min |
 
 </details>
 
@@ -37,10 +37,9 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 <summary>Week 2</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| task | type | time taken |
-| task | type | time taken |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Creating issue template | Wiki | 45 min | 30 min |  
 
 </details>
