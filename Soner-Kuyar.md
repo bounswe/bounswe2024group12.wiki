@@ -21,14 +21,14 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| Preparing communication plan page | Documentation | 40 minutes |
-| Opening, closing and checking completeness of issues. | Issues | 20 minutes |
-| Preparing personal page | Documentation | 20 minutes|
-| Research for a repository that I liked| Research | 25 minutes|
-| Adding Researched repository under the Research page| Documentation | 15 minutes|
+| Task | Type | Estimated Time | Time Taken |
+|------|------|------------|------------|
+| Attending to the group meeting | Meeting |60 min| 105 min |
+| Preparing communication plan page | Documentation |30 minutes| 40 minutes |
+| Opening, closing and checking completeness of issues. | Issues |-| 20 minutes |
+| Preparing personal page | Documentation | 20 minutes| 15 minutes|
+| Research for a repository that I liked| Research | 15 minutes| 25 minutes|
+| Adding Researched repository under the Research page| Documentation | 15 minutes|10 minutes| 
 
 </details>
 
@@ -36,8 +36,12 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 <summary>Week 2</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
+| Task | Type | Estimated Time | Time Taken |
+|------|------|------------|------------|
+| Attending to the group meeting | Meeting |60 min| 90 min |
+| Adding estimated task time to the weekly effort | Documentation |30 minutes| 40 minutes |
+| Research for Github's "Projects" feature |Research | 30 minutes| 30 minutes|
+
 
 
 </details>
