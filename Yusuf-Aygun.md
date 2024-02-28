@@ -20,12 +20,12 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 105 min |
-| Learning the Git and GitHub | Research | 100 min |
-| Setting up a personal page | Documentation | 30 min |
-| Researching and reporting about a repository | Research | 90 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Learning the Git and GitHub | Research | 100 min |100 min |
+| Setting up a personal page | Documentation | 15 min |30 min |
+| Researching and reporting about a repository | Research | 60 min | 90 min |
 
 
 
@@ -35,11 +35,11 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 <summary>Week 2</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Attending to the group meeting | Meeting | 100 min |
-| Updating the issue labels | Research | 45 min |
-| Updating my personal page | Documentation | 15 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Updating the issue labels | Documentation | 15 min | 20 min |
+
 
 
 
