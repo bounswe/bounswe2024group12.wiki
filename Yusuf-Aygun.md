@@ -30,3 +30,17 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Time Taken |
+|------|------|------------|
+| Attending to the group meeting | Meeting | 100 min |
+| Updating the issue labels | Research | 45 min |
+| Updating my personal page | Documentation | 15 min |
+
+
+
+</details>
