@@ -43,6 +43,6 @@ Resources that might be useful and referred throughout the project.
 ## Github Issue Templates Style
 * Templates guide users through the process of creating an issue by prompting them with specific fields or questions, reducing ambiguity and ensuring that relevant details are included.
 * We can use specific type of style to creating issues simple
-*[Link of the resource] https://www.youtube.com/watch?v=hNs5Gg_fEEs
+* [Link of the resource] (https://www.youtube.com/watch?v=hNs5Gg_fEEs)
 
 ***
