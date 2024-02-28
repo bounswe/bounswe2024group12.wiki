@@ -30,3 +30,14 @@ I am Ahmet Bayir and I am interested in making games. I usually developing with 
 | Arranging meeting link | Organizing | 10 min |
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Researching issue template | Issues | 45 min | 30 min |  
+
+</details>
