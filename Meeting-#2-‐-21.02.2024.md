@@ -42,5 +42,5 @@ Action Items
 | 9 | Researching issue conventions, sharing findings with the team, and adding them to the useful resources page. | Ahmet Bayir | 24.02.2024 at 23.59 |  |
 | 10 | Reviewing the ongoing research and work done on issue templates. | Orhan Unuvar | 24.02.2024 at 23.59 | ✅ |
 | 11 | Utilizing, testing, and researching GitHub Projects for workflow optimization and deadline tracking. | Soner Kuyar | 25.02.2024 at 23.59 | #54  |
-| 12 | Updating labels with insights from lectures and addressing issues encountered this week. | Yusuf Aygun | 23.02.2024 at 23.59 |  |
+| 12 | Updating labels with insights from lectures and addressing issues encountered this week. | Yusuf Aygun | 23.02.2024 at 23.59 | #51  |
 | 13 | Enhancing the aesthetic of the GitHub repository research page in the wiki. | Isil Su Karakuzu | 23.02.2024 at 23.59 | NA (Deemed unnecessary.) |
