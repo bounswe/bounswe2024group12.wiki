@@ -134,7 +134,7 @@ Home Assistant is one of the world's most popular open-source home automation sy
 
 ## <a href="https://github.com/gunthercox/ChatterBot">ChatterBot</a>
 ### What?
-<img align="right" src="https://camo.githubusercontent.com/99afc9690953106a6cf67815f6b797dca208c658e01cc300a5a86b8697649c31/68747470733a2f2f692e696d6775722e636f6d2f623353436d47542e706e67" width="300" height="200">
+<img align="right" src="https://camo.githubusercontent.com/99afc9690953106a6cf67815f6b797dca208c658e01cc300a5a86b8697649c31/68747470733a2f2f692e696d6775722e636f6d2f623353436d47542e706e67" width="350" height="150">
 ChatterBot is an open-source Python library designed for building chatbots. It is a powerful tool for developers seeking to implement chatbot functionality in their applications. Developed by Gunther Cox, this library enables developers to create conversational agents with natural language processing (NLP) capabilities. 
 
 ### Why?
