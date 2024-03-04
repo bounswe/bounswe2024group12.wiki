@@ -33,3 +33,14 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Opening, closing and checking completeness of issues | Issues | 10 min |
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 90 min |
+| Added "Estimated Time" column to the Weekly Effort section in the [Personal Page Template](https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template) | Wiki | 30 min | 20 min |
+
+</details>
