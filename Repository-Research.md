@@ -35,7 +35,7 @@ Transformers is an open-source state-of-the-art machine learning library develop
 ## <a href="https://github.com/ManimCommunity">Manim</a>
 ### What?
 <img align="right" src="https://www.manim.community/logo.png" width="256" height="256">
-The Python repository started as of a personal tool for the Mathematics Youtuber 3blue1brown. He wanted to create beautiful visuals using Python to make teaching math easier. Afterwards people kept on asking for his tools so he published them. Right now the Manim community is functioning without 3blue1brown and is being used in many mathematics videos.
+This Python repository started as of a personal tool for the Mathematics Youtuber 3blue1brown. He wanted to create beautiful visuals using Python to make teaching math easier. Afterwards people kept on asking for his tools so he published them. Right now the Manim community is functioning without 3blue1brown and is being used in many mathematics videos.
 
 ### Why?
 * This repo became so easy to use and so popular that most of the quality math videos create their visuals using Manim
