@@ -36,3 +36,18 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 | Opening, closing and checking completeness of issues. | Issues | 60 min |
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Time Taken |
+|------|------|------------|
+| Adjusting meeting template titles per lecture feedback. | Organizing | NA |
+| Adding Meeting 2 notes to wiki. | Organizing | 5 min |
+| Updating personal weekly effort tables with the latest changes. | Meeting | 105 min |
+| Attending to the group meeting. | Documentation | 15 min |
+| Researching and working on creating issue templates within the repository code. | Documentation | 15 min |
+| Enhancing the aesthetic of the GitHub repository research page in the wiki. | Documentation | 45 min |
+| Opening, closing and checking completeness of issues. | Documentation | 15 min |
+</details>
