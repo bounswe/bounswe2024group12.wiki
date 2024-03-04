@@ -29,4 +29,4 @@ Action Items
 | -- | -- | -- | -- | -- |
 | 1 | Explanation 1 | Assignee 1 | Date and time | #<issue-link> |
 | 2 | Explanation 2 | Assignee 2 | Date and time | #<issue-link> |
-| 3 | Explanation 3 | Assignee 3 | Ex: 19.02.2024 at 23.59 | Ex: #28 |
+| 3 | Explanation 3 | Assignee 3 | Ex: 19.02.2024 at 23.59 | Ex: [#10](https://github.com/bounswe/bounswe2024group12/issues/10) |
