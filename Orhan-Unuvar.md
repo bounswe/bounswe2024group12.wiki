@@ -22,7 +22,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Attending the group meeting | Meeting | 60 min | 105 min |
 | Creating, discussing, and closing issues | Issues | - | 30 min |
 | Researching GitHub repositories | Research | 60 min | 45 min |
 | Updating labels | Issues | 15 min | 15 min |
@@ -37,7 +37,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting | Meeting | 60 min | 90 min |
+| Attending the group meeting | Meeting | 60 min | 90 min |
 | Off-meeting discussion with team members on Discord | Discussion | - | 30 min |
 | Reading about the closed and open issues | Issues | 15 min | 15 min |
 | Leaning about GitHub issue templates | Research | 30 min | 45 min |
@@ -51,7 +51,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting | Meeting | 60 min | 90 min |
+| Attending the group meeting | Meeting | 60 min | 90 min |
 | Off-meeting discussion with team members on Discord | Discussion | - | 30 min |
 | Working on personal academic project about digital design | Personal | - | 600 min |
 
