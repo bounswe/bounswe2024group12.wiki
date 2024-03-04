@@ -28,6 +28,6 @@ Action Items
 ---
 | # | Details | Responsible | Due Date | Issue |
 | -- | -- | -- | -- | -- |
-| 1 | Explanation 1 | Arda Yalcindag | 03.03.2024 at 23.59 | NA |
-| 2 | Reviewing the repository and wiki page and reporting any deficiencies to the team. | Orhan Unuvar | 03.03.2024 at 23.59 | NA |
-| 3 | Adding Week 3 to the weekly effort tables on the personal page. | Everyone | 05.03.2024 at 23.59 | NA |
+| 1 | Reviewing the personal pages of each team member and personally reporting any deficiencies. | Arda Yalcindag | 03.03.2024 at 23.59 | ✅ |
+| 2 | Reviewing the repository and wiki page and reporting any deficiencies to the team. | Orhan Unuvar | 03.03.2024 at 23.59 | ✅ |
+| 3 | Adding Week 3 to the weekly effort tables on the personal page. | Everyone | 05.03.2024 at 23.59 | ✅ |
