@@ -51,7 +51,7 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting | Meeting | 60 min | 60 min |
+| Attending to the group meeting | Meeting | 60 min | 50 min |
 | Learning about git and github from different resources | Research | 60 min | 60 min |
 
 
