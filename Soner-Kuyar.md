@@ -53,7 +53,7 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 | Task | Type | Estimated Time | Time Taken |
 |------|------|------------|------------|
 | Attending to the group meeting | Meeting |60 min| 40min |
-| Inspecting the Professor's mail about look-ahead preparation | Research |-| 50 minutes |
+| Inspecting the Professor's mail about look-ahead preparation | Research |-| 50 min |
 
 
 
