@@ -53,6 +53,5 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 |------|------|----------------|------------|
 | Attending the group meeting | Meeting | 60 min | 90 min |
 | Off-meeting discussion with team members on Discord | Discussion | - | 30 min |
-| Working on personal academic project about digital design | Personal | - | 600 min |
 
 </details>
