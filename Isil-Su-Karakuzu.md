@@ -21,19 +21,20 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 <summary>Week 1</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Scheduling the initial group meeting. | Organizing | NA |
-| Establishing a Discord server for communication. | Organizing | 5 min |
-| Attending to the group meeting. | Meeting | 105 min |
-| Initiating a README for our repository. | Documentation | 15 min |
-| Drafting and improving the Wiki homepage. | Documentation | 15 min |
-| Preparing the meeting template and creating the Wiki page for the first meeting. | Documentation | 45 min |
-| Setting up a personal page. | Documentation | 15 min |
-| Setting up the wiki sidebar. | Documentation | 15 min |
-| Exploring and documenting a GitHub repository of interest. | Research | 30 min |
-| Viewing the Git video in the assignment and conducting research on Git. | Research | 180 min |
-| Opening, closing and checking completeness of issues. | Issues | 60 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Scheduling the initial group meeting. | Organizing | NA | NA |
+| Establishing a Discord server for communication. | Organizing | NA | 5 min |
+| Attending to the group meeting. | Meeting | 60 min | 105 min |
+| Taking notes for Meeting 1. | Meeting | 60 min | 105 min |
+| Initiating a README for our repository. | Documentation | NA | 15 min |
+| Drafting and improving the Wiki homepage. | Wiki | NA | 15 min |
+| Preparing the meeting template and creating the Wiki page for the first meeting. | Wiki | 60 min | 45 min |
+| Setting up a personal page. | Wiki | NA | 15 min |
+| Setting up the wiki sidebar. | Wiki | NA | 15 min |
+| Exploring and documenting a GitHub repository of interest. | Research | 45 min | 30 min |
+| Viewing the Git video in the assignment and conducting research on Git. | Research | 120 min | 180 min |
+| Opening, closing and checking completeness of issues. | Issues | 30 min | 60 min |
 
 </details>
 
@@ -41,13 +42,28 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 <summary>Week 2</summary>
 <br>
 
-| Task | Type | Time Taken |
-|------|------|------------|
-| Adjusting meeting template titles per lecture feedback. | Organizing | NA |
-| Adding Meeting 2 notes to wiki. | Organizing | 5 min |
-| Updating personal weekly effort tables with the latest changes. | Meeting | 105 min |
-| Attending to the group meeting. | Documentation | 15 min |
-| Researching and working on creating issue templates within the repository code. | Documentation | 15 min |
-| Enhancing the aesthetic of the GitHub repository research page in the wiki. | Documentation | 45 min |
-| Opening, closing and checking completeness of issues. | Documentation | 15 min |
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Adjusting meeting template titles per lecture feedback. | Wiki | NA | 5 min |
+| Adding Meeting 2 notes to wiki. | Wiki | 15 min | 45 min |
+| Updating personal weekly effort tables with the latest changes. | Wiki | 15 min | 15 min |
+| Attending to the group meeting. | Meeting | 60 min | 90 min |
+| Taking notes for Meeting 2. | Meeting | 60 min | 90 min |
+| Researching and working on creating issue templates within the repository code. | Research | 180 min | 30 min |
+| Enhancing the aesthetic of the GitHub repository research page in the wiki. | Wiki | 10 min | 25 min |
+| Opening, closing and checking completeness of issues. | Issues | 20 min | 30 min |
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 60 min | 50 min |
+| Taking notes for Meeting 3. | Meeting | 60 min | 50 min |
+| Adding Meeting 3 notes to wiki. | Wiki | 15 min | 20 min |
+| Updating personal weekly effort tables with the latest changes. | Wiki | 15 min | 30 min |
+| Researching and working on creating issue templates within the repository code. | Research | 180 min | 15 min |
+
 </details>
