@@ -29,3 +29,14 @@ Hello! It's Batuhan. As a computer engineering student at Boğaziçi University,
 
 </details>
 
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Type | Time Taken |
+|------|------|------------|
+| Attending to the group meeting | Meeting | 50 min |
+
+
+</details>
+
