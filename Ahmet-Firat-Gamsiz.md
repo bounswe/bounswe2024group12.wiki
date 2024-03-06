@@ -43,3 +43,13 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Creating issue template | Wiki | 45 min | 30 min |  
 
 </details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 50 min |
+
+</details>
