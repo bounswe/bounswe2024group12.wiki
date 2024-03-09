@@ -11,7 +11,7 @@ If the data is open and linked then it is linked open data. Linked open data inc
 * * Relationship types (eg. parent)
 * * Attributes (eg DoB of person)<br>
 
-Because of their linking LODs form a ginat web of data or a knowledge graph.<br>
+Because of their linking LODs form a giant web of data or a knowledge graph.<br>
 
 ### Four design principles proposed by Tim Berners-Lee:
 1. Use URIs as names for things <br>
