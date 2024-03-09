@@ -67,21 +67,18 @@ users have to provide to enter the app.
 <details>
 <summary><strong>1.2.1 Semantic Browsing</strong></summary>
 
-<details>
-<summary><strong>1.2.1.1 The system shall allow for semantic search and information retrieval.</strong></summary>
-</details>
+1.2.1.1 The system shall allow for semantic search and information retrieval.
+
 
 </details>
 
 <details>
-<summary><strong>1.2.2 User Experience Enhancements</strong></summary>
+<summary><strong>1.2.2. User Experience Enhancements</strong></summary>
 
 <details>
-<summary><strong>1.2.2.1 Display images related to fetched information.</strong></summary>
-</details>
+<summary><strong>1.2.2.1. Display images related to fetched information.</strong></summary>
 
-<details>
-<summary><strong>1.2.2.3 Use widgets to present dates and compute interesting values from fetched data.</strong></summary>
+1.2.2.1.1. The system should be able to display images related to fetched information.
 </details>
 
 </details>
