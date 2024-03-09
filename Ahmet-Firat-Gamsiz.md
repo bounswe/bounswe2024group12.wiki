@@ -53,3 +53,14 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Attending the group meeting | Meeting | 60 min | 50 min |
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 70 min |
+| Researching Wikidata and writing a report | Wiki | 180 min | ? min |  
+</details>
+
