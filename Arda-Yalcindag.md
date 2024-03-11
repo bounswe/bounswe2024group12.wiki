@@ -55,3 +55,14 @@ I am a junior computer engineering student at Bogazici University. In addition t
 
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 1 hour |
+
+
+</details>
