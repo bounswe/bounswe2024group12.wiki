@@ -1,5 +1,9 @@
 (Will finish this page soon)
-# <summary><strong>1. Functional Requirements</strong></summary>
+# Glossary
+* **User:** Users are people who have an account and are authenticated in the platform.
+
+# Requirements
+## <summary><strong>1. Functional Requirements</strong></summary>
 
 
 ### <summary><strong>1.1. User Requirements</strong></summary>
@@ -93,7 +97,7 @@
 
 </details>
 
-# <summary><strong>2. Non-Functional Requirements</strong></summary>
+## <summary><strong>2. Non-Functional Requirements</strong></summary>
 
 
 ### <summary><strong>2.1. Usability</strong></summary>
