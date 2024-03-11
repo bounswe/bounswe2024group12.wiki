@@ -1,5 +1,5 @@
 (Will finish this page soon)
-# Glossary
+# <strong>Glossary</strong>
 * **User:** Users are people who have an account and are authenticated in the platform.
 
 # Requirements
