@@ -55,3 +55,15 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 | Off-meeting discussion with team members on Discord | Discussion | - | 30 min |
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 70 min |
+| Off-meeting discussion with team members on Discord | Discussion | - | 30 min |
+| Doing research about mobile app development | Research | 60 min | 60 min |
+
+</details>
