@@ -10,7 +10,7 @@
 <details>
 <summary><strong>1.1.1. Authentication</strong></summary>
 <details>
-<summary><strong>1.1.1.1. Register</strong></summary>
+<summary>1.1.1.1. Register</summary>
 
 > 1.1.1.1.1 Guests shall enter their name, email address, and passwords to be able to sign up. These are the required pieces of information that users have to provide to enter the app.
 
@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary><strong>1.1.1.2. Login</strong></summary>
+<summary>1.1.1.2. Login</summary>
 
 > 1.1.1.2.1. Users shall provide their username and passwords to be able to log in if they logged out or they are kicked out due to long inactivity.
 
@@ -30,21 +30,21 @@
 <summary><strong>1.1.2. Content Interaction</strong></summary>
 
 <details>
-<summary><strong>1.1.2.1. Creating Short Posts</strong></summary>
+<summary>1.1.2.1. Creating Short Posts</summary>
 
 > 1.1.2.1.1. Users should be able to create short posts.
 
 </details>
 
 <details>
-<summary><strong>1.1.2.2. Bookmarking Contents</strong></summary>
+<summary>1.1.2.2. Bookmarking Contents</summary>
 
 > 1.1.2.2.1. Users should be able to bookmark content.
 
 </details>
 
 <details>
-<summary><strong>1.1.2.3. Liking Contents</strong></summary>
+<summary>1.1.2.3. Liking Contents</summary>
 
 > 1.1.2.3.1. Users should be able to like content.
 
@@ -56,14 +56,14 @@
 <summary><strong>1.1.3. Social Features</strong></summary>
 
 <details>
-<summary><strong>1.1.3.1. View Those Who Posted or Liked Contents</strong></summary>
+<summary>1.1.3.1. View Those Who Posted or Liked Contents</summary>
 
 > 1.1.3.1.1. Users should be able to view those who posted or liked content.
 
 </details>
 
 <details>
-<summary><strong>1.1.3.2. Follow Other Users</strong></summary>
+<summary>1.1.3.2. Follow Other Users</summary>
 
 > 1.1.3.2.1. Users should be able to follow other users.
 
