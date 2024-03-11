@@ -27,7 +27,7 @@ Action Items
 | # | Details | Responsible | Due Date | Issue |
 | -- | -- | -- | -- | -- |
 | 1 | Coming up with a domain idea to work on. | Everyone | 09.03.2024 at 23.59 | ✅ |
-| 2 | Voting to choose the domain that we will move forward with. | Everyone | ✅ |
+| 2 | Voting to choose the domain that we will move forward with. | Everyone | 10.03.2024 at 23.59 | ✅ |
 | 3 | Adding Week 4 to the weekly effort tables on the personal page. | Everyone | 05.03.2024 at 23.59 | ⬜️ |
 | 4 | Researching and reporting on Wikidata and Linked Data. | Ahmet Firat Gamsiz | 12.03.2024 at 23.59 | [#57](https://github.com/bounswe/bounswe2024group12/issues/57) |
 | 5 | Researching and reporting on SPARQL semantic queries and Wikidata API. | Arda Yalcindag | 12.03.2024 at 23.59 | [#60](https://github.com/bounswe/bounswe2024group12/issues/60) |
