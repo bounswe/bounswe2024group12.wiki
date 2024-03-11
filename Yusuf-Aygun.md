@@ -41,8 +41,6 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Updating the issue labels | Documentation | 15 min | 20 min |
 
 
-
-
 </details>
 
 <details>
@@ -53,8 +51,19 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 |------|------|----------------|------------|
 | Attending to the group meeting | Meeting | 60 min | 50 min |
 | Learning about git and github from different resources | Research | 60 min | 60 min |
+| Editing personal page | Documentation | 15 min | 15 min |
 
 
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 60 min |
+| Initializing the requirements page for practice project | Documentation | 60 min | 120 min |
 
 
 </details>
