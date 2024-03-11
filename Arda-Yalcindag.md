@@ -62,7 +62,7 @@ I am a junior computer engineering student at Bogazici University. In addition t
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting | Meeting | 1 hour | 1 hour |
+| Attending to the group meeting | Meeting | 1 hour | 70 min |
 
 
 </details>
