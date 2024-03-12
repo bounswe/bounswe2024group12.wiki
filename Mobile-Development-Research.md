@@ -175,3 +175,7 @@ To improve developer productivity and efficiency, mobile app programmers should 
 ## References
 
 - https://aws.amazon.com/mobile/mobile-application-development/
+
+## Further Reading
+
+- https://www.ibm.com/topics/mobile-application-development
