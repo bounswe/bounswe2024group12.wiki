@@ -46,3 +46,28 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 
 </details>
 
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 50 min |
+
+
+</details>
+
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 70 min |
+| Researching frontend development and writing a report | Wiki | 90 min | 110 min |
+
+
+</details>
+
