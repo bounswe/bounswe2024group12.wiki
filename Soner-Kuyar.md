@@ -59,3 +59,16 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 
 
 </details>
+
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 70 min |
+| Off-meeting discussion with team members on Discord | Discussion | - | 20 min |
+| Doing research about Web app development | Research | 30 min | 30 min |
+
+</details>
