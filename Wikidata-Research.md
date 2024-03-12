@@ -39,6 +39,21 @@ Links to other URIs makes data interconnected and enables us to find different t
 * Data on wikidata is licensed [CC0](https://creativecommons.org/public-domain/cc0/), "No rights reserved", for public domain.
 
 ***
+# SPARQL
+SPARQL, which stands for SPARQL Protocol and RDF Query Language, is a query language and protocol, proposed by W3C, used to retrieve and manipulate data stored in Resource Description Framework (RDF) format which is a standard model for data interchange on the Web. This specification defines the syntax and semantics of the SPARQL query language for RDF.
+>## RDF
+>RDF, Resource Description Framework, is a directed, labeled graph data format for representing information in the Web. It is a widely used standard for representing information on the web in a machine-readable form. RDF extends the linking structure of the Web to use URIs to name the relationship between things as well as the two ends of the link, which is usually referred to as a “triple”. RDF uses a triple-store model, where data is stored in subject-predicate-object triples.
+
+* Semantic queries involve searching for information based on its meaning or semantics, rather than only relaying on exact matching.
+* RDF is a fundamental technology of the Semantic Web, providing a standardized way to represent and link data.
+* The results of SPARQL queries can be results sets or RDF graphs.
+
+***
+# Wikidata API
+
+
+
+***
 > Links that I researched and used to write this page and might be helpful for further reading: <br>
 https://www.ontotext.com/knowledgehub/fundamentals/linked-data-linked-open-data/ <br>
 https://www.ontotext.com/knowledgehub/fundamentals/what-is-the-semantic-web/ <br>
