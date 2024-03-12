@@ -40,3 +40,16 @@ Hello! It's Batuhan. As a computer engineering student at Boğaziçi University,
 
 </details>
 
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Time Taken |
+|------|------|------------|
+| Attending to the group meeting | Meeting | 70 min |
+| Initializing the requirements page for practice project | Wiki| 30 min |
+
+
+</details>
