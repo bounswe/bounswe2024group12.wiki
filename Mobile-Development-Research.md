@@ -2,6 +2,7 @@
 
 Mobile app development is the process of creating software that run on a mobile device, and a typical mobile app utilizes a network connection to work with remote computing resources. Hence, the mobile development process involves creating installable software bundles (code, binaries, assets, etc.), implementing back-end services such as data access with an application programming interface (API), and testing the application on target devices.
 
+In mobile application development, whether opting for native or hybrid approaches, a key challenge lies in the limited resources of mobile devices compared to desktops or servers. Developers need to adjust goals to create less resource-intensive apps. For resource-intensive tasks, you can connect your app to the cloud using APIs.
 
 ## Platforms
 
@@ -9,6 +10,23 @@ There are two dominant platforms in the modern smartphone market: iOS and Androi
 
 Developing for iOS vs. Android involves using different software development kits (SDKs) and different development toolchain. Developers can build apps for hundreds of millions of devices by targeting both of these platforms.
 
+When choosing a platform for mobile app development, teams often prioritize Android due to its dominant market share (around 70% of smartphones) and fewer restrictions on the Google Play Store. However, iOS appeals with simpler optimization, fewer device variations, and higher user retention. Considerations like target audience, organizational needs, and user behavior based on geography and culture play crucial roles in deciding between Android and iOS development.
+
+### iOS app development
+
+To develop an iPhone app, you'll need a current Mac computer. Download the free Xcode app from the Mac App Store and subscribe to a $99/year Apple Developer account. Only active members can publish apps on the App Store, and for an app to be eligible, it must be signed and published using Xcode. Xcode exclusively runs on macOS, available only on Apple computers. Xcode includes a design interface, code editor, testing tools, and other features designed for iOS-based technologies.
+
+For making iPhone apps, you have two programming languages: **Objective-C** and **Swift**. Objective-C has been around since the 1980s and was the main language for Apple products. It's good for older apps but not as user-friendly as Swift. Swift is the newer language, considered the official one for iOS now. It's similar to Objective-C but simpler, more secure, and easier to learn. If you're starting fresh, go with Swift; if you have old apps, you might stick with Objective-C.
+
+After completing iOS app development, testing is crucial. In Xcode, you can perform automated UI testing, simulating user interactions thoroughly. Despite this, human beta testing is essential to cover all possible user interactions. Apple's TestFlight app allows internal testing with up to 25 team members on 30 devices each. After internal testing, you can release the app to external testers, inviting up to 10,000 users. TestFlight enables A/B testing, providing usage data and allowing users to submit feedback easily.
+
+### Android app development
+
+Android is great for app development. It has a bunch of tools like APIs for cloud integration and works well with various devices. Google Play makes it easy to distribute apps for a $25 fee. Using Java for coding ensures compatibility. Android Studio helps with development, and the platform follows material design principles for a consistent user experience.
+
+Java has long been the main language for Android apps, but Kotlin is gaining popularity since Google officially recognized it in 2017. Kotlin is simpler and more efficient than Java, requiring less code for the same tasks, making it easier for developers to understand. It also helps reduce errors, particularly null reference exceptions, a common problem in Java. Kotlin restricts which objects can point to a null reference, preventing potential app crashes.
+
+You can also use C++ with the Android Native Development Kit (NDK) for powerful apps. Android lets you test on different systems using emulation. Overall, it's a solid ecosystem for making apps for different devices.
 
 ## Alternatives for Building Mobile Apps
 
@@ -175,7 +193,7 @@ To improve developer productivity and efficiency, mobile app programmers should 
 ## References
 
 - https://aws.amazon.com/mobile/mobile-application-development/
-
-## Further Reading
-
 - https://www.ibm.com/topics/mobile-application-development
+- https://www.ibm.com/topics/ios-app-development
+- https://www.ibm.com/topics/android-development
+- https://www.ibm.com/topics/android-app
