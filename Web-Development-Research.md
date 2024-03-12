@@ -125,3 +125,10 @@ UX design focuses on creating intuitive and user-friendly interfaces that enhanc
 - **Information architecture**: Iteratively evaluating the usability of web applications through user testing sessions and feedback analysis.
 
 
+
+## References
+
+- https://developers.google.com/solutions/content-driven/frontend
+- https://cloudinary.com/guides/front-end-development/front-end-development-the-complete-guide
+- https://www.w3schools.com/whatis/whatis_frontenddev.asp
+- https://www.freecodecamp.org/news/front-end-developer-what-is-front-end-development-explained-in-plain-english/
