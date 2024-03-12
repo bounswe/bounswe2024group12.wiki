@@ -63,6 +63,8 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending to the group meeting | Meeting | 1 hour | 70 min |
+| Conducted a research about SPARQL and Wikidata API | Research | 1 hour | 2 hours |
+| Documented my research over SPARQL and Wikidata API on [Wikidata Research](https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research) page | Wiki | 1 hour | 90 min |
 
 
 </details>
