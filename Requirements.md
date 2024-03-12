@@ -5,10 +5,10 @@
 
 
 # Requirements
-## <summary><strong>Functional Requirements</strong></summary>
+## <summary><strong>Functional</strong></summary>
 
 <details>
-<summary><strong>1.1. User Requirements</strong></summary>
+<summary><strong>1.1. User</strong></summary>
 
 * <summary><strong>1.1.1. Authentication</strong></summary>
 
@@ -55,7 +55,7 @@
 
 
 <details>
-<summary><strong>1.2. System Requirements</strong></summary>
+<summary><strong>1.2. System</strong></summary>
 
 * <summary><strong>1.2.1 Semantic Browsing</strong></summary>
 
@@ -71,7 +71,7 @@
 
 
 
-## <summary><strong>Non-Functional Requirements</strong></summary>
+## <summary><strong>Non-Functional</strong></summary>
 
 <details>
 <summary><strong>2.1. Usability</strong></summary>
