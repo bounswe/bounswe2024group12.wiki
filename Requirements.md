@@ -24,7 +24,7 @@
 
   * <summary>1.1.2.1. Creating Short Posts</summary>
 
-    > 1.1.2.1.1. Users shall be able to create short posts.
+    > 1.1.2.1.1. Users shall be able to create short posts and share it with others.
 
   * <summary>1.1.2.2. Bookmarking Contents</summary>
 
@@ -33,7 +33,7 @@
 
   * <summary>1.1.2.3. Liking Contents</summary>
 
-    > 1.1.2.3.1. Users shall be able to like content.
+    > 1.1.2.3.1. Users shall be able to like content of other users.
 
   * <summary>1.1.2.4. Logging Contents </summary>
 
@@ -57,15 +57,25 @@
 <details>
 <summary><strong>1.2. System</strong></summary>
 
-* <summary><strong>1.2.1 Semantic Browsing</strong></summary>
+* <summary><strong>1.2.1 Search</strong></summary>
+  
+  * <summary><strong>1.2.1.1. Semantic Browsing</strong></summary> 
 
-  > 1.2.1.1 The system shall allow for semantic search and information retrieval.
+    > 1.2.1.1.1 The system shall allow for semantic search and information retrieval.
+
+  * <summary><strong>1.2.1.2. Basic Text Search</strong></summary> 
+
+    > 1.2.1.2.1 The system shall allow for basic text search for contents.
 
 * <summary><strong>1.2.2. User Experience Enhancements</strong></summary>
 
-  * <summary><strong>1.2.2.1. Display images related to fetched information.</strong></summary>
+  * <summary><strong>1.2.2.1. Display Images</strong></summary>
 
     > 1.2.2.1.1. The system should be able to display images related to fetched information.
+  
+  * <summary><strong>1.2.2.1. Add Visual Effects</strong></summary>
+
+    > 1.2.2.1.1. The system should be able to show visual effects when necessary for smoother user experience.
 
 </details>
 
