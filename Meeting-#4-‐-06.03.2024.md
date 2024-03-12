@@ -37,4 +37,4 @@ Action Items
 | 9 | Researching and initiating software requirements for our project. | Yusuf Aygun - Mehmet Batuhan Cok | 12.03.2024 at 23.59 | [#56](https://github.com/bounswe/bounswe2024group12/issues/56) |
 | 10 | Initializing a GitHub project for the Deliverable: Software Requirements Specification. | Soner Kuyar | 10.03.2024 at 23.59 | [#58](https://github.com/bounswe/bounswe2024group12/issues/58) |
 | 11 | Initializing ProjectLibre for our team. | Orhan Unuvar | 12.03.2024 at 23.59 | [#63](https://github.com/bounswe/bounswe2024group12/issues/63) |
-| 12 | Adding Meeting 4 notes to Wiki | Isil Su Karakuzu | 12.03.2024 at 23.59 | ✅ |
+| 12 | Adding Meeting 4 notes to Wiki. | Isil Su Karakuzu | 12.03.2024 at 23.59 | ✅ |
