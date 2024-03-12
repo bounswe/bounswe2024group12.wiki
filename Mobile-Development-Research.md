@@ -171,3 +171,7 @@ Regardless of what front-end platform or development methodology is being used, 
 Given the critical importance of back-end services for the success of the mobile application, the developers have several important architectural decisions that they must consider. These decisions include which services should they build themselves and which third party services should they leverage, and then should they run and maintain their own services or should they take advantage of 3rd party services.
 
 To improve developer productivity and efficiency, mobile app programmers should only build their own services if they are highly specific to the domain of the application and embody unique intellectual property. Also, even for the services they build themselves, they should almost always leverage cloud-based services to build and maintain their back-end infrastructure.
+
+## References
+
+- https://aws.amazon.com/mobile/mobile-application-development/
