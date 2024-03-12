@@ -51,6 +51,16 @@ SPARQL, which stands for SPARQL Protocol and RDF Query Language, is a query lang
 ***
 # Wikidata API
 
+Since Wikidata is large and structured, The need of an interface arises which allows developers to interact with, retrieve and edit items and statements on Wikibase instances. Among many other APIs such as REST API, one is the SPARQL API.
+
+## Wikidata SPARQL API
+* This API lets developers to access and manipulate data stored Wikidata.
+* Wikidata provides an SPARQL endpoint including a powerful Web-GUI.
+* * SPARQL Endpoint: https://query.wikidata.org/bigdata/namespace/wdq/sparql?query={SPARQL}
+* Developers can use the Wikidata Query Service to execute SPARQL queries against the Wikidata knowledge base, enabling complex data retrieval and analysis.
+* * SPARQL query service GUI is here: https://query.wikidata.org
+
+The Wikidata API serves as a tool for accessing and utilizing structured data from Wikidata, enabling developers to build innovative applications and services that leverage the wealth of knowledge stored in the Wikidata knowledge base.
 
 
 ***
@@ -63,4 +73,11 @@ https://www.wikidata.org/wiki/Help:Items <br>
 https://www.wikidata.org/wiki/Help:Statements <br>
 https://www.wikidata.org/wiki/Wikidata:Data_access <br>
 https://reasonator.toolforge.org/ <br>
+https://www.w3.org/2001/sw/wiki/SPARQL <br>
+https://www.w3.org/2001/sw/wiki/RDF <br>
+[Querying semantic web data with SPARQL by Marcelo Arenas and Jorge Pérez](https://dl.acm.org/doi/abs/10.1145/1989284.1989312) <br>
+https://agg-shashank.medium.com/an-introduction-to-using-wikidata-apis-a678ee6d2968 <br>
+https://www.wikidata.org/wiki/Wikidata:Data_access#Wikidata_Query_Service <br>
+https://www.wikidata.org/wiki/Wikidata:REST_API <br>
+https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service <br>
 
