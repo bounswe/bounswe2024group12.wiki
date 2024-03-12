@@ -67,3 +67,19 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 | Researching and working on creating issue templates within the repository code. | Research | 180 min | 15 min |
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 60 min | 70 min |
+| Taking notes for Meeting 3. | Meeting | 60 min | 70 min |
+| Adding Meeting 3 notes to wiki. | Wiki | 20 min | 35 min |
+| Updating personal weekly effort tables with the latest changes. | Wiki | 15 min | 15 min |
+| Opening, closing and checking completeness of issues. | Issues | 20 min | 20 min |
+| Coming up with a domain idea and discussing potential options to choose the one we will move forward with. | Discussion | 60 min | 30 min |
+| Researching and reporting on Mobile application development. | Research | 60 min | 60 min |
+
+</details>
