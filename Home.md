@@ -11,7 +11,7 @@ Communication will take place through a series of online and face-to-face meetin
 * [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 * [Wikidata Research](https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research)
 * [Mobile Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-Development-Research)
-* [Web Development](https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research)
+* [Web Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research)
 
 
 ## 📝 Meeting Notes
