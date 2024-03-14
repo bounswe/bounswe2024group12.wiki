@@ -83,3 +83,24 @@ Hello! I'm Isil, a junior computer engineering student at Bogazici University. I
 | Researching and reporting on Mobile application development. | Research | 60 min | 60 min |
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 90 min | 90 min |
+| Taking notes for Meeting 5. | Meeting | 90 min | 90 min |
+| Adding Meeting 5 notes to wiki. | Wiki | 25 min | 35 min |
+| Updating personal weekly effort tables with the latest changes. | Wiki | 15 min | Not finished yet. |
+| Opening, closing and checking completeness of issues. | Issues | 60 min | Not finished yet. |
+| Creating a poll for deciding on the timing for the next meeting on Friday. | Organizing | NA | 5 min |
+| Analyzing the "Game" domain by examining related software systems, documenting observations of their features, specifically noting any missing elements. | Research | 180 min | Not finished yet. |
+| Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Documentation | 180 min | Not finished yet. |
+| Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Documentation | 180 min | Not finished yet. |
+| Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Organizing | NA | 5 min |
+| Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Organizing | NA | 5 min |
+| Drafting a list of questions covering domain search, mockup, requirements, and scenario-derived inquiries. | Documentation | 30 min | Not finished yet. |
+
+</details>
