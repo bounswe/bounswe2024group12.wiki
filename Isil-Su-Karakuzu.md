@@ -1,6 +1,11 @@
 # About Me
 
-Hello! I'm Isil, a junior computer engineering student at Bogazici University. I'm passionate about competitive programming and currently organizing our first ICPC-style competition. I also have 10 months of experience as a Part-Time Software Engineer at Siemens. Nice to meet you!
+Hello! I'm Isil, a junior computer engineering student at Bogazici University. I'm passionate about competitive programming and recently organized Boğaziçi University's first nationwide ICPC-style competition.
+
+- For the latest news about the competition, visit [this link](https://www.linkedin.com/company/bucodecomp/).
+- To check out our awesome landing page that we built, visit [this link](https://www.bucodecomp.com/en).
+
+I also have 10 months of experience as a Part-Time Software Engineer at Siemens. Nice to meet you!
 
 # Programming Languages
 
