@@ -64,3 +64,18 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Researching Wikidata and writing a report | Wiki | 180 min | 160 min |  
 </details>
 
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 90 min | 90 min |
+| Domain analysis for video-games domain and determine functionalities | Research | 120 min | 180 min | 
+| Checking repository and informing people if something wrong or missing | Organizing | 30 min | 30 min |
+| Working on the domain analysis and functionality draft with Isil | Discussion | 120 min | 60 min |
+| Group meeting to finalize main functionalities of the SIB | Meeting | 150 min | 210 min |
+
+
+</details>
+
