@@ -74,7 +74,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Domain analysis for video-games domain and determine functionalities | Research | 120 min | 180 min | 
 | Checking repository and informing people if something wrong or missing | Organizing | 30 min | 30 min |
 | Working on the domain analysis and functionality draft with Isil | Discussion | 120 min | 60 min |
-| Group meeting to finalize main functionalities of the SIB | Meeting | 150 min | 210 min |
+| Group meeting to finalize main functionalities of the SIB | Meeting | 90 min | 150 min |
 
 
 </details>
