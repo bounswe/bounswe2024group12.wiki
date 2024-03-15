@@ -7,7 +7,7 @@
 - [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
 - [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 - [Wikidata Research](https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research)
-- [Mobile Application Development Research](mobile-research)
+- [Mobile Development Research](mobile-research)
 - [Web Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research)
 
 📝 Meeting Notes
