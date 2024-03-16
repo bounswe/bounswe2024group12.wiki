@@ -1,6 +1,6 @@
 ## Persona
 
-***Name***: James Mcgill
+***Name***: James Hamlin
 
 ***Age***: 31
 
