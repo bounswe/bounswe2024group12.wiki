@@ -39,7 +39,7 @@ Action Items
 | 8 | Enhancing and finalizing project requirements within our chosen domain. | Asya Su Sen - Ahmet Firat Gamsiz - Orhan Unuvar | 17.03.2024 at 16.00 |  |
 | 9 | Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Isil Su Karakuzu | 14.03.2024 at 23.59 | ✅ |
 | 10 | Drafting a list of questions covering domain search, mockup, requirements, and scenario-derived inquiries. | Everyone | 17.03.2024 at 16.00 |  |
-| 11 | Reviewing the entire repository and wiki to ensure they meet the criteria for Milestone 1's completion. | Arda Yalcindag | 17.03.2024 at 16.00 |  |
+| 11 | Reviewing the entire repository and wiki to ensure they meet the criteria for Milestone 1's completion. | Arda Yalcindag | 17.03.2024 at 16.00 | [#70](https://github.com/bounswe/bounswe2024group12/issues/70) |
 | 12 | Implementing and verifying the correct usage of Github Projects and ProjectLibre for effective planning, pending TA feedback. | Soner Kuyar - Orhan Unuvar | 17.03.2024 at 16.00 |  |
 
 Additional Notes
