@@ -4,7 +4,7 @@
 
 ***Age***: 31
 
-***Occupation***: A game critic who wants to make his own game and has played many video games to analyze.
+***Occupation***: A game critic who has played many video games and wants to make his own game in the future.
 
 ***Background and Story***: James is a 31 year old man. He graduated from university with a Bachelor's Degree in Business Administration and after working as a white-collar for a few years, he decided to follow his dream of making video games. In order to produce his own games, he first decided to do research and analysis about games. While examining video games, he followed his entrepreneurial instincts and became a content producer about video games on different platforms such as YouTube, Twitch, Reddit and Twitter. His contents gained success and he is now a game-critic followed by many people for his contents related to video games. He still wants to produce his own games in the future but for now, he is analyzing as many video games as he can. Apart from the mentioned platforms, he also uses a website to publish quick reviews after playing games. He also has a large number of followers on this platform and almost once a week he writes a review on this website about the game he played recently.
 
