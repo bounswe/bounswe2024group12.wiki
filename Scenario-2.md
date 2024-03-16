@@ -23,19 +23,11 @@
 
 ## Scenario
 
-* James enters the website and he immediately sees the `login screen`. Then he clicks the `login` button on `[this side of the page]` to enter his profile.
+* James enters the website and he immediately sees the `login screen`. Then he clicks the `login` button on `[this side of the page]` to enter his profile. He enters his email and password. After entering his information, he is directed to the `main page`.
 
-* He enters his email and password. After entering his information, he is directed to the `main page`.
+* He directly clicks to `search button` and enters the name of the game he recently played which is `[name]`. The `game page` appears on his screen with name of the game, a short description, photo of the game at top left and a longer description and information at bottom left of the page. He quickly looks for the stats of the game (overalll rating etc.) from the top-right of the page.
 
-* He directly clicks to `search button` and enters the name of the game he recently played which is `[name]`. 
-
-* The `game page` appears on his screen with name of the game, a short description, photo of the game at top left and a longer description and information at bottom left of the page. 
-
-* He quickly looks for the stats of the game (overalll rating etc.) from the top-right of the page and then he clicks the `review` button to make his review about the game.
-
-* The review page appears after he clicked `review` in `game page`. Then the website asks for a `rating` and a `review` (optional) in order to add the game into his `played games`.
-
-* `[He rates the game by choosing on of the options (?)]` and writes a descriptive and detailed review about the game.
+*  Then he clicks the `review` button to make his review about the game. The `review page` appears and the site asks for a `rating` and a `review` (optional) before adding the game into his `played games`. `[He rates the game by choosing on of the options (?)]` and writes a review about the game.
 
 * Then he decides to make a list that collects all of his reviews in a single place and `[clicks on new list button from (?)]`. The `[page name]` page appears in his screen and he adds games that he reviewed to this list `[by clicking(?)]` and makes the list public for all users because he wants his followers to make use of his reviews.
 
