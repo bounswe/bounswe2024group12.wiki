@@ -26,6 +26,7 @@
 <br>
 
 - [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2)
 
 </details>
 
