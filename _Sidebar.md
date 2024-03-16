@@ -21,6 +21,13 @@
 🚀  Practice Project
 ---
 - [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements)
+<details>
+<summary>Scenarios</summary>
+<br>
+
+- [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)
+
+</details>
 
 🎓 Who We Are
 ---
