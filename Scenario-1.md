@@ -22,7 +22,7 @@
 
 ## Scenario
 
-* He enters the website and the `main page` of the website welcomes him. He directly clicks the `sign up` button on the upper left to create a profile.
+* Paul enters the website and the `main page` of the website welcomes him. He directly clicks the `sign up` button on the upper left to create a profile.
 
 * He enters his username, password, and mail address. After confirming his mail address, he is directed directly to the `profile screen`.
 
