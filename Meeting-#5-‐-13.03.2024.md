@@ -35,7 +35,7 @@ Action Items
 | 4 | Analyzing the "Game" domain by examining related software systems, documenting observations of their features, specifically noting any missing elements. | Isil Su Karakuzu - Ahmet Firat Gamsiz | 15.03.2024 at 14.00 | [#65](https://github.com/bounswe/bounswe2024group12/issues/65) |
 | 5 | Asking TA's the questions discussed in the meeting about deliverables, milestones, and the project in general. | Orhan Unuvar | 13.03.2024 at 23.59 | ✅ |
 | 6 | Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Isil Su Karakuzu - Ahmet Bayir - Taha Ensar Kukul | 17.03.2024 at 16.00 | [#66](https://github.com/bounswe/bounswe2024group12/issues/66) |
-| 7 | Writing and conducting Scenarios & Mockups for our project. | Yusuf Aygun - Arda Yalcindag - Soner Kuyar -  Mehmet Batuhan Cok | 17.03.2024 at 16.00 |  |
+| 7 | Writing and conducting Scenarios & Mockups for our project. | Yusuf Aygun - Arda Yalcindag - Soner Kuyar -  Mehmet Batuhan Cok | 17.03.2024 at 16.00 | [#69](https://github.com/bounswe/bounswe2024group12/issues/69) |
 | 8 | Enhancing and finalizing project requirements within our chosen domain. | Asya Su Sen - Ahmet Firat Gamsiz - Orhan Unuvar | 17.03.2024 at 16.00 |  |
 | 9 | Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Isil Su Karakuzu | 14.03.2024 at 23.59 | ✅ |
 | 10 | Drafting a list of questions covering domain search, mockup, requirements, and scenario-derived inquiries. | Everyone | 17.03.2024 at 16.00 |  |
