@@ -128,6 +128,7 @@ UX design focuses on creating intuitive and user-friendly interfaces that enhanc
 
 ## References
 
+- https://www.freecodecamp.org/news/design-pattern-for-modern-backend-development-and-use-cases/
 - https://developers.google.com/solutions/content-driven/frontend
 - https://cloudinary.com/guides/front-end-development/front-end-development-the-complete-guide
 - https://www.w3schools.com/whatis/whatis_frontenddev.asp
