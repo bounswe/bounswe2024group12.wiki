@@ -31,7 +31,7 @@
 
 * Then he decides to make a list that collects all of his reviews in a single place and `[clicks on new list button from (?)]`. The `[page name]` page appears in his screen and he adds games that he reviewed to this list `[by clicking(?)]` and makes the list public for all users because he wants his followers to make use of his reviews.
 
-* Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `played games` page from his `user page`. In order to see his favorite games, he `[orders (or filters) the games that he played by their rates (?)]` then adds his top-rated games to the list.
+* Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `played games page` from his `user page`. In order to see his favorite games, he `[orders (or filters) the games that he played by their rates (?)]` then adds his top-rated games to the list.
 
 * After achieving his goals of making a review and creating new lists, he decides to `[log out and by clicking the log out button (?)]` he quits from the website.
 
