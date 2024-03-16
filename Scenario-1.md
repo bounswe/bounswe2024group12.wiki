@@ -30,7 +30,7 @@
 
 * He sees a section that includes his `favorite genre` and he directly enters strategy games for it. In this section, the `favorite developer` section also catches his eye and he enters Firaxis for it.
 
-* In the profile screen, He creates two `lists`: one for the games he plays nowadays, which he name "Currently Playing"; and one for the games that he wants to play, called "Games to play". He added Stellaris and Cities:Skylines 2 for the first list.
+* In the profile screen, He creates two `lists`: one for the games he plays nowadays, which he name "Currently Playing"; and one for the games that he wants to play, called "Games to Play". He added Stellaris and Cities:Skylines 2 for the first list.
 
 * While adding Endless Dungeon to the Games to Play list, which he heard about the game from a friend, he noticed he could click the name of the game. After clicking, he is directed to the `page of the game`.
 
