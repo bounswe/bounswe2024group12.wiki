@@ -21,7 +21,7 @@
 | Responsibility Assignment Matrix | Completed | [link to page](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
 | Project Plan | ??? | ??? |
 | Mockups | ??? | ??? |
-| Scenarios | Completed | [link to first scenario](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)|
+| Scenarios | Completed | [link to scenarios page](https://github.com/bounswe/bounswe2024group12/wiki/Scenarios)|
 | Issues | Created when necessary | accessible at repo |
 
 ### 1.3. Decisions and Choices
