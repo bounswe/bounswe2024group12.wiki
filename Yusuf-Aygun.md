@@ -78,8 +78,9 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 |------|------|----------------|------------|
 | Attending to the group meeting. | Meeting | 90 min | 90 min |
 | Reviewing about scenarios of different projects from Github before writing one for our project. | Research | 30 min | 30 min |
-| Creating a scenario for the website and write it into a Wiki page called Scenario 2 | Wiki | 60 min | 90 min |
-| Updating personal weekly effort table with the latest changes. | Wiki | 15 min | 15 min |
+| Creating a scenario and writing it into a Wiki page called Scenario 2 | Wiki | 60 min | 90 min |
+| Updating personal weekly effort table with the latest changes. | Wiki | 20 min | 20 min |
+| Creating another scenario and writing it into a Wiki page called Scenario 4 | Wiki | 90 min | 90 min |
 
 
 </details>
