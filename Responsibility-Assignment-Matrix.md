@@ -4,10 +4,10 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 
 ## Roles
 
-- 🎯 Leader - Who has main responsibility for the test .
+- 🎯 Leader - Who has main responsibility for the task .
 - ✅ Contributor - Who contributes the task.
 - 💬 Moderator - Who moderates the task.
-- 👀 Reviewer - Who reviews the test.
+- 👀 Reviewer - Who reviews the task.
 - ⬜ Not Contributed - Who shows no contribution to task.
 
 ## Initials
