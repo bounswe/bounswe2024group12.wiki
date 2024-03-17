@@ -23,14 +23,16 @@
 
 ## Scenario
 
-1.  James enters the website and clicks the `login` button to enter his profile. He enters his email and password, after confirmation he is directed to the `main page`.
+1. James enters the website and clicks the `login` button to enter his profile. He enters his email and password. 
 
-2. He directly clicks to `search button` and types the name of the game he recently played. The `game page` appears on his screen with the name, descriptions, different informations and a photo of the game. He quickly looks for the stats of the game (overalll rating etc.) before making a review.
+2. After confirmation he is directed to the `main page`. He directly clicks to `search button` and types the name of the game he recently played. 
 
-3. Then he clicks the `review` button to make his review about the game. The site asks for a `rating` and a `review` (optional). He rates the game and writes a review about the game.
+3. The `game page` appears on his screen with the name, descriptions, different informations and a photo of the game. He quickly looks for the stats of the game (overalll rating etc.) before making a review. Then he clicks the `review` button to make his review about the game. 
 
-4. Then he decides to make a list that collects all of his reviews in a single place and clicks on `new list` button. He adds games that he reviewed to his list and makes the list public for all users because he wants his followers to make use of his reviews.
+4. The site asks for a `rating` and a `review` (optional). He rates the game and writes a review about the game.
 
-5. Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `user page` to see his played games. In order to select his favorite games, he orders his played games by their rates in descending order and adds his top-rated games to the list.
+5. Then he decides to make a list that collects all of his reviews in a single place and clicks on `new list` button. He adds games that he reviewed to his list and makes the list public for all users because he wants his followers to make use of his reviews.
 
-6. After achieving his goals of making a review and creating new lists, he logs out and leaves the site.
+6. Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `user page` to see his played games. In order to select his favorite games, he orders his played games by their rates in descending order and adds his top-rated games to the list.
+
+7. After achieving his goals of making a review and creating new lists, he logs out and leaves the site.
