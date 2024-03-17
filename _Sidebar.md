@@ -30,7 +30,6 @@
 <summary>Scenarios</summary>
 <br>
 
-
 - [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-3)
@@ -39,7 +38,7 @@
 </br>
 </details>
 
-
+- <strong>[Milestone Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1)</strong>
 
 
 🎓 Who We Are
