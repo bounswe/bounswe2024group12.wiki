@@ -9,6 +9,7 @@
 - [Wikidata Research](https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research)
 - [Mobile Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-Development-Research)
 - [Web Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research)
+- [Application Programming Interface (API) Research](https://github.com/bounswe/bounswe2024group12/wiki/Application-Programming-Interface-(API)-Research)
 
 📝 Meeting Notes
 ---
