@@ -1,0 +1,37 @@
+## Persona
+
+***Name***: Javier Morales
+
+***Age***: 42
+
+***Occupation***: Accountant at a company and retro gaming enthusiast.
+
+***Background and Story***: Javier is a 42-year-old office worker with a deep passion for retro video games. He has an extensive collection of games from the 80s and 90s and enjoys sharing his knowledge and experiences with others. He is always on the lookout for rare titles to add to his collection and enjoys discussing the history and impact of these games with fellow enthusiasts. He recently learned about a website from a friend that allows users to  review, create lists, and connect with other gamers. He is excited to use it to share his retro collection and connect with like-minded gamers.
+
+## Goals
+
+* Javier wants to sign up on the website to share his reviews of retro games and connect with other retro gaming enthusiasts.
+
+* He wants to create a list of "All-Time Favorite Retro Games" to showcase his personal top picks and share memories associated with each game.
+
+* He aims to engage with the community by commenting on other users' lists, participating in discussions about retro gaming, and discovering new games to play.
+
+## Pre-conditions
+
+*  Javier is familiar with blogging and social media, but he is new to this website. His friend mentioned some features, but he's not completely familiar with all the details.
+
+## Scenario
+
+* Javier navigates to the website and clicks the `Sign Up` button. He fills out the registration form with his username, email, and password.
+
+* After verifying his email, Javier is taken to his `profile page`, where he writes a bio highlighting his love for retro games.
+
+* Javier goes to the `Create List` section and starts a new list titled "All-Time Favorite Retro Games". He adds games like "Super Mario", "Sonic the Hedgehog", and "Street Fighter II" providing detailed `reviews` and sharing memories associated with each game.
+
+* He uses the `search bar` to find his friend, who recommended the website. He finds his friend's profile, add him friend, and leaves a comment on one of his lists.
+
+* While exploring the website, Javier comes across a list of "Underrated Retro Games" curated by another user. Intrigued, he checks out the list and finds a few titles he hasn't played before. He adds these new discoveries to his "Games to Play" list.
+
+* Before logging out, Javier checks his `notifications` and sees that several users have liked his list and added his profile as a friend. 
+
+* Satisfied with his experience on the website, Javier logs out, planning to return regularly to update his list, write more reviews, and engage with fellow retro game lovers.
