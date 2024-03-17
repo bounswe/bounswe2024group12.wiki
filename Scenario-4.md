@@ -6,9 +6,9 @@
 
 ***Age***: 22
 
-***Occupation***: Student at a university in Economics department
+***Occupation***: Student of Economics department at -- University
 
-***Background and Story***: Sara is a 22-year-old student currently enrolled in the Economics department at her university. She plays video games when she has time and is passionate about them. She spends much of her free time exploring different gaming genres and immersing herself in captivating virtual worlds. As a gamer, Sara often finds herself engaged in conversations with her friends about their favorite games and seeking recommendations for new ones to try. With a growing list of games she enjoys, Sara decides it's time to organize her favorites and create a curated list that she can easily share with her friends whenever they ask for recommendations.
+***Background and Story***: Sara is a 22-year-old student currently enrolled in the Economics department at -- University. She plays video games when she has time and is passionate about them. She spends much of her free time exploring different gaming genres and immersing herself in captivating virtual worlds. As a gamer, Sara often finds herself engaged in conversations with her friends about their favorite games and seeking recommendations for new ones to try. With a growing list of games she enjoys, Sara decides it's time to organize her favorites and create a curated list that she can easily share with her friends whenever they ask for recommendations. So she decides to use the application she likes and has used before.
 
 
 ## Goals
