@@ -114,20 +114,20 @@
 
 <details>
 <summary><strong>2.2. Accessibility and Availability</strong></summary>
-* 2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
-* 2.1.2 The application shall be in English.  <br>
+*  2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
+*  2.1.2 The application shall be in English.  <br>
 
 </details>
 
 <details>
 <summary><strong>2.3. Security</strong></summary>
-* 2.3.1. The application shall comply with KVKK. <br>
+*  2.3.1. The application shall comply with KVKK. <br>
 </details>
 
 <details>
 <summary><strong>2.4. Performance and Reliability</strong></summary>
 * 2.4.1. The application shall have response times less than X seconds for user interactions. <br>
-* 2.4.2. The application shall be capable of handling concurrent user requests efficiently. <br>
+*  2.4.2. The application shall be capable of handling concurrent user requests efficiently. <br>
 
 </details>
 
