@@ -11,27 +11,26 @@
 
 ## Goals
 
-* James wants to log in to the website and enter his profile to make a new review about a new-released game called `[name]`.
+* James wants to enter the website to make a review about a newly released game.
 
-* He wants to create a list of the games that he published a review for his followers to access all his reviews from single place.
+* He wants to create a list of the games he has published reviews for so that his followers can access all his reviews in one place.
 
-* He wants to create a list of of his favorite games and in order to make the list, he wants to use a filter to see his highest rated games.
+* He wants to create a list of his favorite games, and to make the list he wants to use a filter to see his highest-rated games.
 
 ## Pre-conditions
 
-* He has been using the website for a long time and after some point he started using the site only to make reviews or lists for his followers.
+* He already has an account and has been using the website for a long time. After some point, he started using the site mainly to make reviews.
 
 ## Scenario
 
-* James enters the website and he immediately sees the `login screen`. Then he clicks the `login` button on `[this side of the page]` to enter his profile. He enters his email and password. After entering his information, he is directed to the `main page`.
+1.  James enters the website and clicks the `login` button to enter his profile. He enters his email and password, after confirmation he is directed to the `main page`.
 
-* He directly clicks to `search button` and enters the name of the game he recently played which is `[name]`. The `game page` appears on his screen with name of the game, a short description, photo of the game at top left and a longer description and information at bottom left of the page. He quickly looks for the stats of the game (overalll rating etc.) from the top-right of the page.
+2. He directly clicks to `search button` and types the name of the game he recently played. The `game page` appears on his screen with the name, descriptions, different informations and a photo of the game. He quickly looks for the stats of the game (overalll rating etc.) before making a review.
 
-*  Then he clicks the `review` button to make his review about the game. The `review page` appears and the site asks for a `rating` and a `review` (optional) before adding the game into his `played games`. `[He rates the game by choosing on of the options (?)]` and writes a review about the game.
+3. Then he clicks the `review` button to make his review about the game. The site asks for a `rating` and a `review` (optional). He rates the game and writes a review about the game.
 
-* Then he decides to make a list that collects all of his reviews in a single place and `[clicks on new list button from (?)]`. The `[page name]` page appears in his screen and he adds games that he reviewed to this list `[by clicking(?)]` and makes the list public for all users because he wants his followers to make use of his reviews.
+4. Then he decides to make a list that collects all of his reviews in a single place and clicks on `new list` button. He adds games that he reviewed to his list and makes the list public for all users because he wants his followers to make use of his reviews.
 
-* Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `played games page` from his `user page`. In order to see his favorite games, he `[orders (or filters) the games that he played by their rates (?)]` then adds his top-rated games to the list.
+5. Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `user page` to see his played games. In order to select his favorite games, he orders his played games by their rates in descending order and adds his top-rated games to the list.
 
-* After achieving his goals of making a review and creating new lists, he decides to `[log out and by clicking the log out button (?)]` he quits from the website.
-
+6. After achieving his goals of making a review and creating new lists, he logs out and leaves the site.
