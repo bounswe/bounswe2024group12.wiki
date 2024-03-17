@@ -27,5 +27,9 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 
 | Task                                  | AB  | AFG | ASS | AY  | ISK | MBC | OU  | SK  | TEK | YA  |
 |---------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Create RAM table                      | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |✅  | ⬜  | ⬜|
+| Conducting Research and Reporting (Wikidata, Web, Mobile, API) | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅   |✅ |✅ | ✅|
+| Domain Analysis & Requirements Elicitation| ⬜ | 🎯  | ⬜  | ⬜  | ✅  | ⬜  | ⬜   |⬜  | ⬜  | ⬜|
+| Requirements Specification            | ⬜  | 🎯  | ✅  | ⬜  | ⬜  | ⬜  | ✅   |⬜  | ⬜  | ⬜|
+| Requirements Validation               | ⬜  | 👀  | ⬜  | ⬜  | ⬜  | ⬜  | 🎯   |⬜  | ⬜  | ⬜|
+| Create RAM table                      | ⬜  | ✅ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |🎯 | ⬜  | ⬜|
 | Empty Assignment                      | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
