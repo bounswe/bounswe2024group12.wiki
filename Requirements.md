@@ -16,24 +16,22 @@
 
 * <summary><strong>1.1.2. User Interaction </strong></summary>
 
-  * <summary>1.1.2.1. Users shall be able to view the main page.</summary>
+  * <summary>1.1.2.1. Users shall be able to between pages.</summary>
 
-    > 1.1.2.1.1. Users shall be able to view all blocks on the main page.
+    > 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)
 
-    > 1.1.2.1.2. Users shall be able to navigate to the links (such as popular games, new games, etc.) on the main page.
+    > 1.1.2.1.2. Users shall be able to navigate to the lists page.
 
-    > 1.1.2.1.3. Users shall be able to navigate to the lists page from the main page.
-
-    > 1.1.2.1.4. Users shall be able to navigate to the games page from the main page.
+    > 1.1.2.1.3. Users shall be able to navigate to the games page.
 
 
 
-  * <summary>1.1.2.2. Users shall be able to view the lists page.</summary>
+  * <summary>1.1.2.2. Users shall be able to view the lists.</summary>
 
     > 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.
 
 
-  * <summary>1.1.2.3. Users shall be able to view a game’s page.</summary>
+  * <summary>1.1.2.3. Users shall be able to view a game.</summary>
 
     > 1.1.2.3.1. Users shall be able to view reviews made by logged in users ordered by overall likes and filter it by rating.
 
@@ -72,7 +70,7 @@
 * <summary><strong>1.2.1 Main Page</strong></summary>
 
   * 1.2.3.1. System shall retrieve popular and new games from IGDB API. <br>
-  * 1.2.3.2. System shall randomly select “Property of the day” features randomly. <br>
+  * 1.2.3.2. System shall randomly select “Property of the day” features. <br>
   * 1.2.3.3. System shall retrieve games that were published that day from Wikidata API and display them in the “On this day” section. <br>
 
 * <summary><strong>1.2.1 Main Page</strong></summary>
@@ -81,8 +79,8 @@
   * 1.2.4.2. System shall retrieve game name, (if exists) one or two alternative names and a short description from Wikidata API. <br>
   * 1.2.4.3. System shall retrieve longer description, (if available) in-game photos and videos from IGDB API <br>
   * 1.2.4.4. System shall calculate the overall rating of the game and display.<br>
-  * 1.2.4.5. System shall retrieve available platforms and eshop links from Wikidata API.<br>
-  * 1.2.4.6. System shall query properties, retrieve existing ones and display them dynamically. <br>
+  * 1.2.4.5. System shall retrieve available platforms and e-shop links from Wikidata API.<br>
+  * 1.2.4.6. System shall query properties, retrieve existing ones and display them. <br>
     > 1.2.4.6.1. System shall create a subpage for in-game characters including their trivial information. <br>
     > 1.2.4.6.2. System shall create a subpage for people worked on the game. <br>
     > 1.2.4.6.3. System shall create a sidebar for other available information including genres, critic ratings, developer, publisher, country of origin, Can You Run It link, etc. <br>
@@ -94,7 +92,7 @@
 * <summary><strong>1.2.6. Semantic Browsing</strong></summary>
 
   * 1.2.6.1.System shall support semantic browsing by navigating through game properties. <br>
-  * 1.2.6.2 System shall dynamically create (if exists) a short information section for the property and retrieve and list the games that hold that property when the user clicks on the property. <br>
+  * 1.2.6.2 System shall create (if exists) a short information section for the property and retrieve and list the games that hold that property when the user clicks on the property. <br>
 
 
 </details>
