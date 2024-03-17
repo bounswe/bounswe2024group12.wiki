@@ -105,29 +105,29 @@
 
 <details>
 <summary><strong>2.1. Usability</strong></summary>
-*2.1.1. The application shall have an intuitive user interface with clear navigation paths and interactive elements.  <br>
-*2.1.2. Users shall be able to easily find and access all essential features and functionalities within the application. <br>
-*2.1.3. The application shall provide informative feedback to users for their actions, such as successful registrations, login attempts, and error messages for failed actions.  <br>
-*2.1.4. The application shall maintain consistency in design elements and layout across different pages to enhance user familiarity and usability.  <br>
+* 2.1.1. The application shall have an intuitive user interface with clear navigation paths and interactive elements.  <br>
+* 2.1.2. Users shall be able to easily find and access all essential features and functionalities within the application. <br>
+* 2.1.3. The application shall provide informative feedback to users for their actions, such as successful registrations, login attempts, and error messages for failed actions.  <br>
+* 2.1.4. The application shall maintain consistency in design elements and layout across different pages to enhance user familiarity and usability.  <br>
 
 </details>
 
 <details>
 <summary><strong>2.2. Accessibility and Availability</strong></summary>
-*2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
-*2.1.2 The application shall be in English.  <br>
+* 2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
+* 2.1.2 The application shall be in English.  <br>
 
 </details>
 
 <details>
 <summary><strong>2.3. Security</strong></summary>
-*2.3.1. The application shall comply with KVKK. <br>
+* 2.3.1. The application shall comply with KVKK. <br>
 </details>
 
 <details>
 <summary><strong>2.4. Performance and Reliability</strong></summary>
-*2.4.1. The application shall have response times less than X seconds for user interactions. <br>
-*2.4.2. The application shall be capable of handling concurrent user requests efficiently. <br>
+* 2.4.1. The application shall have response times less than X seconds for user interactions. <br>
+* 2.4.2. The application shall be capable of handling concurrent user requests efficiently. <br>
 
 </details>
 
