@@ -57,25 +57,45 @@
 <details>
 <summary><strong>1.2. System</strong></summary>
 
-* <summary><strong>1.2.1 Search</strong></summary>
-  
-  * <summary><strong>1.2.1.1. Semantic Browsing</strong></summary> 
+* <summary><strong>1.2.1 Notifications</strong></summary>
 
-    > 1.2.1.1.1 The system shall allow for semantic search and information retrieval.
+  * 1.2.1.1. System shall send notifications to users. <br>
+    > 1.2.1.1.1. System shall send a notification when a user receives a friend request.<br>
+    > 1.2.1.1.2. System shall send a notification when a user receives a like or comment on their reviews.<br>
+    > 1.2.1.1.3. System shall send a notification when a user receives a like or comment on their lists.<br>
+    > 1.2.1.1.4. System shall send a notification when a user gets banned. <br>
+* <summary><strong>1.2.2. Search</strong></summary>
 
-  * <summary><strong>1.2.1.2. Basic Text Search</strong></summary> 
+  * 1.2.2.1 System shall provide semantic search for usernames, lists and games.<br>
+  * 1.2.2.2 System shall provide lexical search for games and property values (genre, director, developer, etc.) available in Wikidata API.<br>
 
-    > 1.2.1.2.1 The system shall allow for basic text search for contents.
+* <summary><strong>1.2.1 Main Page</strong></summary>
 
-* <summary><strong>1.2.2. User Experience Enhancements</strong></summary>
+  * 1.2.3.1. System shall retrieve popular and new games from IGDB API. <br>
+  * 1.2.3.2. System shall randomly select “Property of the day” features randomly. <br>
+  * 1.2.3.3. System shall retrieve games that were published that day from Wikidata API and display them in the “On this day” section. <br>
 
-  * <summary><strong>1.2.2.1. Display Images</strong></summary>
+* <summary><strong>1.2.1 Main Page</strong></summary>
 
-    > 1.2.2.1.1. The system should be able to display images related to fetched information.
-  
-  * <summary><strong>1.2.2.1. Add Visual Effects</strong></summary>
+  * 1.2.4.1. System shall retrieve game logo from IGDB API. <br>
+  * 1.2.4.2. System shall retrieve game name, (if exists) one or two alternative names and a short description from Wikidata API. <br>
+  * 1.2.4.3. System shall retrieve longer description, (if available) in-game photos and videos from IGDB API <br>
+  * 1.2.4.4. System shall calculate the overall rating of the game and display.<br>
+  * 1.2.4.5. System shall retrieve available platforms and eshop links from Wikidata API.<br>
+  * 1.2.4.6. System shall query properties, retrieve existing ones and display them dynamically. <br>
+    > 1.2.4.6.1. System shall create a subpage for in-game characters including their trivial information. <br>
+    > 1.2.4.6.2. System shall create a subpage for people worked on the game. <br>
+    > 1.2.4.6.3. System shall create a sidebar for other available information including genres, critic ratings, developer, publisher, country of origin, Can You Run It link, etc. <br>
 
-    > 1.2.2.1.1. The system should be able to show visual effects when necessary for smoother user experience.
+* <summary><strong>1.2.5. Lists</strong></summary>
+
+  * 1.2.5.1. System shall display popular lists created by registered users. <br>
+
+* <summary><strong>1.2.6. Semantic Browsing</strong></summary>
+
+  * 1.2.6.1.System shall support semantic browsing by navigating through game properties. <br>
+  * 1.2.6.2 System shall dynamically create (if exists) a short information section for the property and retrieve and list the games that hold that property when the user clicks on the property. <br>
+
 
 </details>
 
