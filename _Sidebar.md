@@ -24,6 +24,7 @@
 ---
 - [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions)
 
 <details>
 <summary>Scenarios</summary>
