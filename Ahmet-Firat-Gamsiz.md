@@ -77,7 +77,8 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Working on the domain analysis and requirements elicitation with Isil | Discussion | 120 min | 60 min |
 | Group meeting to finalize main functionalities of the SIB | Meeting | 90 min | 150 min |
 | Requirements Specification with Orhan and Asya Su | Wiki | 120 min | 180 min |
-| Fixing minor things across Wiki page | Wiki | 30 min | 30 min |
+| Fixing minor things across Wiki page | Wiki | 60 min | 60 min |
+| Writing an outline for milestone report | Wiki | 30 min | 30 min |
 
 
 </details>
