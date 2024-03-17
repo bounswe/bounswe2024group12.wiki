@@ -22,23 +22,23 @@
 
 ## Scenario
 
-* Paul enters the website and the `main page` of the website welcomes him. He directly clicks the `sign up` button on the upper left to create a profile.
+1. Paul enters the website and the `main page` of the website welcomes him. He directly clicks the `sign up` button on the upper left to create a profile.
 
-* He enters his username, password, and mail address. After confirming his mail address, he is directed directly to the `profile screen`.
+2. He enters his username, password, and mail address. After confirming his mail address, he is directed directly to the `profile screen`.
 
-* After uploading his profile photo to the website, he notices the `stats` section on his profile. He enters the games coming to his mind which he previously played to the `games played` section and then he enters Civilization 6 for the `currently playing` game.
+3. After uploading his profile photo to the website, he notices the `stats` section on his profile. He enters the games coming to his mind which he previously played to the `games played` section and then he enters Civilization 6 for the `currently playing` game.
 
-* He sees a section that includes his `favorite genre` and he directly enters strategy games for it. In this section, the `favorite developer` section also catches his eye and he enters Firaxis for it.
+4. He sees a section that includes his `favorite genre` and he directly enters strategy games for it. In this section, the `favorite developer` section also catches his eye and he enters Firaxis for it.
 
-* In the profile screen, He creates two `lists`: one for the games he plays nowadays, which he name "Currently Playing"; and one for the games that he wants to play, called "Games to Play". He added Stellaris and Cities:Skylines 2 for the first list.
+5. In the profile screen, He creates two `lists`: one for the games he plays nowadays, which he name "Currently Playing"; and one for the games that he wants to play, called "Games to Play". He added Stellaris and Cities:Skylines 2 for the first list.
 
-* While adding Endless Dungeon to the Games to Play list, which he heard about the game from a friend, he noticed he could click the name of the game. After clicking, he is directed to the `page of the game`.
+6. While adding Endless Dungeon to the Games to Play list, which he heard about the game from a friend, he noticed he could click the name of the game. After clicking, he is directed to the `page of the game`.
 
-* Along with information regarding the game, he noticed there is a `rating` for the game and it is quite low. Immediately after that, he noticed a `reviews` section for the game. He enters this section and `filters` the reviews so that only the reviews with one star are shown. After reading a couple of reviews, he decided to remove this game from his Games to play list.
+7. Along with information regarding the game, he noticed there is a `rating` for the game and it is quite low. Immediately after that, he noticed a `reviews` section for the game. He enters this section and `filters` the reviews so that only the reviews with one star are shown. After reading a couple of reviews, he decided to remove this game from his Games to play list.
 
-* Finishing all the tasks he had in his mind, he decided to return to the main page and quit the website. However, on main page, there was a `Popular Games` section, and one game in there caught his attention. It was a strategy game named "Dune: Spice Wars". Knowing the Dune franchise, he directly clicked on it because he'd never heard of a strategy game related to the Dune franchise.
+8. Finishing all the tasks he had in his mind, he decided to return to the main page and quit the website. However, on main page, there was a `Popular Games` section, and one game in there caught his attention. It was a strategy game named "Dune: Spice Wars". Knowing the Dune franchise, he directly clicked on it because he'd never heard of a strategy game related to the Dune franchise.
 
-* After seeing that the game has mostly positive reviews, he added this game to his Games to play list.
+9. After seeing that the game has mostly positive reviews, he added this game to his Games to play list.
 
-* Satisfied with the features of the website that he heard of and learned about the features he can use he recently discovered, he decided to log out and quit the website.
+10. Satisfied with the features of the website that he heard of and learned about the features he can use he recently discovered, he decided to log out and quit the website.
 
