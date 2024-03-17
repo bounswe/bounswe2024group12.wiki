@@ -8,46 +8,46 @@
 ## <summary><strong>Functional</strong></summary>
 
 <details>
-<summary><strong>1.1. User</strong></summary>
+<summary><strong>1.1. User requirements</strong></summary>
 
-* <summary><strong>1.1.1. Authentication</strong></summary>
-
-  * <summary>1.1.1.1. Register</summary>
-
-    > 1.1.1.1.1 Guests shall enter their name, email address, and passwords to be able to sign up. These are the required pieces of information that users have to provide to enter the app.
-
-  * <summary>1.1.1.2. Login</summary>
-
-    > 1.1.1.2.1. Users shall provide their username and passwords to be able to log in if they logged out or they are kicked out due to long inactivity.
-
-* <summary><strong>1.1.2. Content Interaction</strong></summary>
-
-  * <summary>1.1.2.1. Creating Short Posts</summary>
-
-    > 1.1.2.1.1. Users shall be able to create short posts and share it with others.
-
-  * <summary>1.1.2.2. Bookmarking Contents</summary>
-
-    > 1.1.2.2.1. Users shall be able to bookmark content.
+* <summary><strong>1.1.1. Registration and Login</strong></summary>
 
 
-  * <summary>1.1.2.3. Liking Contents</summary>
 
-    > 1.1.2.3.1. Users shall be able to like content of other users.
+* <summary><strong>1.1.2. User Interaction </strong></summary>
 
-  * <summary>1.1.2.4. Logging Contents </summary>
+  * <summary>1.1.2.1. Users shall be able to view the main page.</summary>
 
-    > 1.1.2.4.1. Users shall be able to log contents with a time specification.
+    > 1.1.2.1.1. Users shall be able to view all blocks on the main page.
 
-* <summary><strong>1.1.3. Social Features</strong></summary>
+    > 1.1.2.1.2. Users shall be able to navigate to the links (such as popular games, new games, etc.) on the main page.
 
-  * <summary>1.1.3.1. View Those Who Posted or Liked Contents</summary>
+    > 1.1.2.1.3. Users shall be able to navigate to the lists page from the main page.
 
-    > 1.1.3.1.1. Users shall be able to view those who posted or liked content.
+    > 1.1.2.1.4. Users shall be able to navigate to the games page from the main page.
 
-  * <summary>1.1.3.2. Follow Other Users</summary>
 
-    > 1.1.3.2.1. Users shall be able to follow other users.
+
+  * <summary>1.1.2.2. Users shall be able to view the lists page.</summary>
+
+    > 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.
+
+
+  * <summary>1.1.2.3. Users shall be able to view a game’s page.</summary>
+
+    > 1.1.2.3.1. Users shall be able to view reviews made by logged in users ordered by overall likes and filter it by rating.
+
+  * <summary>1.1.2.4. Users shall be able to view registered users’ profile pages </summary>
+
+    > 1.1.2.4.1. Users shall be able to view registered users’ username, profile picture, favorite games, favorite game properties (genre, platform, developer, etc.) selected by the registered user, recent games, recent reviews, popular reviews, and friends.
+
+
+    > 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
+
+
+* <summary><strong>1.1.3. Logged in User Interaction (add, modify interactions)</strong></summary>
+
+ 
 
 </details>
 
@@ -105,29 +105,41 @@
 
 <details>
 <summary><strong>2.1. Usability</strong></summary>
-*  2.1.1. The application shall have an intuitive user interface with clear navigation paths and interactive elements.  <br>
-*  2.1.2. Users shall be able to easily find and access all essential features and functionalities within the application. <br>
-*  2.1.3. The application shall provide informative feedback to users for their actions, such as successful registrations, login attempts, and error messages for failed actions.  <br>
-*  2.1.4. The application shall maintain consistency in design elements and layout across different pages to enhance user familiarity and usability.  <br>
+
+   *  2.1.1. The application shall have an intuitive user interface with clear navigation paths and interactive elements.  <br>
+
+   *  2.1.2. Users shall be able to easily find and access all essential features and functionalities within the application. <br>
+
+   *  2.1.3. The application shall provide informative feedback to users for their actions, such as successful registrations, login attempts, and error messages for failed actions.  <br>
+
+   *  2.1.4. The application shall maintain consistency in design elements and layout across different pages to enhance user familiarity and usability.  <br>
 
 </details>
 
 <details>
 <summary><strong>2.2. Accessibility and Availability</strong></summary>
-*  2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
-*  2.1.2 The application shall be in English.  <br>
+
+   *  2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
+
+   *  2.1.2 The application shall be in English.  <br>
+
 
 </details>
 
 <details>
 <summary><strong>2.3. Security</strong></summary>
-*  2.3.1. The application shall comply with KVKK. <br>
+
+   *  2.3.1. The application shall comply with KVKK. <br>
+
 </details>
 
 <details>
 <summary><strong>2.4. Performance and Reliability</strong></summary>
-* 2.4.1. The application shall have response times less than X seconds for user interactions. <br>
+
+*  2.4.1. The application shall have response times less than X seconds for user interactions. <br>
+
 *  2.4.2. The application shall be capable of handling concurrent user requests efficiently. <br>
+
 
 </details>
 
