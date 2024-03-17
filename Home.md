@@ -7,11 +7,13 @@ Information about the project will be added to this section in the forthcoming d
 Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan](./Communication%20Plan) page._
 
 ## 🔎 Research
-* [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
-* [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
+* [Domain Analysis - Video Games](https://github.com/bounswe/bounswe2024group12/wiki/Domain-Analysis-%E2%80%90-Video-Games)
 * [Wikidata Research](https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research)
 * [Mobile Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-Development-Research)
 * [Web Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research)
+* [Application Programming Interface (API) Research](https://github.com/bounswe/bounswe2024group12/wiki/Application-Programming-Interface-(API)-Research)
+* [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
+* [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 
 
 ## 📝 Meeting Notes
