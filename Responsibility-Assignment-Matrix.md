@@ -1,4 +1,4 @@
-# Responsibility Assignment Matrix
+
 
 This page contains Group 12's Responsibility Assignment Matrix with five different roles. It describes the team members' participation in various roles in completing tasks or deliverables throughout the semester.
 
