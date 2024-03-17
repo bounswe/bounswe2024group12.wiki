@@ -15,8 +15,6 @@
 
 * He wants to create a list of the games he has published reviews for so that his followers can access all his reviews in one place.
 
-* He wants to create a list of his favorite games, and to make the list he wants to use a filter to see his highest-rated games.
-
 ## Pre-conditions
 
 * He already has an account and has been using the website for a long time. After some point, he started using the site mainly to make reviews.
@@ -33,6 +31,4 @@
 
 5. Then he decides to make a list that collects all of his reviews in a single place and clicks on `new list` button. He adds games that he reviewed to his list and makes the list public for all users because he wants his followers to make use of his reviews.
 
-6. Then while making this list, he decides to make another list of his favorite games and creates a new list again. After creating the list he goes to his `user page` to see his played games. In order to select his favorite games, he orders his played games by their rates in descending order and adds his top-rated games to the list.
-
-7. After achieving his goals of making a review and creating new lists, he logs out and leaves the site.
+6. After achieving his goals of making a review and creating a new list, he logs out and leaves the site.
