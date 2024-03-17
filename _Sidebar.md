@@ -25,14 +25,12 @@
 - [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions)
-- Scenarios:
-
+- [Scenarios]()
   - [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)
   - [Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2)
   - [Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-3)
   - [Scenario 4](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4)
   - [Scenario 5](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-5)
-
 - <strong>[Milestone Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1)</strong>
 
 
