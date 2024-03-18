@@ -25,14 +25,16 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 
 | Task                                  | AB  | AFG | ASS | AY  | ISK | MBC | OU  | SK  | TEK | YA  |
 |---------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Conducting Research and Reporting (Wikidata, Web, Mobile, API) | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅   |✅ |✅ | ✅|
+| Conducting Research and Reporting (Wikidata, Web, Mobile, API) | ✅ | ✅  | ✅  | ✅  | ✅  | ⬜  | ✅   |✅ |✅ | ⬜|
+| Initializing the requirements page        | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  | ✅  | ⬜   |⬜  | ⬜  | ✅|
 | Domain Analysis & Requirements Elicitation | ⬜ | 🎯  | ⬜  | ⬜  | ✅  | ⬜  | ⬜   |⬜  | ⬜  | ⬜|
 | Requirements Specification            | ⬜  | 🎯  | ✅  | ⬜  | ⬜  | ⬜  | ✅   |⬜  | ⬜  | ⬜|
 | Requirements Validation               | ⬜  | 👀  | ⬜  | ⬜  | ⬜  | ⬜  | 🎯   |⬜  | ⬜  | ⬜|
 | Create RAM table                      | ⬜  | ✅ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |🎯 | ⬜  | ⬜|
 | Designing basic and initial web project images for requirements, mockups, and scenarios | ✅  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ✅  |⬜  |
+| Writing and conducting user scenarios according to requirements | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ✅ | ⬜ | ✅ | ⬜ | ✅ |
 | Writing the Milestone 1 report | ✅ | ✅ | ✅  | ✅  | 🎯  | ✅  | ✅   |✅ |✅ | ✅|
 | Prepare for meetings by outlining the agenda | ✅ | 🎯 | ✅  | ✅  | ✅  | ✅  | ✅   |✅ |✅ | ✅|
 | Take meeting notes and add them to the wiki every week | ⬜  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
 | Setting up and maintaining Discord server and Drive folder for communication | ⬜  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
-| Opening, closing and checking completeness of issues | ⬜  | ✅  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |
+| Opening, closing and checking completeness of issues | ⬜  | ✅  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  | ⬜ |
