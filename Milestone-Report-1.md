@@ -4,6 +4,7 @@
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
 * [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda-Yalcindag)
+* [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
 
 ## 1. Executive Summary
 ### 1.1. Summary of the Project
