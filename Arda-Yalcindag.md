@@ -68,3 +68,20 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Suggested some ideas about domain topic and participated in the voting | Discussion | 30 min | 30 min |
 
 </details>
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the extra group meeting on Friday | Meeting | 90 min | 150 min |
+| Researched about scenarios through past repositories | Research | 15 min | 30 min |
+| Written [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1) and added to the wiki by creating scenarios section in sidebar | Wiki | 1 hour | 1 hour |
+| Found other ideas for scenarios and organized other group members assigned to this task | Discussion | - | 30 min |
+| Discussed about deliverables and milestone report on our communication channels with other group members | Discussion | - | 90 min |
+| Written executive summary part of the [Milestone Report](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1) | Documentation | 2 hours | 30 min |
+
+</details>
