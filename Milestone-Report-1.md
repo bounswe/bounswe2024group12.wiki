@@ -3,10 +3,11 @@
 ###  Contributors:
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
-* ?
+* [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda-Yalcindag)
 
 ## 1. Executive Summary
 ### 1.1. Summary of the Project
+Our project is a platform about video games where video game enthusiasts can review games they played, create lists of games, make semantic searches about video game related contents and so on. The contents we are focusing on are nearly everything related to video games such as games themselves, game developers and publisher, game director, genres, voice actors, composers... A user will be able to navigate through pages dedicated to games which include rating, some general information about the game, useful links about the game, reviews of the game that are written by other users. Our platform also supports creating personal pages and playlists that can be about anything ranges from favorite games of a particular genre to games to be played later by the greater of the playlist. Overall, our project aims to create a platform where every video gamer can find contents and features they need and incorporate different features into only one platform that they can already be able to do in different platforms. Isn't it the dream of every gamer?
 ### 1.2. Status of Deliverables
 | Name | Status | Link |
 |------|------|----------------|
