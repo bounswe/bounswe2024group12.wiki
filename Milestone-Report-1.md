@@ -298,7 +298,7 @@ Discord is a popular communication platform for text, voice, and video chat, use
 #### 4.1.3 ProjectLibre
 ???
 #### 4.1.4 Google Drive & Docs
-Google Docs and Drive, services by Google, offer document creation, collaboration, and storage solutions. Docs is an online word processor for real-time collaboration, while Drive provides cloud storage accessible from any device. Their integration enables seamless document creation and collaboration. We used Google Docs and Drive to organize meeting notes, research documents, and materials, ensuring effective collaboration and preventing information loss. By integrating content from Google Docs, rather than directly editing our wiki page, we maintained its quality and consistency.
+Google Docs and Drive offer document creation, collaboration, and storage solutions. Docs is an online word processor for real-time collaboration, while Drive provides cloud storage accessible from any device. Their integration enables seamless document creation and collaboration. We used Google Docs and Drive to organize meeting notes, research documents, and materials, ensuring effective collaboration and preventing information loss. By integrating content from Google Docs, rather than directly editing our wiki page, we maintained its quality and consistency.
 #### 4.1.5 Figma
 Figma is a design tool for creating and collaborating on digital designs, like websites and mobile apps. It enables real-time collaboration and offers various templates. We chose Figma for its wide template range, simplifying design work. Despite our lack of experience with Figma, its industry acceptance motivated us to learn and use it, presenting a valuable challenge.
 ### 4.2 Evaluation of Processes
