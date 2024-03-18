@@ -42,3 +42,14 @@
 
 10. Satisfied with the features of the website that he heard of and learned about the features he can use he recently discovered, he decided to log out and quit the website.
 
+## Acceptance Criteria
+
+* 1.1.1.1 Guests shall be able to register to the application by providing their email, username, and password.
+
+* 1.1.3.4.1 Logged in users shall be able to change their profile picture from their profile settings page.
+
+* 1.1.3.4.2 Logged in users shall be able to select up to y favorites from each class of game properties (genre, platform, developer, etc.) from their profile settings page.
+
+* 1.1.3.3
+
+
