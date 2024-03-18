@@ -82,6 +82,7 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Written [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1) and added to the wiki by creating scenarios section in sidebar | Wiki | 1 hour | 1 hour |
 | Found other ideas for scenarios and organized other group members assigned to this task | Discussion | - | 30 min |
 | Discussed about deliverables and milestone report on our communication channels with other group members | Discussion | - | 90 min |
+| Added a few questions to the [Elicitation Questions](https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions) | Documentation | 15 min | 30 min |
 | Written executive summary part of the [Milestone Report](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1) | Documentation | 2 hours | 30 min |
 
 </details>
