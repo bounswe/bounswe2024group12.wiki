@@ -71,7 +71,7 @@ Our project is a platform about video games where video game enthusiasts can rev
     </td>
 </tr>
 <tr>
-    <td rowspan = "20">
+    <td rowspan = "14">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz">Ahmet Firat Gamsiz</a> 
     <td>
       Actively participated in weekly meetings and also an extra meeting.
@@ -96,7 +96,7 @@ Our project is a platform about video games where video game enthusiasts can rev
 </tr>
 <tr>
     <td>
-     Regularly reviewed personal and team mates work. Gave feedback and ideas to improve the quality of work. Also communicated with other teams' members and analysed previous years' teams' repositories regularly. 
+     Regularly reviewed personal and team mates work. Gave feedback and ideas to improve the quality of work. Checked wiki pages and do small adjustments and corrections. Also communicated with other teams' members and analysed previous years' teams' repositories regularly.
     </td>
     <td>
       -
@@ -105,6 +105,7 @@ Our project is a platform about video games where video game enthusiasts can rev
       -
     </td>
 </tr>
+
 <tr>
     <td>
       Made templates for repository research and useful resources pages. Also included five resources with their descriptions.
@@ -184,7 +185,7 @@ Our project is a platform about video games where video game enthusiasts can rev
 </tr>
 <tr>
     <td>
-      Conducted domain analysis. Signed up to different websites related to video games or item logging. Inspected different pages and functionalities of those webpages. Wrote down a domain analysis report. Also conducted requirements elicitation after analysis, produced and presented a template of requirements to the team.
+      Conducted domain analysis. Signed up to different websites related to video games or item logging. Inspected different pages and functionalities of those webpages. Wrote down a domain analysis report with Isil Su. Also conducted requirements elicitation after analysis, produced and presented a template of requirements to the team.
     </td>
     <td>
      <a href="https://github.com/bounswe/bounswe2024group12/issues/65">#65</a>
@@ -193,7 +194,38 @@ Our project is a platform about video games where video game enthusiasts can rev
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Domain-Analysis-%E2%80%90-Video-Games">Domain Analysis Page</a>
     </td>
 </tr>
-
+    <td>
+      Wrote down requirements with Orhan and Asya Su (a.k.a. Requirements Specification). Wrote down some of the elicitation questions. Revised the requirements page for wording changes after customer meeting.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/67">#67</a>, <a href="https://github.com/bounswe/bounswe2024group12/issues/74">#74</a> and <a href="https://github.com/bounswe/bounswe2024group12/issues/75">#75</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements Page</a> and <a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+       Contributed to Responsibility Assignment Matrix. Added personal tasks to RAM.
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix">RAM</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Created outline for milestone report 1. Wrote down the status of deliverables. Wrote down work done section of himself. 
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/76">#76</a> and <a href="https://github.com/bounswe/bounswe2024group12/issues/85">#85</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1">Milestone Report 1</a>
+    </td>
+</tr>
 <tr>
     <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a> 
