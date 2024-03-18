@@ -367,7 +367,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 
 
 <tr>
-    <td rowspan = "7">
+    <td rowspan = "9">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
     <td>
       Actively attended to the weekly and other meetings except meeting 5 and customer meeting
@@ -425,7 +425,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Made some research about Git as a distributed version control system and watched "GIt for Ages 4 and Up" video. Didn't documented my research
+      Made some research about Git as a distributed version control system and watched "Git for Ages 4 and Up" video. Didn't documented my research
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/41">#41</a>
@@ -443,6 +443,28 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research">Repository Research Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Conducted a research about SPARQL and Wikidata API. Added my research report to the Wikidata Research page.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/60">#60</a>
+    </td>
+    <td>
+      <a href="hhttps://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research">Wikidata Research Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Discussed with my group members about domain topics and proposed some concrete ideas. Participated on the poll we created.
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      -
     </td>
 </tr>
 <tr>
