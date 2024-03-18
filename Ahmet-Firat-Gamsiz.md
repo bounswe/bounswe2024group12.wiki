@@ -80,6 +80,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Requirements Specification with Orhan and Asya Su | Wiki | 120 min | 180 min |
 | Fixing minor things across Wiki page | Wiki | 60 min | 60 min |
 | Writing an outline for milestone report | Wiki | 30 min | 30 min |
+| Writing domain analysis report | Wiki | 60 min | 60 min |
 
 
 </details>
