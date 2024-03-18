@@ -230,7 +230,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
 </tr>
 <tr>
-	<td rowspan = "11">
+	<td rowspan = "12">
   	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a>
 	<td>
   	Actively participated in pre-planned weekly meetings.
@@ -253,6 +253,18 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
  	-
 	</td>
 </tr>
+<tr>
+	<td>
+  	Conducted research on Git to familiarize myself.
+	</td>
+	<td>
+  	-
+	</td>
+	<td>
+ 	-
+	</td>
+</tr>
+
 <tr>
 	<td>
   	Researched and documented Manim for Repository research and documentation while following the template.
