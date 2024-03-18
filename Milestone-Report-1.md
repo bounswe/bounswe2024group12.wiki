@@ -296,6 +296,7 @@ Discord is a popular communication platform for text, voice, and video chat, use
 
 <a href="https://ibb.co/KjLrGTd"><img src="https://i.ibb.co/nsnL0x9/Screenshot-2024-03-18-at-06-32-56.png" alt="Our Discord Server" width="200"></a>
 #### 4.1.3 ProjectLibre
+???
 #### 4.1.4 Google Drive & Docs
 Google Docs and Drive, services by Google, offer document creation, collaboration, and storage solutions. Docs is an online word processor for real-time collaboration, while Drive provides cloud storage accessible from any device. Their integration enables seamless document creation and collaboration. We used Google Docs and Drive to organize meeting notes, research documents, and materials, ensuring effective collaboration and preventing information loss. By integrating content from Google Docs, rather than directly editing our wiki page, we maintained its quality and consistency.
 #### 4.1.5 Figma
