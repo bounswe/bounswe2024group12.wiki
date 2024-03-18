@@ -1,9 +1,8 @@
 (Will finish this page soon)
 # <strong>Glossary</strong>
-
-Application: Unnamed social and semantic game cataloging service.
-User: A person who uses the application, i.e., a guest or logged in user.
-Account: An email, username, password triple that allows registered user data (reviews, likes, friends, etc.) to be stored in the application database.
+- Application: Unnamed social and semantic game cataloging service.
+- User: A person who uses the application, i.e., a guest or logged in user.
+- Account: An email, username, password triple that allows registered user data (reviews, likes, friends, etc.) to be stored in the application database.
 Registered user: A user who has a registered account in the application.
 Unregistered user: A user who doesn’t have a registered account in the application.
 Logged in user: A registered user who is also logged in to the application.
