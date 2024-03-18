@@ -41,3 +41,24 @@ I'm a computer engineer in Bogazici University. I worked as a part-time mobile a
 
 </details>
 
+<details>
+<summary>Week 3</summary>
+<br>
+
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 50 min |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 60 min | 70 min |
+
+</details>
+
