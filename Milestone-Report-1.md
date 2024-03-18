@@ -367,7 +367,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 
 
 <tr>
-    <td rowspan = "3">
+    <td rowspan = "7">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
     <td>
       Actively attended to the weekly and other meetings except meeting 5 and customer meeting
@@ -399,6 +399,50 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
     <td>
       -
+    </td>
+</tr>
+<tr>
+    <td>
+      Created a template for personal pages so that all team members can create their personal pages. Added template to the Wiki.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/13">#13</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template">Personal Page Template</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Created my own personal page and updated it regularly by writing my personal effort on weekly basis
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/33">#33</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template">Personal Page of Arda Yalcindag</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Made some research about Git as a distributed version control system and watched "GIt for Ages 4 and Up" video. Didn't documented my research
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/41">#41</a>
+    </td>
+    <td>
+      -
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched some interesting repositories in GitHub. I decided to write a report about the repository I like which is Developer Roadmap. Written a report and added in to our repository research page.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/24">#24</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research">Repository Research Page</a>
     </td>
 </tr>
 <tr>
