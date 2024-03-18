@@ -370,7 +370,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     <td rowspan = "13">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
     <td>
-      Actively attended to the weekly and other meetings except meeting 5 and customer meeting
+      Actively attended to the weekly and other meetings except meeting 5 and customer meeting.
     </td>
     <td>
       -
@@ -381,7 +381,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Opened, closed, and followed the issues related to both my tasks and other team members' tasks
+      Opened, closed, and followed the issues related to both my tasks and other team members' tasks.
     </td>
     <td>
       -
@@ -414,7 +414,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Created my own personal page and updated it regularly by writing my personal effort on weekly basis
+      Created my own personal page and updated it regularly by writing my personal effort on weekly basis.
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/33">#33</a>
@@ -425,7 +425,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Made some research about Git as a distributed version control system and watched "Git for Ages 4 and Up" video. Didn't documented my research
+      Made some research about Git as a distributed version control system and watched "Git for Ages 4 and Up" video. Didn't documented my research.
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/41">#41</a>
