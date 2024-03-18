@@ -145,7 +145,7 @@
 <details>
 <summary><strong>2.4. Performance and Reliability</strong></summary>
 
-*  2.4.1. The application shall have response times less than X seconds for user interactions. <br>
+*  2.4.1. The application shall have response times less than 100 ms for user interactions. <br>
 
 *  2.4.2. The application shall be capable of handling concurrent user requests efficiently. <br>
 
