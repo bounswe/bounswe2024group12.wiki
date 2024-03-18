@@ -229,29 +229,130 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
-      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a> 
-    <td>
-      Contribution
-    </td>
-    <td>
-      Issue Link
-    </td>
-    <td>
-      Wiki Link
-    </td>
+	<td rowspan = "11">
+  	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a>
+	<td>
+  	Actively participated in pre-planned weekly meetings.
+	</td>
+	<td>
+  	-
+	</td>
+	<td>
+ 	-
+	</td>
 </tr>
 <tr>
-    <td>
-      Contribution
-    </td>
-    <td>
-      Issue Link
-    </td>
-    <td>
-      Wiki Link
-    </td>
+	<td>
+  	Regularly reviewed personal and team mates work to make sure that we met the given deadlines.
+	</td>
+	<td>
+  	-
+	</td>
+	<td>
+ 	-
+	</td>
 </tr>
+<tr>
+	<td>
+  	Researched and documented Manim for Repository research and documentation while following the template.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/29">#29</a>
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research">Repository Research Page</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Researched and created labels for our issues.
+	</td>
+	<td>
+   	-
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/issues">Issues Page</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Created my personal page and regularly filled weekly efforts.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/34">#34</a>
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">My personal wiki page</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Fixed and regularized types in Weekly Efforts to make our wiki more coherent.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/53">#53</a>
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template">Weekly Effort Template</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Researched and prepared a documentation about back end side of web application development.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/61">#61</a>
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research">Web Development Research Page</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Researched about common video game apis to understand the scope and possible difficulties of the project in order to give feedback about our domain idea.
+	</td>
+	<td>
+  	-
+	</td>
+	<td>
+ 	-
+	</td>
+</tr>
+<tr>
+	<td>
+  	Wrote requirements specification page with Ahmet and Orhanand researched about non functional requirements.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/67">#67</a>
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements Page</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Reviewed requirements page according to elicitation questions.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/74">#74</a> and <a href="https://github.com/bounswe/bounswe2024group12/issues/75">#75</a>
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions</a> and <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements Page</a>
+	</td>
+</tr>
+<tr>
+	<td>
+  	Wrote the work done section of milestone report 1.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/86">#86</a> 
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1">Milestone Report 1</a>
+	</td>
+</tr>
+
+
 <tr>
     <td rowspan = "3">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
