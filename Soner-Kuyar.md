@@ -72,3 +72,20 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 | Doing research about Web app development | Research | 30 min | 30 min |
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending at the group meeting | Meeting | 90 min | 90 min |
+| Preparing meeting agenda before meetings | Organizing | 60 min | 60 min |
+| Preparing Project Plan Page and Gannt char from GitHub Roadmap | Documentation| 120 min | 160 min | 
+| Checking repository and informing people if something wrong or missing | Organizing | 60 min | 30 min |
+| Writing User Scenarios for application | Documentation | 40 min | 60 min |
+| Group meeting to finalize main functionalities of the SIB | Meeting | 90 min | 150 min |
+
+
+
+</details>
