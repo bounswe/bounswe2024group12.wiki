@@ -15,15 +15,15 @@ Our project is a platform about video games where video game enthusiasts can rev
 | Meeting Notes | Updated weekly | [First Meeting Note](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024) |
 | README Document | Completed | [README](https://github.com/bounswe/bounswe2024group12/blob/main/README.md) |
 | Repository Research | Completed | [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research) |
-| Personal Efforts | Updated weekly | under personal pages |
+| Personal Efforts | Updated weekly | Under personal pages |
 | Project Repository | Up to date | [Repository](https://github.com/bounswe/bounswe2024group12) |
-| Domain Analysis and Research | Completed | pages under research section
+| Domain Analysis and Research | Completed | Pages under Research section
 | Requirements | Completed | [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements) |
 | Responsibility Assignment Matrix | Completed | [RAM](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
 | Project Plan | ??? | ??? |
 | Mockups | ??? | ??? |
 | Scenarios | Completed | [Scenarios](https://github.com/bounswe/bounswe2024group12/wiki/Scenarios)|
-| Issues | Created when necessary | accessible at repo |
+| Issues | Created when necessary | Accessible at repository |
 
 ### 1.3. Decisions and Choices
 ### 1.4. Challenges Encountered
