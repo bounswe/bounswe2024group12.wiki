@@ -43,7 +43,7 @@
     > 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
 
 
-* <summary><strong>1.1.3. Logged in User Interaction (add, modify interactions)</strong></summary>
+* <summary><strong>1.1.3. Logged in User Interaction</strong></summary>
 
  
 
