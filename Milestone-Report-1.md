@@ -28,8 +28,18 @@ Our project is a platform about video games where video game enthusiasts can rev
 | Issues | Created when necessary | Accessible at repository |
 
 ### 1.3. Decisions and Choices
+* We are gathering every Wednesday at 20.30 on Google Meet. Generally our meetings last 1.5 hours. We have also a Discord server where we can meet separately and have topic-based discussions.
+* We share the workload of weekly task in our meetings and open issues according to the conclusion of our meetings. We share tasks on voluntary basis. [Isil](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu) takes notes in the meeting and documents them after the meetings. [Firat](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz) also prepares an outline which includes topics we should discuss during the meeting.
+*We are using Wiki page of our repository and issues very frequently. We open issues for every task we decided to accomplish in weekly meetings. We document our results and reports on our Wiki page which can be navigated very easily through its sidebar and links.
+* Everyone in our group has their personal pages including brief information about us. Additionally we document our weekly effort in our personal pages on a weekly basis.
+* We agreed upon the the topic of video games as our domain since it has quite a bit of data in Wikidata and topic is interesting for us all.
+* Our video game platform will consists of pages dedicated to games and users will be able to like them, review them, give rating to them, and add them into their lists which are created by them. Users can also customize their personal pages either to organize their playing video games routine or to display it to other users or their friends. Users will be able to make semantic search about video games so that they can access those games' pages. 
 ### 1.4. Challenges Encountered
-
+* Our weekly meeting takes much more time than our expectations.
+* Overall communication and task sharing was difficult to maintain in such a large team.
+* We still haven't prepared proper issue templates, which was challenging for us since no one in our group knows how to create one.
+* Formalizing the contents of our platform was very challenging. It took a lot of time to decide on requirements and sometimes deciding on some small features burdened us.
+* Creating mockups was quite a challenge. It took very long to create mockups for our platform.
 ## 2. Project Plan
 Project plan can be accessible from [here](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
 ## 3. Table of Work Done by Each Team Member
