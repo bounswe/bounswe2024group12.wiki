@@ -265,24 +265,28 @@
     <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun">Yusuf Aygun</a> 
     <td>
-      Contribution
+      Initializing the requirements page by creating a template    
     </td>
     <td>
-      Issue Link
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/56">#56</a> 
     </td>
     <td>
-      Wiki Link
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a> 
+      <br>
+      (edited and completed by others)
     </td>
 </tr>
 <tr>
     <td>
-      Contribution
+      Writing 2 user scenarios according to requirements 
     </td>
     <td>
-      Issue Link
+       <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a> 
     </td>
     <td>
-      Wiki Link
+     <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2">Scenario 2</a> 
+     <br>
+     <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4">Scenario 4</a> 
     </td>
 </tr>
 </table>
