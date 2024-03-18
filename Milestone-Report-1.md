@@ -540,29 +540,119 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
-      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar">Soner Kuyar</a> 
-    <td>
-      Contribution
+    <td rowspan="10">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar">Soner Kuyar</a>
     </td>
     <td>
-      Issue Link
+      Developed the communication plan detailing meeting schedules and platforms for effective team coordination.
     </td>
     <td>
-      Wiki Link
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/7">#7</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
     </td>
 </tr>
 <tr>
     <td>
-      Contribution
+      Compiled a comprehensive personal wiki page to document weekly contributions and progress.
     </td>
     <td>
-      Issue Link
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/18">#18</a>
     </td>
     <td>
-      Wiki Link
+      <a href="https://github.com/">link</a>
     </td>
 </tr>
+<tr>
+    <td>
+      Conducted thorough research on repositories, identifying valuable resources to incorporate into the team's wiki.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/22">#22</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Investigated GitHub's Project Feature, assuming responsibility for the setup and management of the team's project page.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/54">#54</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched web development fundamentals to enrich the team's wiki with essential information prior to project initiation.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/61">#61</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Formulated the Responsibility Assignment Matrix, delineating roles and responsibilities within the team.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/71">#71</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Authored detailed user scenarios to guide the development process and enhance understanding of the project's end-users.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Drafted the project plan section of the report, outlining objectives, timelines, and deliverables.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/79">#79</a>
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Consistently participated in all team meetings, contributing valuable insights and fostering collaborative discussion.
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Designed the Gantt Chart to visually represent the project timeline and key milestones.
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      <a href="https://github.com/">link</a>
+    </td>
+</tr>
+
 <tr>
     <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul">Taha Ensar Kukul</a> 
