@@ -82,6 +82,8 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Updating personal weekly effort table with the latest changes. | Wiki | 20 min | 20 min |
 | Creating another scenario and writing it into a Wiki page called Scenario 4 | Wiki | 90 min | 90 min |
 | Initializing and editing some minor things at Wiki page and sidebar | Wiki | 20 min | 20 min |
+| Updating RAM with my tasks. | Wiki | 10 min | 10 min |
+| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report. | Wiki | 30 min | 30 min |
 
 
 </details>
