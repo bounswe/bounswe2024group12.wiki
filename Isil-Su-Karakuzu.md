@@ -98,14 +98,22 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 | Attending to the group meeting. | Meeting | 90 min | 90 min |
 | Taking notes for Meeting 5. | Meeting | 90 min | 90 min |
 | Adding Meeting 5 notes to wiki. | Wiki | 25 min | 35 min |
-| Updating personal weekly effort tables with the latest changes. | Wiki | 15 min | Not finished yet. |
-| Opening, closing and checking completeness of issues. | Issues | 60 min | Not finished yet. |
+| Updating personal weekly effort tables with the latest changes. | Wiki | 15 min | 15 min |
+| Opening, closing and checking completeness of issues. | Issues | 60 min | 150 min |
 | Creating a poll for deciding on the timing for the next meeting on Friday. | Organizing | NA | 5 min |
-| Analyzing the "Game" domain by examining related software systems, documenting observations of their features, specifically noting any missing elements. | Research | 180 min | Not finished yet. |
-| Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Documentation | 180 min | Not finished yet. |
+| Analyzing the "Game" domain by examining related software systems, documenting observations of their features, specifically noting any missing elements. | Research | 180 min | 120 min |
 | Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Documentation | 180 min | Not finished yet. |
 | Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Organizing | NA | 5 min |
-| Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Organizing | NA | 5 min |
-| Drafting a list of questions covering domain search, mockup, requirements, and scenario-derived inquiries. | Documentation | 30 min | Not finished yet. |
-
+| Drafting a list of questions covering domain search, mockup, requirements, and scenario-derived inquiries. | Documentation | 30 min | 30 min |
+| Attending to the Extra Meeting. | Meeting | 150 min | 150 min |
+| Taking notes for Extra Meeting. | Meeting | 150 min | 150 min |
+| Adding Extra Meeting notes to wiki. | Wiki | 25 min | 25 min |
+| Attending to the Customer Meeting. | Meeting | 60 min | 60 min |
+| Taking notes for Customer Meeting. | Meeting | 25 min | 25 min |
+| Adding Customer Meeting notes to wiki. | Wiki | 25 min | 25 min |
+| Adding answers to Elicitation Questions on the wiki. | Wiki | 40 min | 40 min |
+| Updating RAM with my tasks. | Wiki | 15 min | 15 min |
+| Dividing tasks for Milestone 1 Report and ensuring their completion. | Wiki | 45 min | 45 min |
+| Completing '4. Evaluation of Tools and Processes' section for Milestone 1 Report. | Wiki | 75 min | 75 min |
+| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report. | Wiki | 60 min | Not finished yet. |
 </details>
