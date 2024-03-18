@@ -17,6 +17,7 @@ Communication will take place through a series of online and face-to-face meetin
 
 
 ## 📝 Meeting Notes
+* [Customer Meeting ‐ 17.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Customer-Meeting-%E2%80%90-17.03.2024)
 * [Extra Meeting ‐ 15.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Extra-Meeting-%E2%80%90-15.03.2024)
 * [Meeting #5 ‐ 13.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%235-%E2%80%90-13.03.2024)
 * [Meeting #4 ‐ 06.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%234-%E2%80%90-06.03.2024)
