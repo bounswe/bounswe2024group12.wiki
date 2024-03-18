@@ -253,7 +253,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "3">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
     <td>
       Actively attended to the weekly and other meetings except meeting 5 and customer meeting
@@ -262,7 +262,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       -
     </td>
     <td>
-      [First Meeting](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024)
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024">First Meeting</a>
     </td>
 </tr>
 <tr>
@@ -278,13 +278,13 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Actively participated in discussion in our communication channels. Discussed the assignments and gave feedback to other team members while considering their feedbacks as well. Regularly checked our wiki page and made sure whether it is correct and complete.
+      Actively participated in discussions in our communication channels. Discussed the assignments and gave feedback to other team members while considering their feedbacks as well. Regularly checked our wiki page and made sure whether it is correct and complete.
     </td>
     <td>
       -
     </td>
     <td>
-      [Our Wiki Page](https://github.com/bounswe/bounswe2024group12/wiki)
+      -
     </td>
 </tr>
 <tr>
