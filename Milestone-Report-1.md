@@ -594,7 +594,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       <a href="https://github.com/bounswe/bounswe2024group12/issues/7">#7</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan">Communication Plan</a>
     </td>
 </tr>
 <tr>
@@ -605,18 +605,19 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       <a href="https://github.com/bounswe/bounswe2024group12/issues/18">#18</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar">Wiki link</a>
     </td>
 </tr>
 <tr>
     <td>
       Conducted thorough research on repositories, identifying valuable resources to incorporate into the team's wiki.
+     I added React repository to researches. 
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/22">#22</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research">Wiki link</a>
     </td>
 </tr>
 <tr>
@@ -627,18 +628,18 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       <a href="https://github.com/bounswe/bounswe2024group12/issues/54">#54</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      Wiki link
     </td>
 </tr>
 <tr>
     <td>
-      Researched web development fundamentals to enrich the team's wiki with essential information prior to project initiation.
+      Researched web development with Asya Su Şen, fundamentals to enrich the team's wiki with essential information prior to project initiation. Because web development has a crucial role in any request based application. A added also some useful materials and create the research page structure.
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/61">#61</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research">Wiki link</a>
     </td>
 </tr>
 <tr>
@@ -649,29 +650,29 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       <a href="https://github.com/bounswe/bounswe2024group12/issues/71">#71</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix">Wiki link</a>
     </td>
 </tr>
 <tr>
     <td>
-      Authored detailed user scenarios to guide the development process and enhance understanding of the project's end-users.
+      Authored detailed user scenarios with Arda and Yusuf to guide the development process and enhance understanding of the project's end-users.
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenarios">link</a>
     </td>
 </tr>
 <tr>
     <td>
-      Drafted the project plan section of the report, outlining objectives, timelines, and deliverables.
+      Drafted the project plan section of the report, outlining objectives, timelines, and deliverables. Organized the our Project page and added some specialized fields and subfields.
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/79">#79</a>
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/orgs/bounswe/projects/50">Wiki link</a>
     </td>
 </tr>
 <tr>
@@ -682,7 +683,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       -
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      Wiki link
     </td>
 </tr>
 <tr>
@@ -693,7 +694,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       -
     </td>
     <td>
-      <a href="https://github.com/">link</a>
+      <a href="https://github.com/orgs/bounswe/projects/50/views/4">Wiki link</a>
     </td>
 </tr>
 
