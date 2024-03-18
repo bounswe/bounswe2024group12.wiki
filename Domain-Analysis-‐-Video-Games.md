@@ -83,19 +83,17 @@ We identified a list of websites that have intersections with our ideas and focu
 * We aim to create a similar website for films, but with improved friend and follower activity features, which are crucial in gaming communities. Additionally, implementing game lists sounds like a promising and exciting idea.
 
 ## [IGDB](https://www.igdb.com/)
-* 
+* IGDB is a gaming website similar to Infinite Backlog which is operated by Twitch.
+* IGDB main page has a section for most anticipated games.<br>
+<a href="https://ibb.co/QCxJYCY"><img src="https://i.ibb.co/k9PGq9q/anticip.png" alt="anticip" border="0"></a>
+* IGDB also provides a free API. This API is pretty comprehensive and free for non-commercial usage. <br>
+<a href="https://ibb.co/6vkkQ4w"><img src="https://i.ibb.co/HNjjZr4/APII.png" alt="APII" border="0"></a>
 
 ## [Steam](https://store.steampowered.com/)
-*
+* Steam is mainly a game store with different community and review functionalities.
+* Steam shows different categories to promote players to explore different games. <br>
+<a href="https://ibb.co/sbxZW48"><img src="https://i.ibb.co/BcW9nJ0/cat.png" alt="cat" border="0"></a>
+* Steam shows a huge number of metadata about the game. <br>
+<a href="https://ibb.co/bvfDTq8"><img src="https://i.ibb.co/kDdvjkW/metada.png" alt="metada" border="0"></a>
 
-## [Backloggd](https://www.backloggd.com/)
-*
-
-## [GG|](https://ggapp.io/)
-*
-
-## [RAWG](https://rawg.io/)
-*
-
-## [GameTrack](https://gametrack.app/)
-*
+> Remaining websites are very similar to Infinite Backlog, so we are not including them in the report.
