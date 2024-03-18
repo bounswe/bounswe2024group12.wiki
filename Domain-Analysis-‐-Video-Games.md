@@ -16,15 +16,24 @@ We identified a list of websites that have intersections with our ideas and focu
 ## [Infinite Backlog](https://infinitebacklog.net/)
 * Infinite Backlog is a very extensive review website and has many other features. <br>
 * Infinite Backlog opens with a main page that asks you to sign up; however, it still allows browsing without signing up. <br>
+<a href="https://ibb.co/16VzSRk"><img src="https://i.ibb.co/KwZK1VJ/main.png" alt="main" border="0"></a># 
 * Sign up page asks for username, email and password. When user fills those it sends confirmation email and redirects to login page and asks user to login. After that you need to confirm your email.<br>
-* It lets users to import their games from other platforms.
-* Main page has three feeds, posts from friends, posts related favorite games, post from everyone.
-* In collection section users see their games. They can change the game status to playing or played. These selections also allow user to select completion rate.
-* There is ordinary wishlist, game achievements, and lists. Site has its own badges and collects stats. There are challenges about finishing list of games.
+* It lets users to import their games from other platforms.<br>
+<a href="https://ibb.co/LnNt5PQ"><img src="https://i.ibb.co/nzPcC03/import.png" alt="import" border="0"></a>
+* Main page has three feeds, posts from friends, posts related favorite games, post from everyone.<br>
+<a href="https://ibb.co/tK8Vxxs"><img src="https://i.ibb.co/YQpHyyk/feed.png" alt="feed" border="0"></a>
+* In collection section users see their games. They can change the game status to playing or played. These selections also allow user to select completion rate.<br>
+<a href="https://ibb.co/3sVCpbp"><img src="https://i.ibb.co/YWJLcSc/completation.png" alt="completation" border="0"></a>
+* There is ordinary wishlist, game achievements, and lists. Site has its own badges and collects stats. There are challenges about finishing list of games.<br>
+<a href="https://ibb.co/F4SKbQw"><img src="https://i.ibb.co/qYtdMHs/challenges.png" alt="challenges" border="0"></a>
 * List have the same page design with Letterboxd.
-* There is leaderboard for having playing much games etc.
+* There is leaderboard for having playing much games etc.<br>
+<a href="https://ibb.co/qdXtgT2"><img src="https://i.ibb.co/FKNSYRd/leaderboard.png" alt="leaderboard" border="0"></a>
 * They support cross platform games and game services.
-* Game pages are very detailed, one can go from one game to another following hyperlinks. However, they don't provide any information about people who worked on the game. Also even though the these hyperlinks (genres, developer etc.) lead to different beautiful interfaces they are limited on the variance.
+* Game pages are very detailed, one can go from one game to another following hyperlinks. However, they don't provide any information about people who worked on the game. Also even though the these hyperlinks (genres, developer etc.) lead to different beautiful interfaces they are limited on the variance.<br>
+<a href="https://ibb.co/XtBFb9G"><img src="https://i.ibb.co/dD9krSH/game.png" alt="game" border="0"></a>
+<a href="https://ibb.co/W3Qnxpn"><img src="https://i.ibb.co/6Z2YnJY/birdview.png" alt="birdview" border="0"></a>
+<a href="https://ibb.co/8m7D3fD"><img src="https://i.ibb.co/WH2W9MW/developer.png" alt="developer" border="0"></a>
 * Users can not only review and rate games but also casually post about them (similar to twitter but no pictures).
 * Users can add each other as friends.
 * They don't have a mobile app.
