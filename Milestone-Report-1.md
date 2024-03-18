@@ -70,29 +70,129 @@
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "20">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz">Ahmet Firat Gamsiz</a> 
     <td>
-      Contribution
+      Actively participated in weekly meetings and also an extra meeting.
     </td>
     <td>
-      Issue Link
+      -
     </td>
     <td>
-      Wiki Link
+      -
     </td>
 </tr>
 <tr>
     <td>
-      Contribution
+     Created, closed and reviewed completeness of personal and group issues and contributed to keep them tidy.
     </td>
     <td>
-      Issue Link
+      -
     </td>
     <td>
-      Wiki Link
+      -
     </td>
 </tr>
+<tr>
+    <td>
+     Regularly reviewed personal and team mates work. Gave feedback and ideas to improve the quality of work. Also communicated with other teams' members and analysed previous years' teams' repositories regularly. 
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      -
+    </td>
+</tr>
+<tr>
+    <td>
+      Made templates for repository research and useful resources pages. Also included five resources with their descriptions.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/3">#3</a> and <a href="https://github.com/bounswe/bounswe2024group12/issues/5">#5</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research-Template">Repository Research Template</a> and <a href="https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resource-Template">Useful Resources Template</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Created my personal page. Regularly filled personal effort segment.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/20">#20</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz">My personal wiki page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched some interesting repositories on GitHub. Decided on reporting an open source machine learning library called Transformers. Wrote repository research report following the template.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/19">#19</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research#transformers">Repository Research Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched about issue types and templates. Created an issue template in the wiki page
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/12">#12</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Issue-Template">Template page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched linked data, semantic web and Wikidata. Wrote a research report on Wiki.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/57">#57</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research">Wikidata Research</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Brainstormed about domain ideas. Came up with the domain idea of "video games".
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      -
+    </td>
+</tr>
+<tr>
+    <td>
+      Prepared meeting agenda before meetings. Analysed what needs to be discussed and estimated how long it will take.
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      -
+    </td>
+</tr>
+<tr>
+    <td>
+      Conducted domain analysis. Signed up to different websites related to video games or item logging. Inspected different pages and functionalities of those webpages. Wrote down a domain analysis report. Also conducted requirements elicitation after analysis, produced and presented a template of requirements to the team.
+    </td>
+    <td>
+     <a href="https://github.com/bounswe/bounswe2024group12/issues/65">#65</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Domain-Analysis-%E2%80%90-Video-Games">Domain Analysis Page</a>
+    </td>
+</tr>
+
 <tr>
     <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a> 
