@@ -367,7 +367,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 
 
 <tr>
-    <td rowspan = "9">
+    <td rowspan = "11">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
     <td>
       Actively attended to the weekly and other meetings except meeting 5 and customer meeting
@@ -453,7 +453,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       <a href="https://github.com/bounswe/bounswe2024group12/issues/60">#60</a>
     </td>
     <td>
-      <a href="hhttps://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research">Wikidata Research Page</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research">Wikidata Research Page</a>
     </td>
 </tr>
 <tr>
@@ -465,6 +465,28 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
     <td>
       -
+    </td>
+</tr>
+<tr>
+    <td>
+      Conducted and written scenarios with Yusuf, Batuhan, and Soner. Researched about how can we write scenarios. Written Scenario 1 according to the requirements, so that we can use it as a template. Communicated with other team members responsible for this task and organized them.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1">Scenario 1</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      While writing scenarios, I thought about some elicitation questions and added it to our collaborative document so that we can ask them in the customer meeting.
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions</a>
     </td>
 </tr>
 <tr>
