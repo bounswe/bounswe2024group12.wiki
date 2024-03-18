@@ -29,11 +29,274 @@
 
 ## 2. Project Plan
 ## 3. Table of Work Done by Each Team Member
+
+<table>
+  <tr>
+    <td>
+      Team Member
+    </td>
+    <td >
+      Contribution
+    </td>
+    <td >
+      Issue Link
+    </td>
+    <td >
+      Wiki Link (If Applicable)
+    </td>
+  </tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir">Ahmet Bayir</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz">Ahmet Firat Gamsiz</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu">Isil Su Karakuzu</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok">Mehmet Batuhan Cok</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar">Soner Kuyar</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul">Taha Ensar Kukul</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td rowspan = "2">
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun">Yusuf Aygun</a> 
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Contribution
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+</table>
+
 ## 4. Evaluation of Tools and Processes
 ### 4.1. Github
+GitHub is a platform for sharing and collaborating on software code. We chose GitHub for our project due to its useful features, including issue tracking and wiki. GitHub's issue tracking helped us manage tasks and address project-related concerns efficiently. Additionally, the wiki feature provided a centralized space for documentation, making project resources easily accessible to all team members. Overall, GitHub streamlined our project management process, promoting collaboration and organization.
 ### 4.2. Discord
+Discord is a popular communication platform for text, voice, and video chat, used by gamers and diverse communities. We chose Discord for communication because it's user-friendly and offers both messaging and voice chat. Its ability to organize topics into different text channels helped us collaborate effectively, ensuring everyone stayed informed. Discord's popularity and frequent use among team members made it the natural choice for our communication platform.
 ### 4.3. ProjectLibre
-### 4.4. Google Docs
+### 4.4. Google Drive & Docs
+Google Docs and Drive, services by Google, offer document creation, collaboration, and storage solutions. Docs is an online word processor for real-time collaboration, while Drive provides cloud storage accessible from any device. Their integration enables seamless document creation and collaboration. We used Google Docs and Drive to organize meeting notes, research documents, and materials, ensuring effective collaboration and preventing information loss. By integrating content from Google Docs, rather than directly editing our wiki page, we maintained its quality and consistency.
 ### 4.5. Figma
+Figma is a design tool for creating and collaborating on digital designs, like websites and mobile apps. It enables real-time collaboration and offers various templates. We chose Figma for its wide template range, simplifying design work. Despite our lack of experience with Figma, its industry acceptance motivated us to learn and use it, presenting a valuable challenge.
 ### 4.6. Team Meetings
+Every Wednesday at 20:30, the entire team gathers to discuss the week's topics and tasks. These meetings take place on Google Meet and typically last for an hour. Before each meeting, we outline the discussion topics and estimate the time needed for each topic to prevent meetings from running longer than expected and becoming tiring. During the meeting, we review our agenda and allocate tasks that arise from it. A designated note-taker records notes and tasks, including deadlines and responsible team members. These meeting notes are later organized and added to the wiki for reference and examination. Team members can access the document file even if the meeting notes are not directly on the wiki, ensuring continuous teamwork.
 ### 4.7. Issue Management
