@@ -367,7 +367,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 
 
 <tr>
-    <td rowspan = "11">
+    <td rowspan = "13">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag">Arda Yalcindag</a> 
     <td>
       Actively attended to the weekly and other meetings except meeting 5 and customer meeting
@@ -487,6 +487,28 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Written the "Executive Summary" part of the Milestone Report 1 except the "Status of Deliverables" part. Also filled my personal part in the "Work Done" section.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/78">#78</a> and <a href="https://github.com/bounswe/bounswe2024group12/issues/83">#83</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1">Milestone Report 1</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Ensured that Milestone 1 criteria is met by checking our repository and communicating with my team members.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/70">#70</a>
+    </td>
+    <td>
+      -
     </td>
 </tr>
 <tr>
