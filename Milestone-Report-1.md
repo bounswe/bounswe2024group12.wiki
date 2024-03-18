@@ -2,7 +2,7 @@
 ## <u>Group 12</u><br>
 ###  Contributors:
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
-* ?
+* [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
 * ?
 
 ## 1. Executive Summary
