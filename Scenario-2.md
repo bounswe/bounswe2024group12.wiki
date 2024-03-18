@@ -32,3 +32,24 @@
 5. Then he decides to make a list that collects all of his reviews in a single place and clicks on `new list` button. He adds games that he reviewed to his list and makes the list public for all users because he wants his followers to make use of his reviews.
 
 6. After achieving his goals of making a review and creating a new list, he logs out and leaves the site.
+
+
+## Acceptance Criteria
+(will finish soon)
+
+1.2.2.2 System shall provide lexical search for games and property values (genre, director, developer, etc.) available in Wikidata API.
+
+1.2.4.1. System shall retrieve game logo from IGDB API.
+
+1.2.4.2. System shall retrieve game name, (if exists) one or two alternative names and a short description from Wikidata API.
+
+1.2.4.3. System shall retrieve longer description, (if available) in-game photos and videos from IGDB API.
+
+1.2.4.4. System shall calculate the overall rating of the game and display.
+
+
+
+
+
+
+
