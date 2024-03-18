@@ -21,7 +21,7 @@ Our project is a platform about video games where video game enthusiasts can rev
 | Domain Analysis and Research | Completed | Pages under Research section
 | Requirements | Completed | [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements) |
 | Responsibility Assignment Matrix | Completed | [RAM](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
-| Project Plan | ??? | ??? |
+| Project Plan | Up to date |[Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan) 
 | Mockups | ??? | ??? |
 | Scenarios | Completed | [Scenarios](https://github.com/bounswe/bounswe2024group12/wiki/Scenarios)|
 | Issues | Created when necessary | Accessible at repository |
@@ -30,6 +30,7 @@ Our project is a platform about video games where video game enthusiasts can rev
 ### 1.4. Challenges Encountered
 
 ## 2. Project Plan
+Project plan can be accessible from [here](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
 ## 3. Table of Work Done by Each Team Member
 
 <table>
