@@ -74,13 +74,14 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Preparing meeting agenda before meetings | Organizing | 60 min | 60 min |
 | Domain analysis for video-games domain and determine functionalities | Research | 120 min | 180 min | 
 | Checking repository and informing people if something wrong or missing | Organizing | 60 min | 60 min |
-| Checking in with team members for task details and progress | Organizing | ? | 60 min |
+| Checking in with team members for task details and progress | Organizing | ? | 90 min |
 | Working on the domain analysis and requirements elicitation with Isil | Discussion | 120 min | 60 min |
 | Group meeting to finalize main functionalities of the SIB | Meeting | 90 min | 150 min |
 | Requirements Specification with Orhan and Asya Su | Wiki | 120 min | 180 min |
 | Fixing minor things across Wiki page | Wiki | 60 min | 60 min |
 | Writing an outline for milestone report | Wiki | 30 min | 30 min |
 | Writing domain analysis report | Wiki | 60 min | 60 min |
+| Writing work done section in milestone report | Wiki | 120 min | 120 min |
 
 
 </details>
