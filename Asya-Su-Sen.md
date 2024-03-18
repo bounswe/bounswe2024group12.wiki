@@ -71,3 +71,19 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 
 </details>
 
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 90 min | 90 min |
+| Research about common game info api's to understand the requirements for the project | Research | 60 min | 60 min |
+| Requirements Specification with Orhan and Ahmet Firat | Wiki | 120 min | 200 min |
+| Research about non functional requirements | Research | 60 min | 50 min |
+| Checking in with team members for task details and progress in shared tasks | Organizing | 10 min | 10 min |
+| Controlling requirements specifications according to feedback | Wiki | 30 min | 30 min |
+
+
+</details>
