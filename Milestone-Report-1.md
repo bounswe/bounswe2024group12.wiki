@@ -808,27 +808,60 @@ Initiated the initial group meeting and consistently participated in all subsequ
 </tr>
 
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "5">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul">Taha Ensar Kukul</a> 
     <td>
-      Contribution
+  Actively participated in the weekly meetings.
     </td>
     <td>
-      Issue Link
+-
     </td>
     <td>
-      Wiki Link
+-
     </td>
 </tr>
 <tr>
     <td>
-      Contribution
+      Researched end learned more about Git. 
     </td>
     <td>
-      Issue Link
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/45">#45</a>
     </td>
     <td>
-      Wiki Link
+-
+    </td>
+</tr>
+<tr>
+    <td>
+      Set up my personal info page. 
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/38">#38</a>
+    </td>
+    <td>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul">Wiki Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+Edited the meeting notes. Added the related issue link to the decision which was concluded in the meeting.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/48">#48</a>
+    </td>
+    <td>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024">Wiki Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched more about API's and the usage of them
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/62">#62</a>
+    </td>
+    <td>
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Application-Programming-Interface-(API)-Research">Wiki Page</a>
     </td>
 </tr>
 <tr>
