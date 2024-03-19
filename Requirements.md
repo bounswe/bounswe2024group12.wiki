@@ -47,7 +47,7 @@ user.<br>
 
 * <summary><strong>1.1.2. User Interaction </strong></summary>
 
-  * 1.1.2.1. Users shall be able to between pages.<br>
+  * 1.1.2.1. Users shall be able to navigate between pages.<br>
     > 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)<br>
     > 1.1.2.1.2. Users shall be able to navigate to the lists page.<br>
     > 1.1.2.1.3. Users shall be able to navigate to the games page.<br>
@@ -61,15 +61,18 @@ user.<br>
 
 * <summary><strong>1.1.3. Logged in User Interaction</strong></summary>
  
-  * 1.1.3.2. Game Page<br>
+  * 1.1.3.2. Game Interactions<br>
     > 1.1.3.2.1. Logged in users shall be able to like a game while it is not liked.<br>
     > 1.1.3.2.2. Logged in users shall be able to unlike a game while it is liked.<br>
     > 1.1.3.2.3. Logged in users shall be able to add a game to their playlist while it is not added.<br>
     > 1.1.3.2.4. Logged in users shall be able to remove a game from their playlist while it is added.<br>
     > 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.<br>
     > 1.1.3.2.6. Logged in users shall be able to remove a game from their custom lists.<br>
-  * 1.1.3.3. List Page<br>
+    > 1.1.3.2.7. Logged in users shall be able to review a game.<br>
+    > 1.1.3.2.8. Logged in users 
+  * 1.1.3.3. List Interactions<br>
     > 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.<br>
+    > 1.1.3.3.2. Logged in users shall be able to create custom lists.
   * 1.1.3.4. Registered Users’ Profile Page<br>
     > 1.1.3.4.1. Logged in users shall be able to report other users for hate, toxicity, discrimination, violence, etc.<br>
     > 1.1.3.4.2. Logged in users shall be able to block other users because of hate, toxicity, discrimination, violence, etc.<br>
@@ -77,6 +80,12 @@ user.<br>
     > 1.1.3.5.1. Logged in users shall be able to change their profile picture.<br>
     > 1.1.3.5.2. Logged in users shall be able to select up to a certain number of favorite games.<br>
     > 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).<br>
+  * 1.1.3.6. Friends and Followers<br>
+    > 1.1.3.6.1. Logged in users shall be able to follow other registered users.<br>
+    > 1.1.3.6.2. Logged in users should be able to befriend other registered users.<br>
+  * 1.1.3.7. Review Interactions<br>
+    > 1.1.3.7.1. Logged in users shall be able to view the reviews of users they follow in the main page.<br>
+    > 1.1.3.7.2. Logged in users should be able to view the reviews of their friends in the main page.<br>
 
 * <summary><strong>1.1.4. Admin Interaction</strong></summary>
  
