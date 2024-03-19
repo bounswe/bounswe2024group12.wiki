@@ -34,6 +34,7 @@
   - [Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-3)
   - [Scenario 4](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4)
   - [Scenario 5](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-5)
+- [Mockups](https://github.com/bounswe/bounswe2024group12/wiki/Mockups)
 - <strong>[Milestone Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1)</strong>
 
 
