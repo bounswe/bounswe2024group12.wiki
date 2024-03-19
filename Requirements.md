@@ -1,4 +1,3 @@
-(Will finish this page soon)
 # <strong>Glossary</strong>
 
 - Application: Unnamed social and semantic game cataloging service.
@@ -93,6 +92,7 @@ user.<br>
     * 1.1.4.3. The admin shall be able to edit public list names.<br>
     * 1.1.4.4. The admin shall be able to edit reviews.<br>
     * 1.1.4.5. The admin shall be able to change users’ profile pictures.<br>
+    * 1.1.4.6. The admin shall be able to ban a registered user for a certain period of time.<br>
 
 
 </details>
