@@ -622,6 +622,8 @@ Initiated the initial group meeting and consistently participated in all subsequ
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a>
+    <br>
+      (edited and completed by others)
     </td>
 </tr>
 <tr>
