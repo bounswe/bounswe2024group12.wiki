@@ -65,16 +65,14 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
   </tr>
 <tr>
-    <td rowspan = "3">
+    <td rowspan = "5">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir">Ahmet Bayir</a> 
     <td>
       Actively participated in weekly meetings and also an extra meeting.
     </td>
     <td>
-      Issue Link
     </td>
     <td>
-      Wiki Link
     </td>
 </tr>
 <tr>
@@ -82,10 +80,8 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       Researching about API types then adding to useful resources
     </td>
     <td>
-      Issue Link
     </td>
     <td>
-      Wiki Link
     </td>
 </tr>
 <tr>
@@ -98,6 +94,26 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     <td>
       Wiki Link
     </td>
+</tr>
+<tr>
+    <td>
+      Designing mockups with Taha and Isil
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+</tr>
+<tr>
+	<td>
+  	Wrote the work done section of milestone report 1.
+	</td>
+	<td>
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/86">#86</a> 
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1">Milestone Report 1</a>
+	</td>
 </tr>
 <tr>
     <td rowspan = "14">
