@@ -365,6 +365,18 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
 	<td>
+  	 Giving feedback to the mockup according to the requirements 
+	</td>
+	<td>
+   	-
+	</td>
+	<td>
+ 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Mockup">Mockup Page</a>
+	</td>
+</tr>
+
+<tr>
+	<td>
   	Wrote the work done section of milestone report 1.
 	</td>
 	<td>
