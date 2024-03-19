@@ -568,29 +568,74 @@ Initiated the initial group meeting and consistently participated in all subsequ
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "6">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok">Mehmet Batuhan Cok</a> 
     <td>
-      Contribution
+      Participated in pre-planned weekly meetings.
     </td>
     <td>
-      Issue Link
+      -
     </td>
     <td>
-      Wiki Link
+      -
     </td>
 </tr>
 <tr>
     <td>
-      Contribution
+      Conducted research on Git
     </td>
     <td>
-      Issue Link
+      -
     </td>
     <td>
-      Wiki Link
+      -
     </td>
 </tr>
+<tr>
+    <td>
+      Initialized wiki and created general outline
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/2">#2</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki">Wiki</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Conducted research on the Tensorflow GitHub repository that I previously used.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/28">#28</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research">Repository Research</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Initialized requirements page with Yusuf
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/56">#56</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Writed user scenario for application
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-3">Scenario-3</a>
+    </td>
+</tr>
+
 <tr>
     <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a> 
