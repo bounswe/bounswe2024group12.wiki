@@ -4,6 +4,8 @@
 
 ***Name***: Sara Henderson
 
+![Sara henderson](https://i.ibb.co/m5h8Fyh/saraa-henderson.webp)
+
 ***Age***: 22
 
 ***Occupation***: Student of Economics department at Texas Tech University
