@@ -74,6 +74,23 @@
 
 * <summary><strong>1.1.3. Logged in User Interaction</strong></summary>
 
+    * 1.1.3.2. Game Page
+        * Logged in users shall be able to like a game while it is not liked.
+        * Logged in users shall be able to unlike a game while it is liked.
+        * Logged in users shall be able to add a game to their playlist while it is not added.
+        * Logged in users shall be able to remove a game from their playlist while it is added.
+        * Logged in users shall be able to add a game to one of their custom lists.
+        * Logged in users shall be able to remove a game from their custom lists.
+    * 1.1.3.3. List Page
+        * Logged in users shall be able to change a list that they have created from public to private or vice versa.
+    * 1.1.3.4. Registered Users’ Profile Page
+        * Logged in users shall be able to report other users for hate, toxicity, discrimination, violence, etc.
+        * Logged in users shall be able to block other users because of hate, toxicity, discrimination, violence, etc.
+    * 1.1.3.4. Profile Settings
+        * Logged in users shall be able to change their profile picture.
+        * Logged in users shall be able to select up to a certain number of favorite games.
+        * Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).
+* 1.1.4. Admin Interaction
  
 
 </details>
