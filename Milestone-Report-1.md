@@ -685,7 +685,7 @@ Initiated the initial group meeting and consistently participated in all subsequ
 </tr>
 
 <tr>
-    <td rowspan = "5">
+    <td rowspan = "6">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a> 
     <td>
       Actively participated in weekly meetings, an extra meeting this week, and the customer meeting we had with the TA.
@@ -740,6 +740,17 @@ Initiated the initial group meeting and consistently participated in all subsequ
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements Page</a> and <a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions Page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Did research on mobile applicaiton development. Created the report wiki page for it.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/59">#59</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Mobile-Development-Research">Mobile Development Research</a>
     </td>
 </tr>
 <tr>
