@@ -88,6 +88,12 @@ user.<br>
 
 * <summary><strong>1.1.4. Admin Interaction</strong></summary>
  
+    * 1.1.4.1. The admin shall be able to delete user accounts.<br>
+    * 1.1.4.2. The admin shall be able to delete reviews.<br>
+    * 1.1.4.3. The admin shall be able to edit public list names.<br>
+    * 1.1.4.4. The admin shall be able to edit reviews.<br>
+    * 1.1.4.5. The admin shall be able to change users’ profile pictures.<br>
+
 
 </details>
 
