@@ -37,7 +37,7 @@
 
 6. While adding Endless Dungeon to the Games to Play list, which he heard about the game from a friend, he noticed he could click the name of the game. After clicking, he is directed to the `page of the game`.
 
-7. Along with information regarding the game, he noticed there is a `rating` for the game and it is quite low. Immediately after that, he noticed a `reviews` section for the game. He enters this section and `filters` the reviews so that only the reviews with one star are shown. After reading a couple of reviews, he decided to remove this game from his Games to play list.
+7. Along with information regarding the game, he noticed there is a `rating` for the game and it is quite low. Immediately after that, he noticed a `reviews` section for the game. He enters this section and `filters` the reviews according to the ratings . After reading a couple of reviews, he decided to remove this game from his Games to play list.
 
 8. Finishing all the tasks he had in his mind, he decided to return to the main page and quit the website. However, on main page, there was a `Popular Games` section, and one game in there caught his attention. It was a strategy game named "Dune: Spice Wars". Knowing the Dune franchise, he directly clicked on it because he'd never heard of a strategy game related to the Dune franchise.
 
@@ -47,12 +47,26 @@
 
 ## Acceptance Criteria
 
-* 1.1.1.1 Guests shall be able to register to the application by providing their email, username, and password.
+* 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.
 
-* 1.1.3.4.1 Logged in users shall be able to change their profile picture from their profile settings page.
+* 1.1.3.5.1 Logged in users shall be able to change their profile picture.
 
-* 1.1.3.4.2 Logged in users shall be able to select up to y favorites from each class of game properties (genre, platform, developer, etc.) from their profile settings page.
+* 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).
 
-* 1.1.3.3
+* 1.1.3.3.2. Logged in users shall be able to create custom lists.
+
+* 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
+
+* 1.1.2.1.3. Users shall be able to navigate to the games page.
+
+* 1.2.4.4. System shall calculate the overall rating of the game and display.
+
+* 1.1.2.3.1. Users shall be able to view reviews made by logged in users ordered by overall likes and filter it by rating.
+
+* 1.1.3.2.4. Logged in users shall be able to remove a game from their playlist while it is added.
+
+* 1.2.3.1. System should retrieve popular and expected games from IGDB API.
+
+* 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)
 
 
