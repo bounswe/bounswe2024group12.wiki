@@ -65,7 +65,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
   </tr>
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "3">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir">Ahmet Bayir</a> 
     <td>
       Actively participated in weekly meetings and also an extra meeting.
