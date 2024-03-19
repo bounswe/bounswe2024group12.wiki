@@ -89,10 +89,8 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       Selecting optimal app for designing mockups
     </td>
     <td>
-      Issue Link
     </td>
     <td>
-      Wiki Link
     </td>
 </tr>
 <tr>
