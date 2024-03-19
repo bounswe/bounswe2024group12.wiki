@@ -1,40 +1,48 @@
 ## Persona
 
-***Name***: Emily Torres
+**Name**: Emily Torres
 
-***Age***: 34
+**Age**: 34
 
-***Occupation***: Game Developer at an independent game studio in San Francisco
+**Occupation**: Game Developer at an independent game studio in San Francisco
 
-***Background and Story***: Emily's passion for video games extends beyond playing them to understanding the mechanics, storytelling, and technology behind their creation. As a game developer for an indie studio, she has contributed to various projects and values community feedback and industry trends. Emily is constantly seeking platforms that provide insights into game development, innovative game mechanics, and industry trends to inspire her projects. She recently discovered a gaming website known for its depth of content on games, including developer interviews and property analyses, prompting her to explore it further.
+**Background and Story**: Emily is deeply passionate about the intricacies of video game design, focusing on mechanics, storytelling, and technology. Working for an indie studio, she values community feedback and seeks to keep abreast of industry trends and innovations. She has recently found a gaming website renowned for its comprehensive analysis and developer insights, which she plans to explore for inspiration and learning.
 
 ## Goals
 
-- Discover insights into the game development process of successful video game companies.
-- Learn about popular game properties and dynamics trending in the gaming industry.
-- Engage with the community to share experiences and gather opinions on game development.
-- Create a list of games with innovative mechanics and storytelling for inspiration.
+1. Gain insights into the development processes of leading video game companies.
+2. Discover current trends in game mechanics and narratives.
+3. Participate in community discussions on game development topics.
+4. Create a list of innovative games for inspiration.
 
 ## Pre-conditions
 
-- Emily is a first-time visitor to the website with a keen interest in game development insights and industry trends.
-- She is looking for a platform that offers detailed information on game development and facilitates community engagement.
+- Emily has never visited the website before and is looking for in-depth information on game development and opportunities for community engagement.
 
 ## Scenario
 
-1. Emily visits the website and is immediately drawn to its comprehensive content. She clicks the `sign up` button to register an account, eagerly filling out her profile with details about her role as a game developer and her interests in game mechanics and narrative design.
+1. Emily visits the website, intrigued by its rich content. She registers for an account, providing details about her game development background and her interests (Requirement: 1.1.1.1 to 1.1.1.1.10, 1.1.3.4).
 
-2. On the `Games Page`, Emily uses `filters` to find games developed by companies known for innovation. She reads through developer interviews and analyses of game properties for titles like "The Outer Wilds" and "Hollow Knight."
+2. She navigates to the `Games Page`, applying filters to identify games by innovative companies. She reads developer interviews and game property analyses for titles like "The Outer Wilds" and "Hollow Knight" (Requirement: 1.2.3, 1.2.4).
 
-3. Emily uses the `search` feature to look up "Innovative Mechanics in Indie Games 2023," finding a valuable list that she takes time to explore, adding notable games to her own list for inspiration.
+3. Using the `search` feature, Emily looks for "Innovative Mechanics in Indie Games 2023" and curates a list of interesting games, adding them to her inspiration list (Requirement: 1.2.2, 1.1.3.2).
 
-4. She creates a list titled "Inspiration for Innovation" on her profile, adding games with unique mechanics and storytelling, along with her personal notes on what she finds inspiring about each.
+4. She creates a list titled "Inspiration for Innovation" in her profile, documenting games with unique mechanics and storytelling elements, along with her notes on each game's inspiring aspects (Requirement: 1.1.3.3).
 
-5. In the `forums` section, Emily participates in a discussion about the impact of narrative design on player engagement, sharing her experiences and insights.
+5. In the `forums`, Emily engages in a discussion about narrative design's impact on player engagement, sharing her insights and experiences (Requirement: 1.1.2 User Interaction).
 
-6. Discovering a developer profile from one of her favorite indie titles, Emily follows the user and sends a message, aiming to connect and share ideas.
+6. Finding a developer profile from a favorite indie game, she follows the user and sends a message to connect and exchange ideas (Requirement: 1.1.2.4).
 
-7. Emily notices a `notification` about an upcoming webinar featuring a panel of developers discussing the future of game development. She RSVPs, eager to learn from industry leaders.
+7. Emily gets a `notification` about a webinar on the future of game development with a panel of developers. She RSVPs, excited to gain further insights (Requirement: 1.2.1).
 
-With a sense of accomplishment and inspiration, Emily logs out, looking forward to returning to the website for more insights and community engagement.
+Feeling inspired and accomplished, Emily logs out, looking forward to her next visit for more insights and community interaction.
 
+## Acceptance Criteria
+
+- **Registration and Profile Management**: The system must allow for user registration with unique email and username, password creation meeting specific criteria, and profile customization including interests and professional background (1.1.1.1 to 1.1.1.1.10, 1.1.3.4).
+- **Game Discovery and Analysis**: The system should provide access to detailed game analyses, developer interviews, and the ability to filter games based on innovation criteria (1.2.3, 1.2.4).
+- **Search Functionality**: The system must support semantic and lexical search functionalities for finding games and game-related content (1.2.2).
+- **List Creation and Management**: Users should be able to create, customize, and manage lists of games for personal inspiration and reference (1.1.3.3).
+- **Community Engagement**: The platform should offer forums for discussion, enabling users to engage with the community on various game development topics (1.1.2 User Interaction).
+- **Networking and Connection**: The system must facilitate user connections through following profiles and messaging (1.1.2.4).
+- **Notifications and Events**: The system should notify users of relevant events, such as webinars, and interactions within the community (1.2.1).
