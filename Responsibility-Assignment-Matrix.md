@@ -37,4 +37,8 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Prepare for meetings by outlining the agenda | ✅ | 🎯 | ✅  | ✅  | ✅  | ✅  | ✅   |✅ |✅ | ✅|
 | Take meeting notes and add them to the wiki every week | ⬜  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
 | Setting up and maintaining Discord server and Drive folder for communication | ⬜  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
-| Opening, closing and checking completeness of issues | ⬜  | ✅  | ⬜  | 👀  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  | ⬜ |
+| Opening, closing and checking completeness of issues | ⬜  | ✅  | ⬜  | 👀  | 🎯 | ⬜  | ⬜  | ✅  | ⬜  | ⬜ |
+|Creating communication plan | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+|Preparing the  project plan  | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+|Organizing, editing and keeping up to date Project page | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+
