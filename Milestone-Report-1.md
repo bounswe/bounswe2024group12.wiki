@@ -100,7 +100,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
       Designing mockups with Taha and Isil
     </td>
     <td>
-   	<a href="https://github.com/bounswe/bounswe2024group12/issues/86">#86</a> 
+   	<a href="https://github.com/bounswe/bounswe2024group12/issues/66">#66</a> 
     </td>
     <td>
     </td>
