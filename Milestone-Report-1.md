@@ -942,78 +942,23 @@ Edited the meeting notes. Added the related issue link to the decision which was
     </td>
 </tr>
 <tr>
-    <td rowspan = "9">
+    <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun">Yusuf Aygun</a> 
     <td>
-      Actively participated in weekly meetings.     
+      Initializing the requirements page by creating a template    
     </td>
     <td>
-      - 
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/56">#56</a> 
     </td>
     <td>
-      -
-    </td>
-</tr>
-<tr>
-    <td>
-      Made a research and wrote a document about a repository called ChatterBot and added it under the wiki page. 
-    </td>
-    <td>
-       <a href="https://github.com/bounswe/bounswe2024group12/issues/31">#31</a> 
-    </td>
-    <td>
-     <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research#chatterbot">ChatterBot</a> 
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a> 
+      <br>
+      (edited and completed by others)
     </td>
 </tr>
 <tr>
     <td>
-      Created a personal wiki page following the appropriate template for myself and updated it accurately to reflect my contributions weekly. 
-    </td>
-    <td>
-       <a href="https://github.com/bounswe/bounswe2024group12/issues/39">#39</a> 
-    </td>
-    <td>
-     <a href="https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun">Yusuf Aygun</a> 
-    </td>
-</tr>
-<tr>
-    <td>
-      Made some research and used appropiate resources to learn about Git and Github, practiced about using Github
-    </td>
-    <td>
-       <a href="https://github.com/bounswe/bounswe2024group12/issues/42">#42</a> 
-    </td>
-    <td>
-     -
-    </td>
-</tr>
-<tr>
-    <td>
-     Updated and organized the issue labels as discussed in meeting 2 
-    </td>
-    <td>
-       <a href="https://github.com/bounswe/bounswe2024group12/issues/51">#51</a> 
-    </td>
-    <td>
-     -
-    </td>
-</tr>
-<tr>
-    <td>
-      Initialized the requirements page by creating a template 
-    </td>
-    <td>
-       <a href="https://github.com/bounswe/bounswe2024group12/issues/56">#56</a> 
-    </td>
-    <td>
-       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a> 
-       <br>
-       (edited and completed by others)
-    </td>
-</tr>
-<tr>
-    <td>
-      Conducted and Wrote 2 user scenarios according to the requirements, communicated about scenarios section  with Arda, Batuhan, and Soner. 
+      Writing 2 user scenarios according to requirements 
     </td>
     <td>
        <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a> 
@@ -1022,28 +967,6 @@ Edited the meeting notes. Added the related issue link to the decision which was
      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2">Scenario 2</a> 
      <br>
      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4">Scenario 4</a> 
-    </td>
-</tr>
-<tr>
-    <td>
-        Brainstormed about domain ideas and proposed the domain idea of "European Footbal".
-    </td>
-    <td>
-       -
-    </td>
-    <td>
-     -
-    </td>
-</tr>
-<tr>
-    <td>
-      Regularly reviewed our repository. Time to time, communicated with some team members to check the process. Checked wiki pages and do small adjustments and corrections related to design and asthetic of the pages. Analysed previous years' repositories regularly.
-    </td>
-    <td>
-       -
-    </td>
-    <td>
-     -
     </td>
 </tr>
 </table>
@@ -1065,3 +988,5 @@ Figma is a design tool for creating and collaborating on digital designs, like w
 Every Wednesday at 20:30, the entire team gathers to discuss the week's topics and tasks. These meetings take place on Google Meet and typically last for an hour. Before each meeting, we outline the discussion topics and estimate the time needed for each topic to prevent meetings from running longer than expected and becoming tiring. During the meeting, we review our agenda and allocate tasks that arise from it. A designated note-taker records notes and tasks, including deadlines and responsible team members. These meeting notes are later organized and added to the wiki for reference and examination. Team members can access the document file even if the meeting notes are not directly on the wiki, ensuring continuous teamwork.
 #### 4.2.2 Issue Management
 We organize our project workflow mainly through GitHub's issue management system. During meetings, we divide tasks among team members and create corresponding issues in our GitHub repository. Each issue is assigned to a maximum of three members. If needed, additional sub-issues are opened by a team member to handle larger tasks. Our issue templates include a title, description, acceptance criteria, sub-issues, and reviewers. Labels are used to prioritize and categorize issues, helping ensure clarity on tasks and deadlines for team members, and allowing for a review process before completion.
+#### 4.2.3 What We Learned?
+Project development with a team of 10 proved challenging. Our main difficulty arose from confusion between Discord and WhatsApp usage, dividing the team. To address this, we established clear guidelines on tool usage, fostering better communication and problem-solving during meetings. We learned that regular communication is vital for project progress and that ambiguity can disrupt workflow. Additionally, we realized the importance of everyone following up on key project components, not just the assignees, to avoid future problems.
