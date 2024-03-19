@@ -68,7 +68,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     <td rowspan = "2">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir">Ahmet Bayir</a> 
     <td>
-      Contribution
+      Actively participated in weekly meetings and also an extra meeting.
     </td>
     <td>
       Issue Link
@@ -79,7 +79,18 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Contribution
+      Researching about API types then adding to useful resources
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Selecting optimal app for designing mockups
     </td>
     <td>
       Issue Link
