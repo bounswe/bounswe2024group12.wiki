@@ -3,7 +3,7 @@
 ***Name***: Paul Andreas
 
 
-![Paul Andreas](https://i.ibb.co/jTry3dj/paul-andreas.webp)
+![Paul Andreas](https://i.ibb.co/kxS4qpP/paul-andreas.webp)
 
 ***Age***: 28
 
