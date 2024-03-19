@@ -240,7 +240,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
 </tr>
 <tr>
-	<td rowspan = "13">
+	<td rowspan = "12">
   	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen">Asya Su Sen</a>
 	<td>
   	Actively participated in pre-planned weekly meetings.
@@ -363,18 +363,6 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
  	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions</a> and <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements Page</a>
 	</td>
 </tr>
-<tr>
-	<td>
-  	 Gave feedback to the mockup according to the requirements.
-	</td>
-	<td>
-   	<a href="https://github.com/bounswe/bounswe2024group12/issues/99">#99</a>
-	</td>
-	<td>
- 	<a href="https://github.com/bounswe/bounswe2024group12/wiki/Mockup">Mockup Page</a>
-	</td>
-</tr>
-
 <tr>
 	<td>
   	Wrote the work done section of milestone report 1.
@@ -540,32 +528,58 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 Initiated the initial group meeting and consistently participated in all subsequent meetings, including the Extra Meeting and Customer Meeting. Took detailed notes during each session and proactively communicated with the TA by asking elicitation questions. Set up a Drive folder and Discord Server for seamless communication and information sharing. Played a key role in organizing team activities and managing tasks effectively, including checking the completeness of issues. Set up polls to establish the regular meeting date and schedule extra meetings. Implemented lecture feedback into the repository accordingly. Added all meeting notes to the wiki and also added answers to elicitation questions. 
     </td>
     <td>
-      Issue Link
+<a href="https://github.com/bounswe/bounswe2024group12/issues/9">#9</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/47">#47</a>
     </td>
     <td>
-      Wiki Link
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Customer-Meeting-%E2%80%90-17.03.2024">Customer Meeting ‐ 17.03.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Extra-Meeting-%E2%80%90-15.03.2024">Extra Meeting ‐ 15.03.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%235-%E2%80%90-13.03.2024">Meeting #5 ‐ 13.03.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%234-%E2%80%90-06.03.2024">Meeting #4 ‐ 06.03.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%233-%E2%80%90-28.02.2024">Meeting #3 ‐ 28.02.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-21.02.2024">Meeting #2 ‐ 21.02.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024">Meeting #1 ‐ 16.02.2024</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions</a>
     </td>
 </tr>
 <tr>
     <td>
-      Created README and about sections for the repository. Designed a meeting notes template for consistent documentation. Enhanced wiki organization by adding a sidebar, sorting templates, and grouping similar pages together. Also, set up my personal page and updated weekly effort tables regularly.
+      Created README and about sections for the repository. Designed a meeting notes template for consistent documentation. Initialized and enhanced wiki organization by adding a sidebar, sorting templates, and grouping similar pages together. Also, set up my personal page and updated weekly effort tables regularly.
     </td>
     <td>
-      Issue Link
+<a href="https://github.com/bounswe/bounswe2024group12/issues/8">#8</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/11">#11</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/14">#14</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/15">#15</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/16">#16</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/17">#17</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/36">#36</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/82">#82</a>
     </td>
     <td>
-      Wiki Link
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Meeting-Notes-Template">Meeting Notes Template</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki">Home</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu">Isil Su Karakuzu</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/blob/main/README.md">README.md</a>,
     </td>
 </tr>
 <tr>
     <td>
       Researched and learned about Git, as well as documented a repository that I found interesting, 'Python'. Implemented issue templates in the codebase after researching them. Documented Mobile application development on the wiki through research. Participated in group discussions on domain topics and proposed ideas. Took part in the group poll to select the domain. Worked with Ahmet Firat to analyze the 'Game domain' and wrote the letterbox section with photos for the wiki.
     </td>
-    <td>
-      Issue Link
+    <td
+<a href="https://github.com/bounswe/bounswe2024group12/issues/26">#26</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/40">#40</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/43">#43</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/50">#50</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/59">#59</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/65">#65</a>
     </td>
     <td>
-      Wiki Link
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research">Repository Research</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/tree/main/.github/ISSUE_TEMPLATE">Issue Template</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Domain-Analysis-%E2%80%90-Video-Games">Domain Analysis - Video Games</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Mobile-Development-Research">Mobile Development Research</a>
     </td>
 </tr>
 <tr>
@@ -573,10 +587,14 @@ Initiated the initial group meeting and consistently participated in all subsequ
       Collaborated with Ahmet Bayir and Taha to design basic web project images using Figma for requirements, mockups, and scenarios. Updated RAM with my assigned tasks and divided responsibilities for the Milestone 1 Report, ensuring their completion. Wrote the "4. Evaluation of Tools and Processes" section and fulfilled my role in the "Table of Work Done by Each Team Member" section for the Milestone 1 Report.
     </td>
     <td>
-      Issue Link
+     <a href="https://github.com/bounswe/bounswe2024group12/issues/66">#66</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/77">#77</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/81">#81</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/issues/88">#88</a>
     </td>
     <td>
-      Wiki Link
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix">Responsibility Assignment Matrix</a>,
+<a href="https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1">Milestone Report 1</a>
     </td>
 </tr>
 <tr>
