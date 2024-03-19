@@ -2,6 +2,8 @@
 
 ***Name***: Javier Morales
 
+![Javier Morales](https://i.ibb.co/vJGjX6x/javier-morales.webp)
+
 ***Age***: 42
 
 ***Occupation***: Accountant at a company and retro gaming enthusiast.
