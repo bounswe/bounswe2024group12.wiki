@@ -25,24 +25,44 @@
 
     * 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.
         > 1.1.1.1.1. Provided email and username shall be unique.
+
         > 1.1.1.1.2. Provided email shall be valid (i.e., of the form [example@gmail.com](mailto:example@gmail.com), [example@boun.edu](mailto:example@school.edu).tr, etc.)
-        > 1.1.1.1.3. Provided username shall be at least 8, at most 16 characters.
-        > 1.1.1.1.4. Provided username shall only include letters, digits, and underscore.
+        
+> 1.1.1.1.3. Provided username shall be at least 8, at most 16 characters.
+   
+     > 1.1.1.1.4. Provided username shall only include letters, digits, and underscore.
+
         > 1.1.1.1.5. Provided username shall start with a letter.
+
         > 1.1.1.1.6. Provided password shall be at least 8, at most 32 characters.
+
         > 1.1.1.1.7. Provided password shall include at least 1 lowercase letter, 1 uppercase letter, and 1 digit.
+
         > 1.1.1.1.8. Guests shall receive a confirmation email after they enter their email, username, and password for registration.
+
         > 1.1.1.1.9. Guests shall click the confirmation link inside the confirmation email they receive to confirm their registration.
+
         > 1.1.1.1.10. Guests shall manually log in from the login page after they confirm their registration.
+
     * 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
+
     * 1.1.1.3. Logged in users shall be able to log out from the application.
+
     * 1.1.1.4. Logged in users shall be able to change their password.
+
     * 1.1.1.5. Guests shall be able to reset their password if they are registered and forget their password.
+
     * 1.1.1.6. Logged in users shall be able to delete their accounts.
+
         > 1.1.1.6.1. The profile page of a deleted account shall not be visible in the application.
-        > 1.1.1.6.2. The reviews made from a deleted account shall be visible in the application, but should not be associated with any user.
+
+        > 1.1.1.6.2. The reviews made from a deleted account shall be visible in the application, but should not be associated with any 
+user.
+
         > 1.1.1.6.3. A guest shall not be able to log in to a deleted account.
+
         > 1.1.1.6.4. The username and email of a deleted account shall be freed for another registration.
+
 
 * <summary><strong>1.1.2. User Interaction </strong></summary>
 
