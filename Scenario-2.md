@@ -2,6 +2,8 @@
 
 ***Name***: James Hamlin
 
+![James Hamlin](https://i.ibb.co/fpSgWyX/james-hamlin.webp)
+
 ***Age***: 31
 
 ***Occupation***: A game critic who has played many video games and wants to make his own game in the future.
