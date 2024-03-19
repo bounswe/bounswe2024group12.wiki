@@ -26,7 +26,7 @@
 
 1. Javier navigates to the website and clicks the `Sign Up` button. He fills out the registration form with his username, email, and password.
 
-2. After verifying his email, Javier is taken to his `profile page`, where he writes a bio highlighting his love for retro games.
+2. After verifying his email, Javier is taken to his `profile page`, where he enters his favorite genre as retro games.
 
 3. Javier goes to the `Create List` section and starts a new list titled "All-Time Favorite Retro Games". He adds games like "Super Mario", "Sonic the Hedgehog", and "Street Fighter II" providing detailed `reviews` and sharing memories associated with each game.
 
@@ -37,3 +37,23 @@
 6. Before logging out, Javier checks his `notifications` and sees that several users have liked his list and added his profile as a friend. 
 
 7. Satisfied with his experience on the website, Javier logs out, planning to return regularly to update his list, write more reviews, and engage with fellow retro game lovers.
+
+## Acceptance Criteria
+
+* 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.
+
+* 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).
+
+* 1.1.3.3.2. Logged in users shall be able to create custom lists.
+
+* 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
+
+* 1.1.3.2.7. Logged in users shall be able to review a game.
+
+* 1.2.2.1 System shall provide semantic search for usernames, lists and games.
+
+* 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.
+
+* 1.2.1.1.3. System should send a notification when a user receives a like or comment on their lists.
+
+* 1.2.1.1.1. System should send a notification when a user receives a friend request.
