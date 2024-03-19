@@ -84,6 +84,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 | Research about non functional requirements | Research | 60 min | 50 min |
 | Checking in with team members for task details and progress in shared tasks | Organizing | 10 min | 10 min |
 | Controlling requirements specifications according to feedback | Wiki | 30 min | 30 min |
+| Giving feedback to the mockup according to the requirements | Wiki | 60 min | 60 min |
 
 
 </details>
