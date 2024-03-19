@@ -23,7 +23,7 @@ Our project is a platform about video games where video game enthusiasts can rev
 | Requirements | Completed | [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements) |
 | Responsibility Assignment Matrix | Completed | [RAM](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
 | Project Plan | Up to date |[Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan) 
-| Mockups | ??? | ??? |
+| Mockups | Completed | [Mockups](https://github.com/bounswe/bounswe2024group12/wiki/Mockup) |
 | Scenarios | Completed | [Scenarios](https://github.com/bounswe/bounswe2024group12/wiki/Scenarios)|
 | Issues | Created when necessary | Accessible at repository |
 
