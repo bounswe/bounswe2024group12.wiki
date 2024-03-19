@@ -674,27 +674,61 @@ Initiated the initial group meeting and consistently participated in all subsequ
 </tr>
 
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "5">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a> 
     <td>
-      Contribution
+      Actively participated in weekly meetings, an extra meeting this week, and the customer meeting we had with the TA.
     </td>
     <td>
-      Issue Link
+      -
     </td>
     <td>
-      Wiki Link
+      -
     </td>
 </tr>
 <tr>
     <td>
-      Contribution
+      Created my personal page. Regularly filled personal effort segment.
     </td>
     <td>
-      Issue Link
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/20">#20</a>
     </td>
     <td>
-      Wiki Link
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">My personal wiki page</a>
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched some interesting repositories on GitHub. Decided to report Verilator. Wrote repository research report following the template.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/19">#19</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research#verilator">Repository Research Page</a>
+    </td>
+</tr>
+
+<tr>
+    <td>
+      Brainstormed about domain ideas. Came up with the domain idea of "technology".
+    </td>
+    <td>
+      -
+    </td>
+    <td>
+      -
+    </td>
+</tr>
+<tr>
+    <td>
+      Wrote down requirements with Firat and Asya Su (a.k.a. Requirements Specification). Wrote down some of the elicitation questions. Revised the requirements page for wording changes after customer meeting.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/67">#67</a>, <a href="https://github.com/bounswe/bounswe2024group12/issues/74">#74</a> and <a href="https://github.com/bounswe/bounswe2024group12/issues/75">#75</a>
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements Page</a> and <a href="https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions">Elicitation Questions Page</a>
     </td>
 </tr>
 <tr>
