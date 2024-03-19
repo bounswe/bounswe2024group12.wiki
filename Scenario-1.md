@@ -2,6 +2,9 @@
 
 ***Name***: Paul Andreas
 
+
+![Paul Andreas](https://i.ibb.co/jTry3dj/paul-andreas.webp)
+
 ***Age***: 28
 
 ***Occupation***: Master's student at the University of Illinois in industrial engineering
