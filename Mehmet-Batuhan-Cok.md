@@ -28,6 +28,12 @@ Hello! It's Batuhan. As a computer engineering student at Boğaziçi University,
 | Exploring and documenting a GitHub repository of interest| Research| 60 min |
 
 </details>
+<details>
+<summary>Week 2</summary>
+<br>
+
+
+</details>
 
 <details>
 <summary>Week 3</summary>
@@ -50,6 +56,19 @@ Hello! It's Batuhan. As a computer engineering student at Boğaziçi University,
 |------|------|------------|
 | Attending to the group meeting | Meeting | 70 min |
 | Initializing the requirements page for practice project | Wiki| 30 min |
+
+
+</details>
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending at the group meeting | Meeting | 90 min | 90 min |
+| Writing User Scenario| Documentation | 60 min | 50 min |
+
+
 
 
 </details>
