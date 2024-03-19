@@ -37,7 +37,6 @@
 
 
 ## Acceptance Criteria
-(will finish soon)
 
 * 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
 
