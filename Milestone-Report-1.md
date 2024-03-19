@@ -41,7 +41,7 @@ Our project is a platform about video games where video game enthusiasts can rev
 * Formalizing the contents of our platform was very challenging. It took a lot of time to decide on requirements and sometimes deciding on some small features burdened us.
 * Creating mockups was quite a challenge. It took very long to create mockups for our platform.
 ## 2. Project Plan
-Project plan can be accessible from [here](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
+Project plan can be accessible from [here](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan).
 ## 3. Table of Work Done by Each Team Member
 
 <table>
@@ -343,7 +343,7 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
 	<td>
-  	Wrote requirements specification page with Ahmet and Orhanand researched about non functional requirements.
+  	Wrote requirements specification page with Ahmet and Orhan and researched about non functional requirements.
 	</td>
 	<td>
    	<a href="https://github.com/bounswe/bounswe2024group12/issues/67">#67</a>
@@ -522,10 +522,10 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "4">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu">Isil Su Karakuzu</a> 
     <td>
-      Contribution
+Initiated the initial group meeting and consistently participated in all subsequent meetings, including the Extra Meeting and Customer Meeting. Took detailed notes during each session and proactively communicated with the TA by asking elicitation questions. Set up a Drive folder and Discord Server for seamless communication and information sharing. Played a key role in organizing team activities and managing tasks effectively, including checking the completeness of issues. Set up polls to establish the regular meeting date and schedule extra meetings. Implemented lecture feedback into the repository accordingly. Added all meeting notes to the wiki and also added answers to elicitation questions. 
     </td>
     <td>
       Issue Link
@@ -536,7 +536,29 @@ Project plan can be accessible from [here](https://github.com/bounswe/bounswe202
 </tr>
 <tr>
     <td>
-      Contribution
+      Created README and about sections for the repository. Designed a meeting notes template for consistent documentation. Enhanced wiki organization by adding a sidebar, sorting templates, and grouping similar pages together. Also, set up my personal page and updated weekly effort tables regularly.
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Researched and learned about Git, as well as documented a repository that I found interesting, 'Python'. Implemented issue templates in the codebase after researching them. Documented Mobile application development on the wiki through research. Participated in group discussions on domain topics and proposed ideas. Took part in the group poll to select the domain. Worked with Ahmet Firat to analyze the 'Game domain' and wrote the letterbox section with photos for the wiki.
+    </td>
+    <td>
+      Issue Link
+    </td>
+    <td>
+      Wiki Link
+    </td>
+</tr>
+<tr>
+    <td>
+      Collaborated with Ahmet Bayir and Taha to design basic web project images using Figma for requirements, mockups, and scenarios. Updated RAM with my assigned tasks and divided responsibilities for the Milestone 1 Report, ensuring their completion. Wrote the "4. Evaluation of Tools and Processes" section and fulfilled my role in the "Table of Work Done by Each Team Member" section for the Milestone 1 Report.
     </td>
     <td>
       Issue Link
