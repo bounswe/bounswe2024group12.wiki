@@ -1,4 +1,3 @@
-(Will finish later)
 
 ## Persona
 
@@ -44,3 +43,20 @@
 6. With her list finalized, she makes the list `public`, she then tells her friends to check the list from her page. 
 
 7. After creating her list and sharing it with her friends, Sara logs out and leaves the application.
+
+## Acceptance Criteria
+
+* 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
+
+* 1.1.2.1.3. Users shall be able to navigate to the games page.
+
+* 1.1.3.3.2. Logged in users shall be able to create custom lists.
+
+* 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
+
+* 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.
+
+* 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
+
+* 1.1.1.3. Logged in users shall be able to log out from the application.
+
