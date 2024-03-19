@@ -19,99 +19,66 @@
 ## <summary><strong>Functional</strong></summary>
 
 <details>
-<summary><strong>1.1. User requirements</strong></summary>
+<summary><strong>1.1. User</strong></summary>
 
 * <summary><strong>1.1.1. Registration and Login</strong></summary>
 
-    * 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.
-        > 1.1.1.1.1. Provided email and username shall be unique.
-        
-        > 1.1.1.1.2. Provided email shall be valid (i.e., of the form [example@gmail.com](mailto:example@gmail.com), [example@boun.edu](mailto:example@school.edu).tr, etc.)
-        
-        > 1.1.1.1.3. Provided username shall be at least 8, at most 16 characters.
-   
-        > 1.1.1.1.4. Provided username shall only include letters, digits, and underscore.
-
-        > 1.1.1.1.5. Provided username shall start with a letter.
-
-        > 1.1.1.1.6. Provided password shall be at least 8, at most 32 characters.
-
-        > 1.1.1.1.7. Provided password shall include at least 1 lowercase letter, 1 uppercase letter, and 1 digit.
-
-        > 1.1.1.1.8. Guests shall receive a confirmation email after they enter their email, username, and password for registration.
-
-        > 1.1.1.1.9. Guests shall click the confirmation link inside the confirmation email they receive to confirm their registration.
-
-        > 1.1.1.1.10. Guests shall manually log in from the login page after they confirm their registration.
-
-    * 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
-
-    * 1.1.1.3. Logged in users shall be able to log out from the application.
-
-    * 1.1.1.4. Logged in users shall be able to change their password.
-
-    * 1.1.1.5. Guests shall be able to reset their password if they are registered and forget their password.
-
-    * 1.1.1.6. Logged in users shall be able to delete their accounts.
-
-        > 1.1.1.6.1. The profile page of a deleted account shall not be visible in the application.
-
-        > 1.1.1.6.2. The reviews made from a deleted account shall be visible in the application, but should not be associated with any 
-user.
-
-        > 1.1.1.6.3. A guest shall not be able to log in to a deleted account.
-
-        > 1.1.1.6.4. The username and email of a deleted account shall be freed for another registration.
-
+  * 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.<br>
+      > 1.1.1.1.1. Provided email and username shall be unique.<br>
+      > 1.1.1.1.2. Provided email shall be valid (i.e., of the form [example@gmail.com](mailto:example@gmail.com), [example@boun.edu](mailto:example@school.edu).tr, etc.)<br>
+      > 1.1.1.1.3. Provided username shall be at least 8, at most 16 characters.<br>
+      > 1.1.1.1.4. Provided username shall only include letters, digits, and underscore.<br>
+      > 1.1.1.1.5. Provided username shall start with a letter.<br>
+      > 1.1.1.1.6. Provided password shall be at least 8, at most 32 characters.<br>
+      > 1.1.1.1.7. Provided password shall include at least 1 lowercase letter, 1 uppercase letter, and 1 digit.<br>
+      > 1.1.1.1.8. Guests shall receive a confirmation email after they enter their email, username, and password for registration.<br>
+      > 1.1.1.1.9. Guests shall click the confirmation link inside the confirmation email they receive to confirm their registration.<br>
+      > 1.1.1.1.10. Guests shall manually log in from the login page after they confirm their registration.<br>
+  * 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.<br>
+  * 1.1.1.3. Logged in users shall be able to log out from the application.<br>
+  * 1.1.1.4. Logged in users shall be able to change their password.<br>
+  * 1.1.1.5. Guests shall be able to reset their password if they are registered and forget their password.<br>
+  * 1.1.1.6. Logged in users shall be able to delete their accounts.<br>
+    > 1.1.1.6.1. The profile page of a deleted account shall not be visible in the application.<br>
+    > 1.1.1.6.2. The reviews made from a deleted account shall be visible in the application, but should not be associated with any 
+user.<br>
+    > 1.1.1.6.3. A guest shall not be able to log in to a deleted account.<br>
+    > 1.1.1.6.4. The username and email of a deleted account shall be freed for another registration.<br>
 
 * <summary><strong>1.1.2. User Interaction </strong></summary>
 
-  * <summary>1.1.2.1. Users shall be able to between pages.</summary>
-
-    > 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)
-
-    > 1.1.2.1.2. Users shall be able to navigate to the lists page.
-
-    > 1.1.2.1.3. Users shall be able to navigate to the games page.
-
-
-
-  * <summary>1.1.2.2. Users shall be able to view the lists.</summary>
-
-    > 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.
-
-
-  * <summary>1.1.2.3. Users shall be able to view a game.</summary>
-
-    > 1.1.2.3.1. Users shall be able to view reviews made by logged in users ordered by overall likes and filter it by rating.
-
-  * <summary>1.1.2.4. Users shall be able to view registered users’ profile pages </summary>
-
-    > 1.1.2.4.1. Users shall be able to view registered users’ username, profile picture, favorite games, favorite game properties (genre, platform, developer, etc.) selected by the registered user, recent games, recent reviews, popular reviews, and friends.
-
-
-    > 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
-
+  * 1.1.2.1. Users shall be able to between pages.<br>
+    > 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)<br>
+    > 1.1.2.1.2. Users shall be able to navigate to the lists page.<br>
+    > 1.1.2.1.3. Users shall be able to navigate to the games page.<br>
+  * 1.1.2.2. Users shall be able to view the lists.<br>
+    > 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.<br>
+  * 1.1.2.3. Users shall be able to view a game.<br>
+    > 1.1.2.3.1. Users shall be able to view reviews made by logged in users ordered by overall likes and filter it by rating.<br>
+  * 1.1.2.4. Users shall be able to view registered users’ profile pages.<br>
+    > 1.1.2.4.1. Users shall be able to view registered users’ username, profile picture, favorite games, favorite game properties (genre, platform, developer, etc.) selected by the registered user, recent games, recent reviews, popular reviews, and friends.<br>
+    > 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.<br>
 
 * <summary><strong>1.1.3. Logged in User Interaction</strong></summary>
+ 
+  * 1.1.3.2. Game Page<br>
+    > 1.1.3.2.1. Logged in users shall be able to like a game while it is not liked.<br>
+    > 1.1.3.2.2. Logged in users shall be able to unlike a game while it is liked.<br>
+    > 1.1.3.2.3. Logged in users shall be able to add a game to their playlist while it is not added.<br>
+    > 1.1.3.2.4. Logged in users shall be able to remove a game from their playlist while it is added.<br>
+    > 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.<br>
+    > 1.1.3.2.6. Logged in users shall be able to remove a game from their custom lists.<br>
+  * 1.1.3.3. List Page<br>
+    > 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.<br>
+  * 1.1.3.4. Registered Users’ Profile Page<br>
+    > 1.1.3.4.1. Logged in users shall be able to report other users for hate, toxicity, discrimination, violence, etc.<br>
+    > 1.1.3.4.2. Logged in users shall be able to block other users because of hate, toxicity, discrimination, violence, etc.<br>
+  * 1.1.3.5. Profile Settings<br>
+    > 1.1.3.5.1. Logged in users shall be able to change their profile picture.<br>
+    > 1.1.3.5.2. Logged in users shall be able to select up to a certain number of favorite games.<br>
+    > 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).<br>
 
-    * 1.1.3.2. Game Page
-        > 1.1.3.2.1. Logged in users shall be able to like a game while it is not liked.
-        > 1.1.3.2.2. Logged in users shall be able to unlike a game while it is liked.
-        > 1.1.3.2.3. Logged in users shall be able to add a game to their playlist while it is not added.
-        > 1.1.3.2.4. Logged in users shall be able to remove a game from their playlist while it is added.
-        > 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
-        > 1.1.3.2.6. Logged in users shall be able to remove a game from their custom lists.
-    * 1.1.3.3. List Page
-        > 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.
-    * 1.1.3.4. Registered Users’ Profile Page
-        > 1.1.3.4.1. Logged in users shall be able to report other users for hate, toxicity, discrimination, violence, etc.
-        > 1.1.3.4.2. Logged in users shall be able to block other users because of hate, toxicity, discrimination, violence, etc.
-    * 1.1.3.5. Profile Settings
-        > 1.1.3.5.1. Logged in users shall be able to change their profile picture.
-        > 1.1.3.5.2. Logged in users shall be able to select up to a certain number of favorite games.
-        > 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).
-* 1.1.4. Admin Interaction
+* <summary><strong>1.1.4. Admin Interaction</strong></summary>
  
 
 </details>
