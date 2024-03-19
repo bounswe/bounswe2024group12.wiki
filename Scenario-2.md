@@ -2,7 +2,7 @@
 
 ***Name***: James Hamlin
 
-![James Hamlin](https://i.ibb.co/fpSgWyX/james-hamlin.webp)
+![James Hamlin](https://i.ibb.co/pzP7TM1/james-hamlin.webp)
 
 ***Age***: 31
 
