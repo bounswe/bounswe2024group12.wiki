@@ -942,23 +942,78 @@ Edited the meeting notes. Added the related issue link to the decision which was
     </td>
 </tr>
 <tr>
-    <td rowspan = "2">
+    <td rowspan = "9">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun">Yusuf Aygun</a> 
     <td>
-      Initializing the requirements page by creating a template    
+      Actively participated in weekly meetings.     
     </td>
     <td>
-      <a href="https://github.com/bounswe/bounswe2024group12/issues/56">#56</a> 
+      - 
     </td>
     <td>
-      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a> 
-      <br>
-      (edited and completed by others)
+      -
     </td>
 </tr>
 <tr>
     <td>
-      Writing 2 user scenarios according to requirements 
+      Made a research and wrote a document about a repository called ChatterBot and added it under the wiki page. 
+    </td>
+    <td>
+       <a href="https://github.com/bounswe/bounswe2024group12/issues/31">#31</a> 
+    </td>
+    <td>
+     <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research#chatterbot">ChatterBot</a> 
+    </td>
+</tr>
+<tr>
+    <td>
+      Created a personal wiki page following the appropriate template for myself and updated it accurately to reflect my contributions weekly. 
+    </td>
+    <td>
+       <a href="https://github.com/bounswe/bounswe2024group12/issues/39">#39</a> 
+    </td>
+    <td>
+     <a href="https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun">Yusuf Aygun</a> 
+    </td>
+</tr>
+<tr>
+    <td>
+      Made some research and used appropiate resources to learn about Git and Github, practiced about using Github
+    </td>
+    <td>
+       <a href="https://github.com/bounswe/bounswe2024group12/issues/42">#42</a> 
+    </td>
+    <td>
+     -
+    </td>
+</tr>
+<tr>
+    <td>
+     Updated and organized the issue labels as discussed in meeting 2 
+    </td>
+    <td>
+       <a href="https://github.com/bounswe/bounswe2024group12/issues/51">#51</a> 
+    </td>
+    <td>
+     -
+    </td>
+</tr>
+<tr>
+    <td>
+      Initialized the requirements page by creating a template 
+    </td>
+    <td>
+       <a href="https://github.com/bounswe/bounswe2024group12/issues/56">#56</a> 
+    </td>
+    <td>
+       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Requirements">Requirements</a> 
+       <br>
+       (edited and completed by others)
+    </td>
+</tr>
+<tr>
+    <td>
+      Conducted and Wrote 2 user scenarios according to the requirements, communicated about scenarios section  with Arda, Batuhan, and Soner. 
     </td>
     <td>
        <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a> 
@@ -967,6 +1022,28 @@ Edited the meeting notes. Added the related issue link to the decision which was
      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2">Scenario 2</a> 
      <br>
      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4">Scenario 4</a> 
+    </td>
+</tr>
+<tr>
+    <td>
+        Brainstormed about domain ideas and proposed the domain idea of "European Footbal".
+    </td>
+    <td>
+       -
+    </td>
+    <td>
+     -
+    </td>
+</tr>
+<tr>
+    <td>
+      Regularly reviewed our repository. Time to time, communicated with some team members to check the process. Checked wiki pages and do small adjustments and corrections related to design and asthetic of the pages. Analysed previous years' repositories regularly.
+    </td>
+    <td>
+       -
+    </td>
+    <td>
+     -
     </td>
 </tr>
 </table>
