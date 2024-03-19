@@ -700,7 +700,7 @@ Initiated the initial group meeting and consistently participated in all subsequ
 </tr>
 
 <tr>
-    <td rowspan = "6">
+    <td rowspan = "7">
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">Orhan Unuvar</a> 
     <td>
       Actively participated in weekly meetings, an extra meeting this week, and the customer meeting we had with the TA.
@@ -717,7 +717,7 @@ Initiated the initial group meeting and consistently participated in all subsequ
       Created my personal page. Regularly filled personal effort segment.
     </td>
     <td>
-      <a href="https://github.com/bounswe/bounswe2024group12/issues/20">#20</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/37">#37</a>
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar">My personal wiki page</a>
@@ -725,10 +725,21 @@ Initiated the initial group meeting and consistently participated in all subsequ
 </tr>
 <tr>
     <td>
+      Did Git research.
+    </td>
+    <td>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/46">#46</a>
+    </td>
+    <td>
+     -
+    </td>
+</tr>
+<tr>
+    <td>
       Researched some interesting repositories on GitHub. Decided to report Verilator. Wrote repository research report following the template.
     </td>
     <td>
-      <a href="https://github.com/bounswe/bounswe2024group12/issues/19">#19</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/issues/30">#30</a>
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research#verilator">Repository Research Page</a>
@@ -759,7 +770,7 @@ Initiated the initial group meeting and consistently participated in all subsequ
 </tr>
 <tr>
     <td>
-      Did research on mobile applicaiton development. Created the report wiki page for it.
+      Did research on mobile application development. Created the report wiki page for it.
     </td>
     <td>
       <a href="https://github.com/bounswe/bounswe2024group12/issues/59">#59</a>
