@@ -62,6 +62,8 @@
 
 * 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
 
+* 1.1.1.3. Logged in users shall be able to log out from the application.
+
 
 
 
