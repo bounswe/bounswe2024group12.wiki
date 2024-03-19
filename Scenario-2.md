@@ -39,15 +39,33 @@
 ## Acceptance Criteria
 (will finish soon)
 
-1.2.2.2 System shall provide lexical search for games and property values (genre, director, developer, etc.) available in Wikidata API.
+* 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
 
-1.2.4.1. System shall retrieve game logo from IGDB API.
+* 1.2.2.2 System shall provide lexical search for games and property values (genre, director, developer, etc.) available in Wikidata API.
 
-1.2.4.2. System shall retrieve game name, (if exists) one or two alternative names and a short description from Wikidata API.
+* 1.1.2.1.3. Users shall be able to navigate to the games page.
 
-1.2.4.3. System shall retrieve longer description, (if available) in-game photos and videos from IGDB API.
+* 1.2.4.1. System shall retrieve game logo from IGDB API.
 
-1.2.4.4. System shall calculate the overall rating of the game and display.
+* 1.2.4.2. System shall retrieve game name, (if exists) one or two alternative names and a short description from Wikidata API.
+
+* 1.2.4.3. System shall retrieve longer description, (if available) in-game photos and videos from IGDB API.
+
+* 1.2.4.4. System shall calculate the overall rating of the game and display.
+
+* 1.1.3.2.7. Logged in users shall be able to review a game.
+
+* 1.1.3.3.2. Logged in users shall be able to create custom lists.
+
+* 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
+
+* 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.
+
+* 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
+
+
+
+
 
 
 
