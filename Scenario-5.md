@@ -2,6 +2,8 @@
 
 **Name**: Emily Torres
 
+![](https://i.ibb.co/ZNB1Phd/emily-torres.webp)
+
 **Age**: 34
 
 **Occupation**: Game Developer at an independent game studio in San Francisco
