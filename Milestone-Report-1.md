@@ -737,7 +737,7 @@ Initiated the initial group meeting and consistently participated in all subsequ
       <a href="https://github.com/bounswe/bounswe2024group12/issues/54">#54</a>
     </td>
     <td>
-      Wiki link
+      <a href="https://github.com/orgs/bounswe/projects/50">Wiki link</a>
     </td>
 </tr>
 <tr>
@@ -770,7 +770,7 @@ Initiated the initial group meeting and consistently participated in all subsequ
       <a href="https://github.com/bounswe/bounswe2024group12/issues/69">#69</a>
     </td>
     <td>
-      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenarios">link</a>
+      <a href="https://github.com/bounswe/bounswe2024group12/wiki/Scenarios">Wiki link</a>
     </td>
 </tr>
 <tr>
