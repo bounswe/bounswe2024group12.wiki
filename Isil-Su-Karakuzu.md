@@ -102,7 +102,7 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 | Opening, closing and checking completeness of issues. | Issues | 60 min | 150 min |
 | Creating a poll for deciding on the timing for the next meeting on Friday. | Organizing | NA | 5 min |
 | Analyzing the "Game" domain by examining related software systems, documenting observations of their features, specifically noting any missing elements. | Research | 180 min | 120 min |
-| Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Documentation | 180 min | Not finished yet. |
+| Designing basic and initial web project images for requirements, mockups, and scenarios using Figma. | Documentation | 180 min | 180 min |
 | Creating Discord channels for requirements, scenarios, and design for efficient collaboration. | Organizing | NA | 5 min |
 | Drafting a list of questions covering domain search, mockup, requirements, and scenario-derived inquiries. | Documentation | 30 min | 30 min |
 | Attending to the Extra Meeting. | Meeting | 150 min | 150 min |
@@ -115,5 +115,6 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 | Updating RAM with my tasks. | Wiki | 15 min | 15 min |
 | Dividing tasks for Milestone 1 Report and ensuring their completion. | Wiki | 45 min | 45 min |
 | Completing '4. Evaluation of Tools and Processes' section for Milestone 1 Report. | Wiki | 75 min | 75 min |
-| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report. | Wiki | 60 min | Not finished yet. |
+| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report. | Wiki | 60 min | 60 min |
+| Creating issue templates within the repository code. | Issues | 20 min | 20 min |
 </details>
