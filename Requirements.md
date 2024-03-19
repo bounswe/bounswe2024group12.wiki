@@ -25,12 +25,12 @@
 
     * 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.
         > 1.1.1.1.1. Provided email and username shall be unique.
-
+        
         > 1.1.1.1.2. Provided email shall be valid (i.e., of the form [example@gmail.com](mailto:example@gmail.com), [example@boun.edu](mailto:example@school.edu).tr, etc.)
         
-> 1.1.1.1.3. Provided username shall be at least 8, at most 16 characters.
+        > 1.1.1.1.3. Provided username shall be at least 8, at most 16 characters.
    
-     > 1.1.1.1.4. Provided username shall only include letters, digits, and underscore.
+        > 1.1.1.1.4. Provided username shall only include letters, digits, and underscore.
 
         > 1.1.1.1.5. Provided username shall start with a letter.
 
