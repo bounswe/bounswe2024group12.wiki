@@ -69,7 +69,6 @@ user.<br>
     > 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.<br>
     > 1.1.3.2.6. Logged in users shall be able to remove a game from their custom lists.<br>
     > 1.1.3.2.7. Logged in users shall be able to review a game.<br>
-    > 1.1.3.2.8. Logged in users 
   * 1.1.3.3. List Interactions<br>
     > 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.<br>
     > 1.1.3.3.2. Logged in users shall be able to create custom lists.
