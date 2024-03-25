@@ -121,7 +121,7 @@ user.<br>
   * 1.2.3.2. System shall randomly select “Property of the day” features. <br>
   * 1.2.3.3. System shall retrieve games that were published that day from Wikidata API and display them in the “On this day” section. <br>
 
-* <summary><strong>1.2.1 Game Browsing</strong></summary>
+* <summary><strong>1.2.4 Game Browsing</strong></summary>
 
   * 1.2.4.1. Games shall have a game logo from IGDB API. <br>
   * 1.2.4.2. Games shall have a game name, (if exists) one or two alternative names and a short description from Wikidata API. <br>
