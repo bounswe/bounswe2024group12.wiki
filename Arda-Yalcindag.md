@@ -94,6 +94,6 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Conducted a meeting with Ahmet about mockups in scenario pages  | Discussion | 2 hours | 90 min |
-| Added mockups to the scenario pages | Wiki | 1 hour | 30 min |
+| Added mockups to the scenario pages | Wiki | 1 hour | 1 hour |
 
 </details>
