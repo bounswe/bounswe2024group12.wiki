@@ -1,5 +1,5 @@
 # Domain Analysis - Video Games
-We decided building an app/website that focuses on video games. We have two main promises: <br>
+We decided building an app/website that focuses on video games. We have two main premises: <br>
 * 1. Providing a social game reviewing network <br>
 * 2. Providing a semantic information browser for niche details of video games.<br>
 
