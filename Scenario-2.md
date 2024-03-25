@@ -64,6 +64,28 @@
 
 * 1.1.1.3. Logged in users shall be able to log out from the application.
 
+## Mockups
+
+### Login
+* Related scenario items: 1.
+
+<a href="https://ibb.co/gTH0pmC"><img src="https://i.ibb.co/jMBC2bF/Desktop-Login.png" alt="Desktop-Login" width = "500"></a>
+
+### Main Page
+* Related scenario items: 2.
+
+<a href="https://ibb.co/xXZf0CJ"><img src="https://i.ibb.co/MZdG42M/Main-Page-Web.png" alt="Main-Page-Web" width = "500"></a>
+
+### Page of a Game
+* Related scenario items: 3.
+
+<a href="https://ibb.co/Vxrv4vw"><img src="https://i.ibb.co/xYPMTMF/Game-Web.png" alt="Game-Web" width = "500"></a>
+
+### Reviews Section
+* Related scenario items: 3, 4, 5.
+
+<a href="https://ibb.co/Bj1qtzv"><img src="https://i.ibb.co/S0LRPsH/Reviews-Web.png" alt="Reviews-Web" border="0"></a>
+
 
 
 
