@@ -60,3 +60,27 @@
 
 * 1.1.1.3. Logged in users shall be able to log out from the application.
 
+## Mockups
+
+### Login
+* Related scenario items: 1.
+
+<a href="https://ibb.co/gTH0pmC"><img src="https://i.ibb.co/jMBC2bF/Desktop-Login.png" alt="Desktop-Login" width = "500"></a>
+
+### Main Page
+* Related scenario items: 1.
+
+<a href="https://ibb.co/xXZf0CJ"><img src="https://i.ibb.co/MZdG42M/Main-Page-Web.png" alt="Main-Page-Web" width = "500"></a>
+
+### Profile Page
+* Related scenario items: 2.
+
+<a href="https://ibb.co/9pr8X8Q"><img src="https://i.ibb.co/VLqjyjf/Profile-Web-1.png" alt="Profile-Web-1" border="0"></a>
+
+### Creating and Editing a List
+* Related scenario items: 3, 4, 5, 6.
+
+<a href="https://ibb.co/RQnRXLq"><img src="https://i.ibb.co/BTD0h89/Create-List-Web-1.png" alt="Create-List-Web-1" border="0"></a>
+
+
+
