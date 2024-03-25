@@ -57,3 +57,25 @@
 * 1.2.1.1.3. System should send a notification when a user receives a like or comment on their lists.
 
 * 1.2.1.1.1. System should send a notification when a user receives a friend request.
+
+## Mockups
+
+### Sign-up
+* Related scenario items: 1.
+
+<a href="https://ibb.co/FbjDddc"><img src="https://i.ibb.co/SX93ZZH/Desktop-Create-Acc.png" alt="Desktop-Create-Acc" width = "500"></a>
+
+### Editing Profile Screen
+* Related scenario items: 2.
+
+<a href="https://ibb.co/9pr8X8Q"><img src="https://i.ibb.co/VLqjyjf/Profile-Web-1.png" alt="Profile-Web-1" border="0"></a>
+
+### Creating and Editing a List
+* Related scenario items: 3.
+
+<a href="https://ibb.co/RQnRXLq"><img src="https://i.ibb.co/BTD0h89/Create-List-Web-1.png" alt="Create-List-Web-1" border="0"></a>
+
+### Lists Page
+* Related scenario items: 5.
+
+<a href="https://ibb.co/JcvmVTK"><img src="https://i.ibb.co/9pbc60N/Lists-Web.png" alt="Lists-Web" width = "500"></a>
