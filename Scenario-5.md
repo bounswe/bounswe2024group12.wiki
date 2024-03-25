@@ -48,3 +48,20 @@ Feeling inspired and accomplished, Emily logs out, looking forward to her next v
 - **Community Engagement**: The platform should offer forums for discussion, enabling users to engage with the community on various game development topics (1.1.2 User Interaction).
 - **Networking and Connection**: The system must facilitate user connections through following profiles and messaging (1.1.2.4).
 - **Notifications and Events**: The system should notify users of relevant events, such as webinars, and interactions within the community (1.2.1).
+
+## Mockups
+
+### Sign-up
+* Related scenario items: 1.
+
+<a href="https://ibb.co/FbjDddc"><img src="https://i.ibb.co/SX93ZZH/Desktop-Create-Acc.png" alt="Desktop-Create-Acc" width = "500"></a>
+
+### Lists Page
+* Related scenario items: 3.
+
+<a href="https://ibb.co/JcvmVTK"><img src="https://i.ibb.co/9pbc60N/Lists-Web.png" alt="Lists-Web" width = "500"></a>
+
+### Creating and Editing a List
+* Related scenario items: 4.
+
+<a href="https://ibb.co/RQnRXLq"><img src="https://i.ibb.co/BTD0h89/Create-List-Web-1.png" alt="Create-List-Web-1" border="0"></a>
