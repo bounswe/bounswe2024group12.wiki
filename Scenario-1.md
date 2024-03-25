@@ -69,4 +69,32 @@
 
 * 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)
 
+## Mockups
+
+### Sign-up
+* Related scenario items: 1, 2.
+
+<a href="https://ibb.co/FbjDddc"><img src="https://i.ibb.co/SX93ZZH/Desktop-Create-Acc.png" alt="Desktop-Create-Acc" width = "500"></a>
+
+### Editing Profile Screen
+* Related scenario items: 3, 4.
+
+<a href="https://ibb.co/9pr8X8Q"><img src="https://i.ibb.co/VLqjyjf/Profile-Web-1.png" alt="Profile-Web-1" border="0"></a>
+
+### Creating and Editing a List
+* Related scenario items: 5, 6.
+
+<a href="https://ibb.co/RQnRXLq"><img src="https://i.ibb.co/BTD0h89/Create-List-Web-1.png" alt="Create-List-Web-1" border="0"></a>
+
+### Page of the Game
+* Related scenario items: 6, 7.
+
+<a href="https://ibb.co/Vxrv4vw"><img src="https://i.ibb.co/xYPMTMF/Game-Web.png" alt="Game-Web" width = "500"></a>
+
+### Reviews Section
+* Related scenario items: 7, 9.
+
+<a href="https://ibb.co/Bj1qtzv"><img src="https://i.ibb.co/S0LRPsH/Reviews-Web.png" alt="Reviews-Web" border="0" /></a>
+
+
 
