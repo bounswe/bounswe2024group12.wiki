@@ -86,3 +86,14 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Written executive summary part of the [Milestone Report](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1) | Documentation | 2 hours | 3 hours |
 
 </details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Conducted a meeting with Ahmet about mockups in scenario pages  | Discussion | 2 hours | 90 min |
+| Added mockups to the scenario pages | Wiki | 1 hour | 30 min |
+
+</details>
