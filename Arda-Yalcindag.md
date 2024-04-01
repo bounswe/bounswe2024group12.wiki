@@ -93,7 +93,18 @@ I am a junior computer engineering student at Bogazici University. In addition t
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 90 min |
 | Conducted a meeting with Ahmet about mockups in scenario pages  | Discussion | 2 hours | 90 min |
 | Added mockups to the scenario pages | Wiki | 1 hour | 1 hour |
+
+</details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 1 hour |
 
 </details>
