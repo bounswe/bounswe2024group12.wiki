@@ -67,3 +67,23 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 | Doing research about mobile app development | Research | 60 min | 60 min |
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 90 min | 90 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Creating a Google Form for deciding on the backend/web/mobile subteam division | Management | - | 20 min |
+| Coming up a with potential names for our application | Research | - | 30 min |
+| Creating a Google Form for deciding on the name of our application | Management | - | 20 min |
+| Working on Requirements Specification with Ahmet Firat and Asya Su | 120 min | 180 min |
+| Adding requirements elicitation questions | Specification | - | 20 min |
+| Attending the group meeting | Meeting | 90 min | 90 min |
+| Attending the extra meeting | Meeting | 150 min | 150 min |
+| Attending the customer meeting | Meeting | 60 min | 60 min |
+| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report | - | 20 min |
+
+</details>
