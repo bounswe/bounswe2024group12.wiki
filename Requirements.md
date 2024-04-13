@@ -69,8 +69,10 @@ user.<br>
     > 1.1.3.2.6. Logged in users shall be able to remove a game from their custom lists.<br>
     > 1.1.3.2.7. Logged in users shall be able to review a game.<br>
   * 1.1.3.3. List Interactions<br>
-    > 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.<br>
+    > 1.1.3.3.1. Logged in users shall be able to change one of their lists from public to private or vice versa.<br>
     > 1.1.3.3.2. Logged in users shall be able to create custom lists.
+    > 1.1.3.3.3. Logged in users shall be able to change the name of one of their lists.
+    > 1.1.3.3.4. Logged in users shall be able to delete one of their lists.
   * 1.1.3.4. Registered Users’ Profile Page<br>
     > 1.1.3.4.1. Logged in users shall be able to report other users for hate, toxicity, discrimination, violence, etc.<br>
     > 1.1.3.4.2. Logged in users shall be able to block other users because of hate, toxicity, discrimination, violence, etc.<br>
@@ -84,6 +86,7 @@ user.<br>
   * 1.1.3.7. Review Interactions<br>
     > 1.1.3.7.1. Logged in users shall be able to view the reviews of users they follow in the main page.<br>
     > 1.1.3.7.2. Logged in users should be able to view the reviews of their friends in the main page.<br>
+    > 1.1.3.7.2. Logged in users shall be able to delete one of their review.
 
 * <summary><strong>1.1.4. Admin Interaction</strong></summary>
  
@@ -106,10 +109,8 @@ user.<br>
 * <summary><strong>1.2.1 Notifications</strong></summary>
 
   * 1.2.1.1. System should send notifications to users. <br>
-    > 1.2.1.1.1. System should send a notification when a user receives a friend request.<br>
-    > 1.2.1.1.2. System should send a notification when a user receives a like or comment on their reviews.<br>
-    > 1.2.1.1.3. System should send a notification when a user receives a like or comment on their lists.<br>
-    > 1.2.1.1.4. System should send a notification when a user gets banned. <br>
+    > 1.2.1.1.1. System should send a notification when a user receives a follow.<br>
+    > 1.2.1.1.2. System should send a notification when a user gets banned. <br>
 * <summary><strong>1.2.2. Search</strong></summary>
 
   * 1.2.2.1 System shall provide semantic search for usernames, lists and games.<br>
