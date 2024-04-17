@@ -88,7 +88,7 @@ Feeling inspired and accomplished, Emily logs out, looking forward to her next v
 <a href="https://ibb.co/JcvmVTK"><img src="https://i.ibb.co/9pbc60N/Lists-Web.png" alt="Lists-Web" width = "500"></a>
 
 ### Creating and Editing a List
-* Related scenario items: 4.
+* Related scenario items: 4, 5.
 
 <a href="https://ibb.co/RQnRXLq"><img src="https://i.ibb.co/BTD0h89/Create-List-Web-1.png" alt="Create-List-Web-1" border="0"></a>
 
