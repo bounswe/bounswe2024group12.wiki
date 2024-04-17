@@ -83,7 +83,7 @@ Feeling inspired and accomplished, Emily logs out, looking forward to her next v
 <a href="https://ibb.co/FbjDddc"><img src="https://i.ibb.co/SX93ZZH/Desktop-Create-Acc.png" alt="Desktop-Create-Acc" width = "500"></a>
 
 ### Lists Page
-* Related scenario items: 3.
+* Related scenario items: 3, 6.
 
 <a href="https://ibb.co/JcvmVTK"><img src="https://i.ibb.co/9pbc60N/Lists-Web.png" alt="Lists-Web" width = "500"></a>
 
