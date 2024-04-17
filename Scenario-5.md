@@ -93,7 +93,7 @@ Feeling inspired and accomplished, Emily logs out, looking forward to her next v
 <a href="https://ibb.co/RQnRXLq"><img src="https://i.ibb.co/BTD0h89/Create-List-Web-1.png" alt="Create-List-Web-1" border="0"></a>
 
 ### Game Page
-* Related scenario items: 4.
+* Related scenario items: 2.
 
 <a href="https://ibb.co/jJmvvXy"><img src="https://i.ibb.co/kmjggC4/Reviews-Web-1.png" alt="Reviews-Web-1" border="0"></a>
 <a href="https://ibb.co/D4DkQyr"><img src="https://i.ibb.co/mJCt4wN/Characters-Web.png" alt="Characters-Web" border="0"></a>
