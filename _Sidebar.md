@@ -37,6 +37,7 @@
 - [Mockups](https://github.com/bounswe/bounswe2024group12/wiki/Mockups)
 - <strong>[Milestone Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1)</strong>
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
 
 
 🎓 Who We Are
