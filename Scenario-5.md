@@ -35,7 +35,7 @@
 
 6. While looking at games which are published by Rockstar Games, Emily decides to look at other games from same genre but don't remember the full name of genre. Type "action" to the search bar and press search button. She sees that "Action-Advanture" games shows in the page( 1.2.2). 
 
-Feeling inspired and accomplished, Emily logs out, looking forward to her next visit for more insights and revolutions in game development.
+7. Feeling inspired and accomplished, Emily logs out, looking forward to her next visit for more insights and revolutions in game development.
 
 ## Acceptance Criteria
 
