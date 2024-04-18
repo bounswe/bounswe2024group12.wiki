@@ -17,7 +17,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 # Weekly Effort
 
 <details>
-<summary>Week 1</summary>
+<summary>Week 1 (12.02-18.02)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -32,7 +32,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 </details>
 
 <details>
-<summary>Week 2</summary>
+<summary>Week 2 (19.02-25.02)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -46,7 +46,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 </details>
 
 <details>
-<summary>Week 3</summary>
+<summary>Week 3 (26.02-03.03)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -57,7 +57,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 </details>
 
 <details>
-<summary>Week 4</summary>
+<summary>Week 4 (04.03-10.03)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -69,21 +69,80 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 </details>
 
 <details>
-<summary>Week 5</summary>
+<summary>Week 5 (11.03-17.03)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending the group meeting | Meeting | 90 min | 90 min |
 | Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Working on requirements specification with Ahmet Firat and Asya Su | Specification | 120 min | 180 min |
+| Adding requirements elicitation questions | Specification | - | 20 min |
+| Attending the extra meeting | Meeting | 150 min | 150 min |
+| Attending the customer meeting | Meeting | 60 min | 60 min |
+
+</details>
+
+<details>
+<summary>Week 6 (18.03-24.03)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 90 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report | Report | - | 20 min |
+| Making fixes and small additions in the requirements | Specification | - | 90 min |
 | Creating a Google Form for deciding on the backend/web/mobile subteam division | Management | - | 20 min |
 | Coming up a with potential names for our application | Research | - | 30 min |
 | Creating a Google Form for deciding on the name of our application | Management | - | 20 min |
-| Working on Requirements Specification with Ahmet Firat and Asya Su | Specification | 120 min | 180 min |
-| Adding requirements elicitation questions | Specification | - | 20 min |
-| Attending the group meeting | Meeting | 90 min | 90 min |
-| Attending the extra meeting | Meeting | 150 min | 150 min |
-| Attending the customer meeting | Meeting | 60 min | 60 min |
-| Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report | Report | - | 20 min |
+
+</details>
+
+<details>
+<summary>Week 7 (25.03-31.03)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 60 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+| Studying for the CMPE 352 midterm | Meeting | 240 min | 240 min |
+
+</details>
+
+<details>
+<summary>Week 8 (01.04-07.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 9 (08.04-14.04) (Bayram Week)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| Reviewing the use case diagram created by Ahmet Firat | Design | - | 30 min |
+| Making small additions to the requirements | Specification | - | 90 min |
+
+</details>
+
+<details>
+<summary>Week 10 (15.04-21.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | - | 80 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| Discussion with team members under GitHub issues | Discussion | - | 60 min |
+| Creating the first version of the class diagram with Asya Su | Design | 120 min | 120 min |
+| Making fixes and additions to the class diagram | Design | - | 120 min |
 
 </details>
