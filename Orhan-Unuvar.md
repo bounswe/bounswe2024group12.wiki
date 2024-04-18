@@ -107,7 +107,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 |------|------|----------------|------------|
 | Attending the group meeting | Meeting | 60 min | 60 min |
 | Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
-| Studying for the CMPE 352 midterm | Meeting | 240 min | 240 min |
+| Studying for the CMPE 352 midterm | Study | 240 min | 240 min |
 
 </details>
 
