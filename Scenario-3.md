@@ -32,7 +32,7 @@
 
 4. He uses the `search bar` to find his friend, who recommended the website. He finds his friend's profile, add him friend, and leaves a comment on one of his lists.
 
-5. While exploring the website, Javier comes across a list of "Underrated Retro Games" curated by another user. Intrigued, he checks out the list and finds a few titles he hasn't played before. He adds these new discoveries to his "Games to Play" list.
+5. While exploring the website, Javier comes across a list of "Underrated Retro Games" curated by another user. Intrigued, he checks out the list and finds a few titles he hasn't played before. He adds these new discoveries to his "Playlist".
 
 6. Before logging out, Javier checks his `notifications` and sees that several users have liked his list and added his profile as a friend. 
 
