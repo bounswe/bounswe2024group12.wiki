@@ -16,7 +16,7 @@
 
 * He wants to create a list of "All-Time Favorite Retro Games" to showcase his personal top picks and share memories associated with each game.
 
-* He aims to engage with the community by commenting on other users' lists, participating in discussions about retro gaming, and discovering new games to play.
+* He aims to engage with the community by participating in discussions about retro gaming and discovering new games to play.
 
 ## Pre-conditions
 
@@ -54,9 +54,7 @@
 
 * 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.
 
-* 1.2.1.1.3. System should send a notification when a user receives a like or comment on their lists.
-
-* 1.2.1.1.1. System should send a notification when a user receives a friend request.
+* 1.2.1.1.1. System should send a notification when a user receives a follow.
 
 ## Mockups
 
