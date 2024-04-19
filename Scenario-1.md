@@ -27,7 +27,7 @@
 
 1. Paul enters the website and the `main page` of the website welcomes him. He directly clicks the `sign up` button on the upper left to create a profile.
 
-2. He enters his username, password, and mail address. After confirming his mail address, he is directed directly to the `profile screen`.
+2. He enters his username, password, and mail address. After confirming his mail address, he logs in from the login page. Then he navigates to the `profile screen`.
 
 3. After uploading his profile photo to the website, he notices the `stats` section on his profile. He enters the games coming to his mind which he previously played to the `games played` section and then he enters Civilization 6 for the `currently playing` game.
 
@@ -49,6 +49,8 @@
 
 * 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password.
 
+* 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
+
 * 1.1.3.5.1 Logged in users shall be able to change their profile picture.
 
 * 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, developer, etc.).
@@ -68,6 +70,8 @@
 * 1.2.3.1. System should retrieve popular and expected games from IGDB API.
 
 * 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)
+
+* 1.1.1.3. Logged in users shall be able to log out from the application.
 
 ## Mockups
 
