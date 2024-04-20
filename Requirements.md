@@ -176,7 +176,7 @@ user.<br>
 <details>
 <summary><strong>2.3. Security</strong></summary>
 
-   *  2.3.1. The application shall comply with KVKK. <br>
+   *  2.3.1. The passwords stored in the database of the system shall be encrypted. <br>
 
 </details>
 
