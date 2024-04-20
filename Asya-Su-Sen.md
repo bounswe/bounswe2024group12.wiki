@@ -88,3 +88,59 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 
 
 </details>
+
+<details>
+<summary>Week 6 (18.03-24.03)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 90 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+
+</details>
+
+<details>
+<summary>Week 7 (25.03-31.03)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 60 min |
+| Studying for the CMPE 352 midterm | Study | 90 min | 100 min |
+
+</details>
+
+<details>
+<summary>Week 8 (01.04-07.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 9 (08.04-14.04) (Bayram Week)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| Researching and sharing resources to learn React | Research | 60 min | 60 min |
+
+</details>
+
+<details>
+<summary>Week 10 (15.04-21.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | - | 80 min |
+| Creating the first version of the class diagram with Orhan Unuvar | Design | 120 min | 120 min |
+| Making fixes and additions to the class diagram according to feedback | Design | - | 30 min |
+| Meeting with Soner, Ahmet and Yusuf about front-end | Meeting | 120 min | 120 min |
+
+</details>
