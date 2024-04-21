@@ -34,7 +34,8 @@ Action Items
 | 5 | Writing an article about Git and GitHub if TA says it is necessary.  | NA | 24.04.2024 at 23.59 | ⬜️ |
 | 6 | Detailing the project plan and roadmap according to TA's feedback.  | Soner Kuyar - Ahmet Firat Gamsiz - Orhan Unuvar | 24.04.2024 at 23.59 | [#120](https://github.com/bounswe/bounswe2024group12/issues/120) |
 | 7 | Updating RAM with tasks. | Soner Kuyar - Yusuf Aygun | 24.04.2024 at 23.59 | [#109](https://github.com/bounswe/bounswe2024group12/issues/109) |
-| 8 | Finishing remaining issues. | Everyone | 30.04.2024 at 23.59 | ⬜️ |
+| 8 | Initializing the mobile, frontend, and backend sides of the project. | Frontend - Backend - Mobile Teams | 24.04.2024 at 23.59 | [#114](https://github.com/bounswe/bounswe2024group12/issues/114) |
+| 9 | Finishing remaining issues. | Everyone | 30.04.2024 at 23.59 | ⬜️ |
 
 Additional Notes
 ---
@@ -42,3 +43,5 @@ Additional Notes
 - Key priorities include completing the entrance screen, semantic search, and reviews. Equally important are finalizing the game page, log in/log out functionality, and search screen.
 - Let's avoid having one person open all the issues; discussions should be held within the issues, similar to a forum. Instead of using WhatsApp, we need to write question and answer exchanges within the issues. Everyone should open their own issues, and if they have one, they can chat there.
 - Backend team will use Django for development.
+- Once again, an anonymous naming vote was conducted for our project, and **Playlog** was chosen.
+<img width="570" alt="vote" src="https://github.com/bounswe/bounswe2024group12/assets/107877156/3c4d2f59-c41c-4c91-ae3e-b1d56039e8ba">
