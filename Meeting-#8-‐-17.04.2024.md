@@ -27,7 +27,7 @@ Action Items
 ---
 | # | Details | Responsible | Due Date | Issue |
 | -- | -- | -- | -- | -- |
-| 1 | Adding Week 8 to the weekly effort tables on the personal page. | Everyone | 24.04.2024 at 23.59 | ⬜️ |
+| 1 | Adding Week 8, 9 and 10 to the weekly effort tables on the personal page. | Everyone | 24.04.2024 at 23.59 | ⬜️ |
 | 2 | Adding Meeting 8 notes to Wiki. | Isil Su Karakuzu | 22.04.2024 at 23.59 | [#124](https://github.com/bounswe/bounswe2024group12/issues/124) |
 | 3 | Finishing sequence diagrams. | Isil Su Karakuzu - Yusuf Aygun - Taha Ensar Kukul | 24.04.2024 at 23.59 | [#106](https://github.com/bounswe/bounswe2024group12/issues/106) |
 | 4 | Updating requirements by looking at feedback. | Ahmet Firat Gamsiz - Orhan Unuvar | 24.04.2024 at 23.59 | [#123](https://github.com/bounswe/bounswe2024group12/issues/123) |
