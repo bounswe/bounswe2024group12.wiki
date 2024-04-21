@@ -135,8 +135,7 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting. | Meeting | 90 min | 90 min |
-| Taking notes for Meeting . | Meeting | 90 min | 90 min |
+
 </details>
 
 <details>
@@ -145,6 +144,8 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+
 </details>
 
 <details>
@@ -153,6 +154,8 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+
 </details>
 
 <details>
@@ -162,7 +165,7 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending to the group meeting and backend team meeting. | Meeting | 130 min | 130 min |
-| Taking notes for group meeting 8 and backend team meeting . | Meeting | 130 min | 130 min |
+| Taking notes for Meeting 8 and Backend Team Meeting 1. | Meeting | 130 min | 130 min |
 | Adding Meeting 6-7-8 notes and Backend Meeting 1 Notes to wiki. | Wiki | 80 min | 180 min |
 | Discussing how to create sequence diagrams and assigning tasks for it on Discord. | Meeting | 60 min | 60 min |
 | Creating view main page, search, notification and admin diagrams. | Wiki | 120 min | Not finished yet. |
