@@ -22,8 +22,8 @@ Action Items
 ---
 | # | Details | Responsible | Due Date | Issue |
 | -- | -- | -- | -- | -- |
-| 1 | Adding Backend - Meeting 1 notes to Wiki. | Isil Su Karakuzu | 22.03.2024 at 23.59 | [#124](https://github.com/bounswe/bounswe2024group12/issues/124) |
-| 2 | Researching Django and learning enough to do Milestone 3 tasks | Backend Team | 24.03.2024 at 23.59 | ⬜️ |
+| 1 | Adding Backend - Meeting 1 notes to Wiki. | Isil Su Karakuzu | 22.04.2024 at 23.59 | [#124](https://github.com/bounswe/bounswe2024group12/issues/124) |
+| 2 | Researching Django and learning enough to do Milestone 3 tasks | Backend Team | 24.04.2024 at 23.59 | ⬜️ |
 
 
 Additional Notes
