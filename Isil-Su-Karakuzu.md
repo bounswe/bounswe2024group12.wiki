@@ -118,3 +118,52 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 | Completing my part in 'Table of Work Done by Each Team Member' section for Milestone 1 Report. | Wiki | 60 min | 60 min |
 | Creating issue templates within the repository code. | Issues | 20 min | 20 min |
 </details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 90 min | 90 min |
+| Taking notes for Meeting . | Meeting | 90 min | 90 min |
+| Adding Meeting 6 notes to wiki. | Wiki | 25 min | 35 min |
+</details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 90 min | 90 min |
+| Taking notes for Meeting . | Meeting | 90 min | 90 min |
+| Adding Meeting 7 notes to wiki. | Wiki | 25 min | 35 min |
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+</details>
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 90 min | 90 min |
+| Taking notes for Meeting . | Meeting | 90 min | 90 min |
+| Adding Meeting 8 notes to wiki. | Wiki | 25 min | 35 min |
+</details>
