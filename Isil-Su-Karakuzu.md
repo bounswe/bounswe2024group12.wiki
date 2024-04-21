@@ -125,8 +125,11 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting. | Meeting | 90 min | 90 min |
-| Taking notes for Meeting . | Meeting | 90 min | 90 min |
+| Attending to the group meeting. | Meeting | 60 min | 60 min |
+| Taking notes for Meeting 6. | Meeting | 60 min | 60 min |
+| Coming up a with potential names for our application | Research | - | 30 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 20 min |
+
 </details>
 
 <details>
@@ -135,6 +138,9 @@ I also have 10 months of experience as a Part-Time Software Engineer at Siemens.
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
+| Attending to the group meeting (leaving early). | Meeting | 90 min | 60 min |
+| Taking notes for Meeting 7 (After I left, Mehmet Batuhan Cok continued taking notes). | Meeting | 60 min | 60 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 20 min |
 
 </details>
 
