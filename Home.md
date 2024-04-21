@@ -30,7 +30,7 @@ Communication will take place through a series of online and face-to-face meetin
 * [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024)
 
 ## 📝 Backend Meeting Notes
-TBA
+* [Backend ‐ Meeting #1 ‐ 21.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Backend-%E2%80%90-Meeting-%231-%E2%80%90-21.04.2024)
 
 ## 📝 Frontend Meeting Notes
 TBA
