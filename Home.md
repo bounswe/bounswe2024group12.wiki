@@ -16,7 +16,11 @@ Communication will take place through a series of online and face-to-face meetin
 * [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 
 
-## 📝 Meeting Notes
+## 📝 General Meeting Notes
+* [Meeting #8 ‐ 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%238-%E2%80%90-17.04.2024)
+* [Feedback Meeting with TA](https://github.com/bounswe/bounswe2024group12/wiki/Home/wiki/)
+* [Meeting #7 ‐ 27.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%237-%E2%80%90-27.03.2024)
+* [Meeting #6 ‐ 22.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%236-%E2%80%90-22.03.2024)
 * [Customer Meeting ‐ 17.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Customer-Meeting-%E2%80%90-17.03.2024)
 * [Extra Meeting ‐ 15.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Extra-Meeting-%E2%80%90-15.03.2024)
 * [Meeting #5 ‐ 13.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%235-%E2%80%90-13.03.2024)
@@ -24,6 +28,15 @@ Communication will take place through a series of online and face-to-face meetin
 * [Meeting #3 ‐ 28.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%233-%E2%80%90-28.02.2024)
 * [Meeting #2 ‐ 21.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-21.02.2024)
 * [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024)
+
+## 📝 Backend Meeting Notes
+TBA
+
+## 📝 Frontend Meeting Notes
+TBA
+
+## 📝 Mobile Meeting Notes
+TBA
 
 ## 🎓 Who We Are
 * [Ahmet Bayir](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir)
