@@ -28,6 +28,7 @@
 
 📝 Backend Meeting Notes
 ---
+- [Backend ‐ Meeting #1 ‐ 21.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Backend-%E2%80%90-Meeting-%231-%E2%80%90-21.04.2024)
 
 📝 Frontend Meeting Notes
 ---
