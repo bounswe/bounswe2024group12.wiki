@@ -322,6 +322,7 @@ sequenceDiagram
 ```
 
 # 8. Admin
+## 8.1 Delete User
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -334,6 +335,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to delete user
     end
+```
+## 8.2 Delete Review
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: deleteReview(review)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Delete review
@@ -342,6 +349,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to delete review
     end
+```
+## 8.3 Delete List
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: deleteList(list)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Delete list
@@ -350,6 +363,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to delete list
     end
+```
+## 8.4 Edit Public List's Title
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: editPublicListTitle(list, newTitle)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Edit public list title
@@ -358,6 +377,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to edit list title
     end
+```
+## 8.5 Edit Public List's Description
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: editPublicListDescription(list, newDescription)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Edit public list description
@@ -366,6 +391,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to edit list description
     end
+```
+## 8.6 Change Public List to Private
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: changePublicListToPrivate(list)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Change public list to private
@@ -374,6 +405,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to change list to private
     end
+```
+## 8.7 Edit Review
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: editReviewText(review, newText)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Edit review text
@@ -382,6 +419,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to edit review text
     end
+```
+## 8.7 Change Profile Picture
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: changeProfilePicture(user, picture)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Change user's profile picture
@@ -390,6 +433,12 @@ sequenceDiagram
     else Failure
         Server -->> Admin: Failed to change profile picture
     end
+```
+## 8.8 Ban User
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
     Admin ->> Server: banUser(user, period)
     Server ->> Server: Validate admin privileges
     Server ->> Server: Ban user for specified period
