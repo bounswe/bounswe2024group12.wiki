@@ -160,4 +160,134 @@ sequenceDiagram
     DB->>S: Password updated
     S->>G: Password reset successful
 ```
+# 3. Logged In Review Interactions
+## 3.1 Give Review
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+Game: createReview(game, rating, text)
+    Game->>+ Database: add review to the Game's review list
+    alt Addition Succesfull
+        Database-->>Game: success
+        Game-->>Registered User: success
+    else 
+        Database-->>-Game: failure
+        Game-->>-Registered User: failure
+    end
+```
+## 3.2 Delete Review
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+Game: deleteReview(review)
+    Game->>+ Database: delete review from the Game's review list
+    alt Deletion Succesfull
+        Database-->>Game: success
+        Game-->>Registered User: Your review has been deleted succesfully
+    else 
+        Database-->>-Game: failure
+        Game-->>-Registered User: An error occured while deleting your review!
+    end
+```
+## 3.3 View Review
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+Game: getReview(game, reviewId)
+    Game->>+ Database: show the review from the Game's review list
+    alt Viewing Succesfull
+        Database-->>Game: review
+        Game-->>Registered User: review
+    else 
+        Database-->>-Game: failure
+        Game-->>-Registered User: An error occured while fetching the review!
+    end
+```
+## 3.4 Filter Reviews by Rating 
+
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+Game: filterReviews(game, upperLimit, lowerLimit)
+    Game->>+ Database: show the reviews from the Game's review list
+    alt Fetching Reviews Succesfull
+        Database-->>Game: reviewList
+        Game-->>Registered User: reviewList
+    else 
+        Database-->>-Game: failure
+        Game-->>-Registered User: An error occured while fetching the review list!
+    end
+```
+
+# 4. Logged In Game Interactions
+## 4.1. View Game
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+System: getGame(gameId)
+    System->>+ Database: get the details of the Game
+    alt Fetching Succesfull
+        Database-->>System: game
+        System-->>Registered User: game
+    else 
+        Database-->>-System: failure
+        System-->>-Registered User: An error occured while fetching the game details!
+    end
+```
+## 4.2 Like a Game
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+System: likeGame(gameId)
+    System->>+ Database: add the Game to the likedGames list
+    alt Like Succesfull
+        Database-->>System: success
+        System-->>Registered User: Success!
+    else 
+        Database-->>-System: failure
+        System-->>-Registered User: An error occured while liking the game!
+    end
+```
+## 4.3 Unlike a Game
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+System: unlikeGame(gameId)
+    System->>+ Database: remove the Game from the likedGames list
+    alt Unlike Succesfull
+        Database-->>System: success
+        System-->>Registered User: Success!
+    else 
+        Database-->>-System: failure
+        System-->>-Registered User: An error occured while unliking the game!
+    end
+```
+## 4.4 Add Game to A List
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+System: addGameToList(listId, gameId)
+    System->>+ Database: add the game to the game list
+    alt Fetching Succesfull
+        Database-->>System: success
+        System-->>Registered User: Success!
+    else 
+        Database-->>-System: failure
+        System-->>-Registered User: An error occured while adding the game to the list!
+    end
+```
+## 4.5 Remove Game from A List
+```mermaid
+sequenceDiagram
+    actor Registered User
+    Registered User->>+System: removeGameFromList(listId, gameId)
+    System->>+ Database: remove the game from the game list
+    alt Fetching Succesfull
+        Database-->>System: success
+        System-->>Registered User: Success!
+    else 
+        Database-->>-System: failure
+        System-->>-Registered User: An error occured while removing the game from the list!
+    end
+```
 
