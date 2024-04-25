@@ -15,6 +15,22 @@ Communication will take place through a series of online and face-to-face meetin
 * [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
 * [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
 
+## 🚀 Practice Project
+* [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements)
+* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
+* [Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
+* [Elicitation Questions](https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions)
+* [Scenarios](https://github.com/bounswe/bounswe2024group12/wiki/Scenarios)
+  * [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)
+  * [Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2)
+  * [Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-3)
+  * [Scenario 4](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4)
+  * [Scenario 5](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-5)
+* [Mockups](https://github.com/bounswe/bounswe2024group12/wiki/Mockups)
+* <strong>[Milestone Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1)</strong>
+* [Use Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagram)
 
 ## 📝 General Meeting Notes
 * [Meeting #8 ‐ 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%238-%E2%80%90-17.04.2024)
