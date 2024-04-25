@@ -291,3 +291,111 @@ sequenceDiagram
     end
 ```
 
+# 5. View Main Page
+``` mermaid
+```
+
+# 6. Search
+``` mermaid
+sequenceDiagram
+    participant User
+    participant Server
+    User ->> Server: search(category, term)
+    Server ->> Server: Validate category and term
+    alt category is GAME
+        Server ->> Server: Search for games matching term
+        Server -->> User: Return search results
+    else category is REVIEW
+        Server ->> Server: Search for reviews matching term
+        Server -->> User: Return search results
+    else category is LIST
+        Server ->> Server: Search for lists matching term
+        Server -->> User: Return search results
+    else category is USER
+        Server ->> Server: Search for users matching term
+        Server -->> User: Return search results
+    end
+```
+
+# 7. Notification
+``` mermaid
+```
+
+# 8. Admin
+``` mermaid
+sequenceDiagram
+    participant Admin
+    participant Server
+    Admin ->> Server: deleteUser(user)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Delete user account
+    alt Success
+        Server -->> Admin: User deleted successfully
+    else Failure
+        Server -->> Admin: Failed to delete user
+    end
+    Admin ->> Server: deleteReview(review)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Delete review
+    alt Success
+        Server -->> Admin: Review deleted successfully
+    else Failure
+        Server -->> Admin: Failed to delete review
+    end
+    Admin ->> Server: deleteList(list)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Delete list
+    alt Success
+        Server -->> Admin: List deleted successfully
+    else Failure
+        Server -->> Admin: Failed to delete list
+    end
+    Admin ->> Server: editPublicListTitle(list, newTitle)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Edit public list title
+    alt Success
+        Server -->> Admin: List title edited successfully
+    else Failure
+        Server -->> Admin: Failed to edit list title
+    end
+    Admin ->> Server: editPublicListDescription(list, newDescription)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Edit public list description
+    alt Success
+        Server -->> Admin: List description edited successfully
+    else Failure
+        Server -->> Admin: Failed to edit list description
+    end
+    Admin ->> Server: changePublicListToPrivate(list)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Change public list to private
+    alt Success
+        Server -->> Admin: List changed to private successfully
+    else Failure
+        Server -->> Admin: Failed to change list to private
+    end
+    Admin ->> Server: editReviewText(review, newText)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Edit review text
+    alt Success
+        Server -->> Admin: Review text edited successfully
+    else Failure
+        Server -->> Admin: Failed to edit review text
+    end
+    Admin ->> Server: changeProfilePicture(user, picture)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Change user's profile picture
+    alt Success
+        Server -->> Admin: Profile picture changed successfully
+    else Failure
+        Server -->> Admin: Failed to change profile picture
+    end
+    Admin ->> Server: banUser(user, period)
+    Server ->> Server: Validate admin privileges
+    Server ->> Server: Ban user for specified period
+    alt Success
+        Server -->> Admin: User banned successfully
+    else Failure
+        Server -->> Admin: Failed to ban user
+    end
+```
