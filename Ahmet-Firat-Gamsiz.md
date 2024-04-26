@@ -163,9 +163,11 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Updating weekly effort page | Wiki | 30 min | 30 min |
-| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 90 min |
-| Reviewing issues and editing according to others' reviews | Issues | - | 240 min |
-| Discussion with team members under GitHub issues | Discussion | - | 120 min |
 | Learning React | Specification | - | 30 min |
+| Coding functionality of login and sign-up pages | - | 480 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Opening and reviewing issues and editing things according to reviews | Issues | - | 240 min |
+| Discussion with team members under GitHub issues | Discussion | - | 60 min |
+| Attending the group meeting | Meeting | 60 min | 60 min |
 
 </details>
