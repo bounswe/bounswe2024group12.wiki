@@ -23,9 +23,9 @@
 
 ## Scenario
 
-1. Emily visits the website, intrigued by its rich content. She registers for an account, enters her favorite game developer. Also, she types her favorite games and platform while creating her account. (Requirement: 1.1.1.1 to 1.1.1.1.10).
+1. Emily visits the website, intrigued by its rich content. She registers for an account, enters her favorite game developer. Also, she types her favorite games and platform after creating her account.
 
-2. She navigates to the `Games Page`,to make a research about the game, selects the game "GTA 5" which has new game mechanics in the game.(Requirement: 1.2.3, 1.2.4).
+2. She navigates to the `Main Page`,to make a research about the game, selects the game "GTA 5" which has new game mechanics in the game.
 
 3. After examining comments in the GTA 5. Emily follows a user named "GameLover12" who makes useful and informative reviews about the mechanics of the game. (Requirement: 1.1.3.6.1., 1.1.3.2.7, 1.1.2.3.).
 
@@ -33,47 +33,38 @@
 
 5. After inspecting game page of GTA 5, she amazed by the review under game's review page which tells about how game mechanics makes the game easy to play. She decides to look at other games of developer "Rockstar Games" and click on it(1.2.6). 
 
-6. While looking at games which are published by Rockstar Games, Emily decides to look at other games from same genre but don't remember the full name of genre. Type "action" to the search bar and press search button. She sees that "Action-Advanture" games shows in the page( 1.2.2). 
+6. While looking at games which are published by Rockstar Games, Emily decides to look at other games from same genre. She types "Action-Adventure" to the search bar and press search button. She sees that "Action-Adventure" games shows in the page( 1.2.2). 
 
 7. Feeling inspired and accomplished, Emily logs out, looking forward to her next visit for more insights and revolutions in game development.
 
 ## Acceptance Criteria
 
-### 1. Emily registers on the website.
-- **AC1.1.1.1 to AC1.1.1.1.10**:
-  - Guests must be able to register by providing a unique email and username, and a password following the specified rules.
-  - Email should follow the standard format (example@gmail.com) and username should be 8-16 characters, starting with a letter and only containing letters, digits, and underscores.
-  - Password must be 8-32 characters and include at least one lowercase letter, one uppercase letter, and one digit.
-  - After registration, guests receive a confirmation email and must click the confirmation link. They must manually log in from the login page after confirming their registration.
+- 1.1.1.1. Guests shall be able to register to the application by providing their email, username, and password
 
-### 2. Emily navigates to the `Games Page` and researches "GTA 5".
-- **AC1.2.3, AC1.2.4**:
-  - System should provide detailed game information including a logo, name, alternative names, short and long descriptions, in-game photos and videos, and available platforms.
-  - System should display the game's overall rating and additional game property information, such as developer and genre.
+- 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)
 
-### 3. Emily follows a user and examines comments on GTA 5.
-- **AC1.1.3.6.1, AC1.1.3.2.7, AC1.1.2.3**:
-  - Logged in users must be able to follow other users.
-  - Users must be able to review games.
-  - Users must be able to view game details including reviews ordered by overall likes and filtered by rating.
+- 1.2.3.1. System should retrieve popular and expected games from IGDB API.
 
-### 4. Emily adds GTA 5 to her favorites list.
-- **AC1.1.3.2.5, AC1.1.3.3**:
-  - Logged in users must be able to add games to their custom lists.
-  - List interactions such as creating, renaming, and deleting lists should be possible.
+- 1.1.3.5.2. Logged in users shall be able to select up to a certain number of favorite games.
 
-### 5. Emily searches for other games by "Rockstar Games".
-- **AC1.2.6**:
-  - System should support semantic browsing by navigating through game properties and display games associated with clicked properties, such as developer.
+- 1.1.3.5.3. Logged in users shall be able to select up to a certain number of favorites from each class of game properties (genre, platform, 
+developer, etc.).
 
-### 6. Emily searches for games in the "action" genre.
-- **AC1.2.2**:
-  - System should provide lexical and semantic search capabilities, displaying games that match the search criteria like "Action-Adventure" when partial genre names are typed.
+- 1.1.2.3.1. Users shall be able to view reviews made by logged in users ordered by overall likes and filter it by rating.
 
-### 7. Emily logs out.
-- **AC1.1.1.3**:
-  - Logged in users must be able to log out from the application.
+- 1.1.3.6.1. Logged in users shall be able to follow other registered users.
 
+- 1.1.3.2.7. Logged in users shall be able to review a game.
+
+- 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
+
+- 1.2.6.1.System shall support semantic browsing by navigating through game properties.
+
+- 1.2.6.2 System shall create (if exists) a short information section for the property and retrieve and list the games that hold that property when the user clicks on the property.
+
+- 1.2.2.2 System shall provide exact-match search for games and property values (genre, director, developer, etc.) available in Wikidata API.
+
+- 1.1.1.3. Logged in users shall be able to log out from the application.
 
 ## Mockups
 
