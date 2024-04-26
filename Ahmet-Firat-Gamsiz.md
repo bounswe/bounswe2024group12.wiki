@@ -87,7 +87,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 </details>
 
 <details>
-<summary>Week 6 (18.03-24.03)</summary>
+<summary>Week 6</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -101,7 +101,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 </details>
 
 <details>
-<summary>Week 7 (25.03-31.03)</summary>
+<summary>Week 7</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -117,7 +117,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 </details>
 
 <details>
-<summary>Week 8 (01.04-07.04)</summary>
+<summary>Week 8</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -127,7 +127,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 </details>
 
 <details>
-<summary>Week 9 (08.04-14.04) (Bayram Week)</summary>
+<summary>Week 9  (Bayram Week)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -139,7 +139,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 </details>
 
 <details>
-<summary>Week 10 (15.04-21.04)</summary>
+<summary>Week 10</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -157,7 +157,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 </details>
 
 <details>
-<summary>Week 11 (22.04-28.04)</summary>
+<summary>Week 11</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
