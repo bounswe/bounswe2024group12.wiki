@@ -41,4 +41,8 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 |Creating communication plan | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
 |Preparing the  project plan  | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
 |Organizing, editing and keeping up to date Project page | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+|Creating roadmap for the project | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+|- | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | ⬜   | ⬜  | ⬜ |
+| Implementing the frontend part of the project| ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | ⬜   | ⬜  | ⬜ |
+|- | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | ⬜   | ⬜  | ⬜ |
 
