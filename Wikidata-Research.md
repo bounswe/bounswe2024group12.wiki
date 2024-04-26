@@ -60,6 +60,7 @@ Since Wikidata is large and structured, The need of an interface arises which al
 * * SPARQL Endpoint: https://query.wikidata.org/bigdata/namespace/wdq/sparql?query={SPARQL}
 * Developers can use the Wikidata Query Service to execute SPARQL queries against the Wikidata knowledge base, enabling complex data retrieval and analysis.
 * * SPARQL query service GUI is here: https://query.wikidata.org
+* * Some SPARQL query examples: https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples
 
 The Wikidata API serves as a tool for accessing and utilizing structured data from Wikidata, enabling developers to build innovative applications and services that leverage the wealth of knowledge stored in the Wikidata knowledge base.
 
