@@ -27,13 +27,13 @@
 
 2. She navigates to the `Main Page`,to make a research about the game, selects the game "GTA 5" which has new game mechanics in the game.
 
-3. After examining comments in the GTA 5. Emily follows a user named "GameLover12" who makes useful and informative reviews about the mechanics of the game. (Requirement: 1.1.3.6.1., 1.1.3.2.7, 1.1.2.3.).
+3. After examining comments in the GTA 5. Emily follows a user named "GameLover12" who makes useful and informative reviews about the mechanics of the game.
 
-4. Emily also add the game to her favorites list to look at the game later.(Requirement: 1.1.3.2.5, 1.1.3.3).
+4. Emily also add the game to her favorites list to look at the game later.
 
-5. After inspecting game page of GTA 5, she amazed by the review under game's review page which tells about how game mechanics makes the game easy to play. She decides to look at other games of developer "Rockstar Games" and click on it(1.2.6). 
+5. After inspecting game page of GTA 5, she amazed by the review under game's review page which tells about how game mechanics makes the game easy to play. She decides to look at other games of developer "Rockstar Games" and click on it.
 
-6. While looking at games which are published by Rockstar Games, Emily decides to look at other games from same genre. She types "Action-Adventure" to the search bar and press search button. She sees that "Action-Adventure" games shows in the page( 1.2.2). 
+6. While looking at games which are published by Rockstar Games, Emily decides to look at other games from same genre. She types "Action-Adventure" to the search bar and press search button. She sees that "Action-Adventure" games shows in the page. 
 
 7. Feeling inspired and accomplished, Emily logs out, looking forward to her next visit for more insights and revolutions in game development.
 
