@@ -38,11 +38,21 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Take meeting notes and add them to the wiki every week | ⬜  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
 | Setting up and maintaining Discord server and Drive folder for communication | ⬜  | ⬜  | ⬜  | ⬜  | 🎯 | ⬜  | ⬜  | ⬜  | ⬜  |⬜  |
 | Opening, closing and checking completeness of issues | ⬜  | ✅  | ⬜  | 👀  | 🎯 | ⬜  | ⬜  | ✅  | ⬜  | ⬜ |
-|Creating communication plan | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
-|Preparing the  project plan  | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
-|Organizing, editing and keeping up to date Project page | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
-|Creating roadmap for the project | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
-|- | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | ⬜   | ⬜  | ⬜ |
-| Implementing the frontend part of the project| ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | ⬜   | ⬜  | ⬜ |
-|- | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | ⬜   | ⬜  | ⬜ |
+| Creating communication plan | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+| Preparing the  project plan  | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+| Organizing, editing and keeping up to date Project page | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+| Creating roadmap for the project | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
+| Implementing the frontend part of the project| ⬜  | ✅  | ✅  | ⬜   | ⬜ | ⬜  | ⬜  | ✅   | ⬜  | ✅  |
+| Implementing the backend part of the project| ⬜  | ⬜  | ⬜  | ✅    | ✅ | ✅   | ⬜  | ⬜   | ⬜  | ⬜ |
+| Implementing the mobile part of the project | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+| Creating use-case diagram | ⬜  | 🎯  | ⬜  | ⬜   | ⬜ | ⬜  | 👀  | ⬜   | ⬜  | ⬜ |
+| Creating sequence diagrams | ⬜  | 👀  | ⬜  | 👀  | ✅  | ⬜  | ⬜  | ⬜   | ✅   | ✅  |
+| Creating class diagram| ⬜  | ⬜  | ✅  | 👀   | ⬜ | ✅ | ✅  | ⬜   | ⬜  | ⬜ |
+| Arranging project plan and project page | 👀  | 🎯   | 👀  | 👀  | 👀 | 👀  | ✅  | 👀   | 👀  | 👀 |
+| Reviewing and reorganizing RAM | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | 👀   | ✅   | ⬜  | ✅ |
+| Organizing project plan | ?  | ✅ | ⬜  | ?   | ? | ?  | ?  | ⬜   | ?  | ⬜ |
+| Taking meeting notes for sub-teams and adding them to the wiki regularly| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
+
+
+
 
