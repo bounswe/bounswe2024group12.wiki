@@ -34,7 +34,7 @@ Communication will take place through a series of online and face-to-face meetin
 
 ## 📝 General Meeting Notes
 * [Meeting #8 ‐ 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%238-%E2%80%90-17.04.2024)
-* [Feedback Meeting with TA](https://github.com/bounswe/bounswe2024group12/wiki/Home/wiki/)
+* [Feedback Meeting - 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Feedback-Meeting-%E2%80%90-17.04.2024)
 * [Meeting #7 ‐ 27.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%237-%E2%80%90-27.03.2024)
 * [Meeting #6 ‐ 22.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%236-%E2%80%90-22.03.2024)
 * [Customer Meeting ‐ 17.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Customer-Meeting-%E2%80%90-17.03.2024)
