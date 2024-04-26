@@ -51,7 +51,7 @@ user.<br>
   * 1.1.2.1. Users shall be able to navigate between pages.<br>
     > 1.1.2.1.1. Users shall be able to navigate to the links (such as popular games, new games, etc.)<br>
     > 1.1.2.1.2. Users shall be able to navigate to the lists page.<br>
-    > 1.1.2.1.3. Users shall be able to navigate to the games page.<br>
+    > 1.1.2.1.3. Users shall be able to navigate to the games' pages.<br>
   * 1.1.2.2. Users shall be able to view the lists.<br>
     > 1.1.2.2.1. Users shall be able to view popular lists made by logged in users and view the number of items in each list.<br>
   * 1.1.2.3. Users shall be able to view a game.<br>
