@@ -16,7 +16,7 @@
 
 * Sara's primary goal is to use the application to organize her favorite games into a list that she can easily access and update.
 
-* She wants to use a filter to view her top-rated games based on her ratings, allowing her to identify the highest quality games in her collection.
+* She wants to look up to the games she played and add her favorites to the list allowing her to distinguish her favorites in her game collection.
 
 * Once she has compiled her favorite games, Sara aims to make her list visible for other users so that she can tell her friends about this list whenever they ask for game recommendations.
 
@@ -24,39 +24,41 @@
 
 * Sara has already created an account on the application and logged in.
 
-* She has added several games to her profile, including ones she has played and enjoyed.
+* She has played many games, including ones she has enjoyed.
 
-* Sara has explored the features of the application and is familiar with how to navigate through the game pages and use filters.
+* Sara has explored the features of the application and is familiar with how to navigate through the game pages.
 
 ## Scenario
 
 1. Sara opens the application and logs into her account using her email and password. After logging in, she is directed to the `main page`.
 
-2. Sara goes to her `user page`. Here, she can view her gaming activity and preferences. On her `user page`, Sara navigates to the section that displays her `favorite games`. She sees a list of games she has previously liked, but it's not organized in any specific order.
+2. Sara creates a custom list to add her favorite games so her friends can see her favorite games and she can organize her favorites.
 
-3. Sara wants to identify her top-rated games, so she looks for a filter option. She clicks the button named `sort by` and selects the `top rated` option.
+3. Sara searches for the games she played.
 
-4. After applying the filter, Sara's list of favorite games is reordered based on her ratings. She sees her highest-rated games listed at the top, including titles like `"Legend of Zelda: Breath of the Wild"` and `"The Witcher 3: Wild Hunt"`.
+4. Sara decides to do the selection of the games based on her ratings and chooses the ones with higher rates. She then adds them to the list she previously created.
 
-5. Sara is pleased with the selection of top-rated games displayed. She then creates a list by selecting the games she wants to include.
+5. With her list finalized, she makes the list `public`, she then tells her friends to check the list from her `user page`. 
 
-6. With her list finalized, she makes the list `public`, she then tells her friends to check the list from her page. 
-
-7. After creating her list and sharing it with her friends, Sara logs out and leaves the application.
+6. After creating her list and sharing it with her friends, Sara logs out and leaves the application.
 
 ## Acceptance Criteria
 
 * 1.1.1.2. Guests shall be able to log in to the application by providing their email and password.
 
-* 1.1.2.1.3. Users shall be able to navigate to the games page.
-
 * 1.1.3.3.2. Logged in users shall be able to create custom lists.
+
+* 1.2.2.2 System shall provide exact-match search for games and property values (genre, director, developer, etc.) available in Wikidata API.
+
+* 1.1.2.3. Users shall be able to view a game.
+
+* 1.1.3.2.7. Logged in users shall be able to review a game.
+
+* 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
 
 * 1.1.3.2.5. Logged in users shall be able to add a game to one of their custom lists.
 
 * 1.1.3.3.1. Logged in users shall be able to change a list that they have created from public to private or vice versa.
-
-* 1.1.2.4.2. Users shall be able to view registered users’ stats which includes the number of games they own, played, currently playing, reviews, and lists.
 
 * 1.1.1.3. Logged in users shall be able to log out from the application.
 
