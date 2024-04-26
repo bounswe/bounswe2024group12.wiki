@@ -1,6 +1,3 @@
-(part 1-2 düzenlemeye devam edicem - yusuf)
-databseden hangi komutlarla çekiyoruz / follow vs diğer userın page'inden mi olucak, öyle ise o page'e nasıl ulaşıcaz /unf, friend requests vs neden use casede yok nasıl olucak
-
 # 1. Logged in User Interactions
 ## 1.1 View Profile
 ```mermaid
@@ -27,7 +24,19 @@ sequenceDiagram
     P->>DB: Update followings
 ```
 
-## 1.3 Block User
+## 1.3 Unfollow User
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant P as Profile
+    participant DB as Database
+
+    %follow
+    U->>P: unfollowUser(user)
+    P->>DB: Update followings
+```
+
+## 1.4 Block User
 ```mermaid   
 sequenceDiagram
     actor U as User
@@ -38,7 +47,7 @@ sequenceDiagram
     U->>P: blockUser(user)
     P->>DB: Update block list
 ```
-## 1.4 Report User
+## 1.5 Report User
 ```mermaid
 sequenceDiagram
     actor U as User
@@ -49,7 +58,7 @@ sequenceDiagram
     U->>P: reportUser(user, reason)
     P->>DB: Log report
 ```
-## 1.5 Select Favorite Game
+## 1.6 Select Favorite Game
 ```mermaid
 sequenceDiagram
     actor U as User
@@ -60,7 +69,7 @@ sequenceDiagram
     U->>P: viewProfile()
     P->>DB: setFavoriteGame(index, game)
 ```
-## 1.6 Select Favorite Game Property
+## 1.7 Select Favorite Game Property
 ```mermaid
 sequenceDiagram
     actor U as User
@@ -71,7 +80,7 @@ sequenceDiagram
     U->>P: viewProfile()
     P->>DB: setFavoriteGameProperty(gameProperty, value)
 ```
-## 1.7 Edit Profile Picture
+## 1.8 Edit Profile Picture
 ```mermaid 
 sequenceDiagram
     actor U as User
@@ -82,7 +91,7 @@ sequenceDiagram
     U->>P: changeProfilePicture(picture)
     P->>DB: Update profile picture
 ```
-## 1.8 Log out
+## 1.9 Log out
 ```mermaid 
 sequenceDiagram
     actor U as User
@@ -93,7 +102,7 @@ sequenceDiagram
     U->>P: logOut()
     P-->>U: Confirm logout
 ```
-## 1.9 Change Password
+## 1.10 Change Password
 ```mermaid
 sequenceDiagram
     actor U as User
@@ -104,7 +113,7 @@ sequenceDiagram
     U->>P: changePassword(password)
     P->>DB: Update password
 ```
-## 1.10 Delete Account
+## 1.11 Delete Account
 ```mermaid
 sequenceDiagram
     actor U as User
