@@ -86,3 +86,86 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 
 </details>
 
+<details>
+<summary>Week 6 (18.03-24.03)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 90 min |
+| Preparing meeting agenda before meetings | Organizing | 60 min | 60 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Coming up a with potential names for our application | Research | 30 min | 30 min |
+| Reviewing issues | Issues | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 7 (25.03-31.03)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 60 min |
+| Preparing meeting agenda before meetings | Organizing | 30 min | 30 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Studying for CMPE 352 midterm | Study | 300 min | 300 min |
+| Reviewing our repo before midterm | Study | 180 min | 180 min |
+| Documenting missing or incorrect parts of the Wiki | Wiki | 60 min | 60min |
+| Reviewing issues | Issues | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 8 (01.04-07.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 9 (08.04-14.04) (Bayram Week)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| Creating use-case diagram | Design | - | 300 min |
+| Learning React | Specification | - | 240 min |
+
+</details>
+
+<details>
+<summary>Week 10 (15.04-21.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 80 min |
+| Preparing meeting agenda before meetings | Organizing | 60 min | 60 min |
+| Attending the TA feedback meeting and taking notes | Meeting | 30 min | 30 min |
+| Attending front-end meeting | Meeting | 120 min | 120 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Discussion with team members under GitHub issues | Discussion | - | 90 min |
+| Reviewing issues and editing according to others' reviews | Issues | - | 30 min |
+| Learning React | Specification | - | 60 min |
+
+
+</details>
+
+<details>
+<summary>Week 11 (22.04-28.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Updating weekly effort page | Wiki | 30 min | 30 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 90 min |
+| Reviewing issues and editing according to others' reviews | Issues | - | 240 min |
+| Discussion with team members under GitHub issues | Discussion | - | 120 min |
+| Learning React | Specification | - | 30 min |
+
+</details>
