@@ -8,11 +8,13 @@
 - Logged in user: A registered user who is also logged in to the application.
 - Guest user/Guest: A registered or unregistered user who is not logged in to the application.
 - Administrator/Admin: A special user that has all the functionality of a logged in user, but can also manipulate other registered users’ accounts and reviews.
-- Review: A rating with an optional comment a logged in user gives for a game under the game’s review page.
+- Review: A numeric rating from 0.0 to 5.0 with an optional comment a logged in user gives for a game under the game’s review page.
 - Game: A video game.
 - Playlist: The default list of a registered user.
 - Block: A body of user interface on an application page.
 - Game property: A genre, platform, developer, publisher, director, composer, voice actor, or character.
+- Exact-match search: Search for one-to-one string match (case-insensitive) for selected property or game.
+- Close-match search: Search for closest five matches for usernames and lists.
 
 # Requirements
 ## <summary><strong>Functional</strong></summary>
@@ -83,6 +85,7 @@ user.<br>
   * 1.1.3.6. Friends and Followers<br>
     > 1.1.3.6.1. Logged in users shall be able to follow other registered users.<br>
     > 1.1.3.6.2. Logged in users should be able to befriend other registered users.<br>
+    > 1.1.3.6.3. Logged in users shall be able to unfollow other registered users they follow.<br>
   * 1.1.3.7. Review Interactions<br>
     > 1.1.3.7.1. Logged in users shall be able to view the reviews of users they follow in the main page.<br>
     > 1.1.3.7.2. Logged in users should be able to view the reviews of their friends in the main page.<br>
@@ -113,8 +116,8 @@ user.<br>
     > 1.2.1.1.2. System should send a notification when a user gets banned. <br>
 * <summary><strong>1.2.2. Search</strong></summary>
 
-  * 1.2.2.1 System shall provide semantic search for usernames, lists and games.<br>
-  * 1.2.2.2 System shall provide lexical search for games and property values (genre, director, developer, etc.) available in Wikidata API.<br>
+  * 1.2.2.1 System shall provide close-match search for usernames and lists.<br>
+  * 1.2.2.2 System shall provide exact-match search for games and property values (genre, director, developer, etc.) available in Wikidata API.<br>
 
 * <summary><strong>1.2.3. Game Exploration</strong></summary>
 
