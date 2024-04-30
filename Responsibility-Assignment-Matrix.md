@@ -42,9 +42,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Preparing the  project plan  | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
 | Organizing, editing and keeping up to date Project page | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
 | Creating roadmap for the project | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
-| Implementing the frontend part of the project| ⬜  | ✅  | ✅  | ⬜   | ⬜ | ⬜  | ⬜  | ✅   | ⬜  | ✅  |
-| Implementing the backend part of the project| ⬜  | ⬜  | ⬜  | ✅    | ✅ | ✅   | ⬜  | ⬜   | ⬜  | ⬜ |
-| Implementing the mobile part of the project | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+| Milestone1                            |     |     |     |     |     |     |     |     |     |     |
 | Creating use-case diagram | ⬜  | 🎯  | ⬜  | ⬜   | ⬜ | ⬜  | 👀  | ⬜   | ⬜  | ⬜ |
 | Creating sequence diagrams | ⬜  | 👀  | ⬜  | 👀  | ✅  | ⬜  | ⬜  | ⬜   | ✅   | ✅  |
 | Creating class diagram| ⬜  | ⬜  | ✅  | 👀   | ⬜ | ✅ | ✅  | ⬜   | ⬜  | ⬜ |
@@ -52,6 +50,17 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Reviewing and reorganizing RAM | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | 👀   | ✅   | ⬜  | ✅ |
 | Organizing project plan | ?  | ✅ | ⬜  | ?   | ? | ?  | ?  | ⬜   | ?  | ⬜ |
 | Taking meeting notes for sub-teams and adding them to the wiki regularly| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
+| Backend                               |     |     |     |     |     |     |     |     |     |     |
+|Implementin endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
+| Frontend                              |     |     |     |     |     |     |     |     |     |     |
+| Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |👀    | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
+| Designing Login-SignUp page| ⬜  | 👀   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
+| Adding Functionality to Login-Signup Page| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ✅   | ⬜  | ⬜   |
+| Design Game-Main Page| ⬜  | ⬜   | 🎯  | ⬜   | ⬜ | ⬜  | ⬜  | ✅ 👀  | ⬜  | ⬜  |
+| Adding Functionality to Game-Main Page| ⬜  | 👀   | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯    | ⬜  | ⬜   |
+| Mobile                                |     |     |     |     |     |     |     |     |     |     |
+| Implementing the mobile part of the project | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+
 
 
 
