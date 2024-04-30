@@ -28,8 +28,8 @@ Action Items
 | 3 | Creating Game page | Asya Su Sen | 24.04.2024 | [#132](https://github.com/bounswe/bounswe2024group12/issues/132) and [#136](https://github.com/bounswe/bounswe2024group12/issues/136) |
 | 4 | Binding pages | Frontend Team | 27.04.2024 | - |
 | 5 | Deployment, Bugfix | Frontend Team | 30.04.2024 | -|
-| 6 | Learning and researching about Docker and how to use it | Yusuf Aygun | 24.04.2024 | [#133](https://github.com/bounswe/bounswe2024group12/issues/133)|
-| 7 | Adding Backend - Meeting 1 notes to Wiki. | Yusuf Aygun | - | [#124](https://github.com/bounswe/bounswe2024group12/issues/124) |
+| 6 | Learning and researching about Docker and how to use it | Yusuf Aygun | 24.04.2024 | [#152](https://github.com/bounswe/bounswe2024group12/issues/152)|
+| 7 | Adding Frontend - Meeting 1 notes to Wiki. | Yusuf Aygun | - | [#124](https://github.com/bounswe/bounswe2024group12/issues/124) |
 
 Additional Notes
 ---
