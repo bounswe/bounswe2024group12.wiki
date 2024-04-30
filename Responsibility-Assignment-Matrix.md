@@ -52,6 +52,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 |Implementin endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
+|Wikidata api endpoints implementation for search and game of day| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  🎯    | ⬜  | ⬜   |
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |👀    | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
 | Designing Login-SignUp page| ⬜  | 👀   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
