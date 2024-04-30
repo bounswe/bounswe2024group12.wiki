@@ -394,6 +394,30 @@ sequenceDiagram
 
 # 5. View Main Page
 ``` mermaid
+sequenceDiagram
+    participant Main_Page
+    participant Game_Service
+    participant Review_Service
+    participant Friend_Service
+    participant User_Service
+
+    Main_Page ->> Game_Service: +gameOfTheDay(): Game
+    Game_Service -->> Main_Page: Game
+
+    Main_Page ->> Game_Service: +popularGames(): List<Game>
+    Game_Service -->> Main_Page: List<Game>
+
+    Main_Page ->> Game_Service: +newGames(): List<Game>
+    Game_Service -->> Main_Page: List<Game>
+
+    Main_Page ->> Review_Service: +recentReviews(): List<Review>
+    Review_Service -->> Main_Page: List<Review>
+
+    Main_Page ->> Friend_Service: +friendReviews(user: RegisteredUser): List<Review>
+    Friend_Service -->> Main_Page: List<Review>
+
+    Main_Page ->> Game_Service: +moreGames(): List<Game>
+    Game_Service -->> Main_Page: List<Game>
 ```
 
 # 6. Search
@@ -418,12 +442,8 @@ sequenceDiagram
     end
 ```
 
-# 7. Notification
-``` mermaid
-```
-
-# 8. Admin
-## 8.1 Delete User
+# 7. Admin
+## 7.1 Delete User
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -437,7 +457,7 @@ sequenceDiagram
         Server -->> Admin: Failed to delete user
     end
 ```
-## 8.2 Delete Review
+## 7.2 Delete Review
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -451,7 +471,7 @@ sequenceDiagram
         Server -->> Admin: Failed to delete review
     end
 ```
-## 8.3 Delete List
+## 7.3 Delete List
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -465,7 +485,7 @@ sequenceDiagram
         Server -->> Admin: Failed to delete list
     end
 ```
-## 8.4 Edit Public List's Title
+## 7.4 Edit Public List's Title
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -479,7 +499,7 @@ sequenceDiagram
         Server -->> Admin: Failed to edit list title
     end
 ```
-## 8.5 Edit Public List's Description
+## 7.5 Edit Public List's Description
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -493,7 +513,7 @@ sequenceDiagram
         Server -->> Admin: Failed to edit list description
     end
 ```
-## 8.6 Change Public List to Private
+## 7.6 Change Public List to Private
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -507,7 +527,7 @@ sequenceDiagram
         Server -->> Admin: Failed to change list to private
     end
 ```
-## 8.7 Edit Review
+## 7.7 Edit Review
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -521,7 +541,7 @@ sequenceDiagram
         Server -->> Admin: Failed to edit review text
     end
 ```
-## 8.7 Change Profile Picture
+## 7.7 Change Profile Picture
 ``` mermaid
 sequenceDiagram
     participant Admin
@@ -535,7 +555,7 @@ sequenceDiagram
         Server -->> Admin: Failed to change profile picture
     end
 ```
-## 8.8 Ban User
+## 7.8 Ban User
 ``` mermaid
 sequenceDiagram
     participant Admin
