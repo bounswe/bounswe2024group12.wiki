@@ -49,7 +49,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Arranging project plan and project page | 👀  | 🎯   | 👀  | 👀  | 👀 | 👀  | ✅  | 👀   | 👀  | 👀 |
 | Reviewing and reorganizing RAM | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | 👀   | ✅   | ⬜  | ✅ |
 | Organizing project plan | ?  | ✅ | ⬜  | ?   | ? | ?  | ?  | ⬜   | ?  | ⬜ |
-| Taking meeting notes for sub-teams and adding them to the wiki regularly| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
+| Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 |Implementin endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
@@ -58,6 +58,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Adding Functionality to Login-Signup Page| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ✅   | ⬜  | ⬜   |
 | Design Game-Main Page| ⬜  | ⬜   | 🎯  | ⬜   | ⬜ | ⬜  | ⬜  | ✅ 👀  | ⬜  | ⬜  |
 | Adding Functionality to Game-Main Page| ⬜  | 👀   | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯    | ⬜  | ⬜   |
+| Creating Docker Files| ⬜  | ⬜ | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  |⬜    | ⬜  |  🎯 |
 | Mobile                                |     |     |     |     |     |     |     |     |     |     |
 | Implementing the mobile part of the project | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
 
