@@ -51,17 +51,21 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Organizing project plan | ?  | ✅ | ⬜  | ?   | ? | ?  | ?  | ⬜   | ?  | ⬜ |
 | Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
-|Implementin endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
-|Wikidata api endpoints implementation for search and game of day| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  🎯    | ⬜  | ⬜   |
+| Initalizing the backend-project| ⬜  |👀    | ⬜   | ⬜   | 🎯 | ⬜  | ⬜  |⬜  | ⬜  |  ⬜   |
+| Implementin endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
+| Wikidata API endpoints implementation for game properties | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ✅  |  🎯    | ⬜  | ⬜   |
+| Wikidata API endpoints implementation for search and game of day| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  🎯    | ⬜  | ⬜   |
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |👀    | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
 | Designing Login-SignUp page| ⬜  | 👀   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
 | Adding Functionality to Login-Signup Page| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ✅   | ⬜  | ⬜   |
 | Design Game-Main Page| ⬜  | ⬜   | 🎯  | ⬜   | ⬜ | ⬜  | ⬜  | ✅ 👀  | ⬜  | ⬜  |
-| Adding Functionality to Game-Main Page| ⬜  | 👀   | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯    | ⬜  | ⬜   |
-| Creating Docker Files| ⬜  | ⬜ | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  |⬜    | ⬜  |  🎯 |
+| Adding Functionality to Game-Main Page| ⬜  | 👀   | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜   |
 | Mobile                                |     |     |     |     |     |     |     |     |     |     |
 | Implementing the mobile part of the project | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+| Deployment                                |     |     |     |     |     |     |     |     |     |     |
+| Creating Docker Files | ⬜  |  👀 | ⬜  | ⬜   | 🎯 | ⬜  | ⬜  |⬜    | ⬜  |  ✅ |
+| Deploying app on DigitalOcean | ⬜  | 🎯  | ⬜  | ⬜   | 👀 | ⬜  | ⬜ | ⬜   | ✅  | ⬜ |
 
 
 
