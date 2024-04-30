@@ -89,7 +89,7 @@ user.<br>
   * 1.1.3.7. Review Interactions<br>
     > 1.1.3.7.1. Logged in users shall be able to view the reviews of users they follow in the main page.<br>
     > 1.1.3.7.2. Logged in users should be able to view the reviews of their friends in the main page.<br>
-    > 1.1.3.7.3. Logged in users shall be able to delete their reviews.
+    > 1.1.3.7.3. Logged in users shall be able to delete their reviews.<br>
     > 1.1.3.7.4. Logged in users shall be able to edit their reviews.
 
 * <summary><strong>1.1.4. Admin Interaction</strong></summary>
