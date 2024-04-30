@@ -1,7 +1,7 @@
 # Welcome to Group 12's wiki!
 
 ## 🚀 About Project
-Information about the project will be added to this section in the forthcoming days.
+Playlog is a social game browsing app. You can semantically browse your favorite games, give ratings, make lists or follow your favorite Youtuber's account and their reviews. Currently you can access our deployment from here: http://165.232.73.154:3000/
 
 ## 💬 Communication Plan
 Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan](./Communication%20Plan) page._
