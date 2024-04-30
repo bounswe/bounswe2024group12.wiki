@@ -9,8 +9,13 @@ sequenceDiagram
     %view
     U->>P: viewProfile(user)
     P->>DB: Retrieve profile data
-    DB-->>P: Return profile data
-    P->>U: Display profile
+    alt Retrieve Successful
+      DB-->>P: Return profile data
+      P->>U: Display profile
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.2 Follow User
 ```mermaid
@@ -22,6 +27,13 @@ sequenceDiagram
     %follow
     U->>P: followUser(user)
     P->>DB: Update followings
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 
 ## 1.3 Unfollow User
@@ -34,6 +46,13 @@ sequenceDiagram
     %follow
     U->>P: unfollowUser(user)
     P->>DB: Update followings
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 
 ## 1.4 Block User
@@ -46,6 +65,13 @@ sequenceDiagram
     %block
     U->>P: blockUser(user)
     P->>DB: Update block list
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.5 Report User
 ```mermaid
@@ -57,6 +83,13 @@ sequenceDiagram
     %report
     U->>P: reportUser(user, reason)
     P->>DB: Log report
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.6 Select Favorite Game
 ```mermaid
@@ -68,6 +101,13 @@ sequenceDiagram
     %select fav game
     U->>P: viewProfile()
     P->>DB: setFavoriteGame(index, game)
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.7 Select Favorite Game Property
 ```mermaid
@@ -79,6 +119,13 @@ sequenceDiagram
     %select fav property
     U->>P: viewProfile()
     P->>DB: setFavoriteGameProperty(gameProperty, value)
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.8 Edit Profile Picture
 ```mermaid 
@@ -90,6 +137,13 @@ sequenceDiagram
     %edit profile picture
     U->>P: changeProfilePicture(picture)
     P->>DB: Update profile picture
+    alt Successful
+      DB-->>P: Success
+      P->>U: Success
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.9 Log out
 ```mermaid 
@@ -100,7 +154,11 @@ sequenceDiagram
    
     %logout
     U->>P: logOut()
-    P-->>U: Confirm logout
+    alt Successful
+      P-->>U: Confirm logout
+    else Failure
+      P-->>U: Failure
+    end
 ```
 ## 1.10 Change Password
 ```mermaid
@@ -112,6 +170,14 @@ sequenceDiagram
     %change password
     U->>P: changePassword(password)
     P->>DB: Update password
+    alt Successful
+      DB-->>P: Successful
+      P-->>U: Successful
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
+    
 ```
 ## 1.11 Delete Account
 ```mermaid
@@ -123,6 +189,13 @@ sequenceDiagram
     %delete account
     U->>P: deleteAccount()
     P->>DB: Remove account data
+    alt Successful
+      DB-->>P: Successful
+      P-->>U: Successful
+    else Failure
+      DB-->>P: Failure
+      P-->>U: Failure
+    end
 ```
 
 # 2. Guest User Interactions
@@ -136,7 +209,14 @@ sequenceDiagram
     %register
     G->>S: register(username, email, password)
     S->>DB: Save new user
-    DB-->>S: User saved
+    alt Successful
+      DB-->>S: User saved
+      S-->>G: Successful
+    else Failure
+      DB-->>S: Failure
+      S-->>G: Failure
+    end
+    
 ```
 ## 2.2 Login
 ```mermaid
@@ -148,8 +228,14 @@ sequenceDiagram
     %login
     G->>S: login(username, password)
     S->>DB: Validate user credentials
-    DB-->>S: Credentials valid
-    S->>G: Login successful
+    alt Valid
+      DB-->>S: Credentials valid
+      S->>G: Login successful
+    else Unvalid
+      DB-->>S: Credentials unvalid
+      S-->>G: Failure
+    end
+    
 ```
 ## 2.3 Forget Password
 ```mermaid
@@ -166,8 +252,14 @@ sequenceDiagram
     G->>E: Click reset link
     E->>S: Prompt reset password
     S->>DB: Update password
-    DB->>S: Password updated
-    S->>G: Password reset successful
+    alt Successful
+      DB->>S: Password updated
+      S-->>G: Password reset successful
+    else Failure
+      DB-->>S: Failure
+      S-->>G: Failure
+    end
+    
 ```
 # 3. Logged In Review Interactions
 ## 3.1 Give Review
