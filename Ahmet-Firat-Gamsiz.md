@@ -168,6 +168,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
 | Opening and reviewing issues and editing things according to reviews | Issues | - | 240 min |
 | Discussion with team members under GitHub issues | Discussion | - | 60 min |
-| Attending the group meeting | Meeting | 60 min | 60 min |
+| Attending the group meeting | Meeting | 60 min | 15 min |
+| Implementing login and signup functions and bug fixing at backend| - | 480 min |
 
 </details>
