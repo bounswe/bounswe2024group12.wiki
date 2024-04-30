@@ -179,7 +179,7 @@ user.<br>
 <details>
 <summary><strong>2.3. Security</strong></summary>
 
-   *  2.3.1. The passwords stored in the database of the system shall be encrypted. <br>
+   *  2.3.1. The passwords stored in the database of the system shall be encrypted using the default encryption provided by Django. <br>
 
 </details>
 
@@ -192,5 +192,11 @@ user.<br>
 
 
 </details>
+<details>
+<summary><strong>2.5. Legal </strong></summary>
 
+*  2.5.1. The application shall follow KVCC privacy rules. <br>
+
+
+</details>
 
