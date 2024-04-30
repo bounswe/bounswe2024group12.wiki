@@ -52,7 +52,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the backend-project| ⬜  |👀    | ⬜   | ⬜   | 🎯 | ⬜  | ⬜  |⬜  | ⬜  |  ⬜   |
-| Implementin endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
+| Implementing endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
 | Wikidata API endpoints implementation for game properties | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ✅  |  🎯    | ⬜  | ⬜   |
 | Wikidata API endpoints implementation for search and game of day| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  🎯    | ⬜  | ⬜   |
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
@@ -62,7 +62,12 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Design Game-Main Page| ⬜  | ⬜   | 🎯  | ⬜   | ⬜ | ⬜  | ⬜  | ✅ 👀  | ⬜  | ⬜  |
 | Adding Functionality to Game-Main Page| ⬜  | 👀   | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜   |
 | Mobile                                |     |     |     |     |     |     |     |     |     |     |
-| Implementing the mobile part of the project | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+| Initalizing the mobile-project|👀  | ⬜    | ⬜   | ⬜   |  ⬜ | ⬜  |👀  |⬜  | 🎯 |  ⬜   |
+| Designing Login-SignUp page|👀  |  ⬜   | ⬜   | ⬜   | ⬜ | ⬜  |👀 | ⬜  |🎯  |  ⬜   |
+| Implementing main screen design |👀   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+| Implementing game screen design |🎯   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  |✅👀  | ⬜   |👀  | ⬜ |
+| Implementing fundamental components and text styles | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
+| Design additional pages/widgets | ✅   | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ✅  | ⬜   | ✅  | ⬜ |
 | Deployment                                |     |     |     |     |     |     |     |     |     |     |
 | Creating Docker Files | ⬜  |  👀 | ⬜  | ⬜   | 🎯 | ⬜  | ⬜  |⬜    | ⬜  |  ✅ |
 | Deploying app on DigitalOcean | ⬜  | 🎯  | ⬜  | ⬜   | 👀 | ⬜  | ⬜ | ⬜   | ✅  | ⬜ |
