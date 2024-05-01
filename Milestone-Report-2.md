@@ -1,16 +1,7 @@
 # CMPE 352 Milestone Report 2
 ## <u>Group 12</u><br>
 ###  Contributors:
-* [Ahmet Bayir](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir)
-* [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
-* [Asya Su Sen](https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen)
-* [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda%20Yalcindag)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
-* [Mehmet Batuhan Cok](https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok)
-* [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
-* [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
-* [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
-* [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
 
 ## 1. Executive Summary
 ### 1.1 Summary
@@ -34,12 +25,32 @@
 
 ## 2. Contributions by Team Members
 ### 2.1 Yusuf Aygun
+#### 2.1.1 Contributions
+#### 2.1.2 Challenges Encountered
 ### 2.2 Ahmet Bayir
+#### 2.2.1 Contributions
+#### 2.2.2 Challenges Encountered
 ### 2.3 Mehmet Batuhan Cok
+#### 2.3.1 Contributions
+#### 2.3.2 Challenges Encountered
 ### 2.4 Ahmet Firat Gamsiz
+#### 2.4.1 Contributions
+#### 2.4.2 Challenges Encountered
 ### 2.5 Isil Su Karakuzu
+#### 2.5.1 Contributions
+#### 2.5.2 Challenges Encountered
 ### 2.6 Taha Ensar Kukul
+#### 2.6.1 Contributions
+#### 2.6.2 Challenges Encountered
 ### 2.7 Soner Kuyar
+#### 2.7.1 Contributions
+#### 2.7.2 Challenges Encountered
 ### 2.8 Asya Su Sen
+#### 2.8.1 Contributions
+#### 2.8.2 Challenges Encountered
 ### 2.9 Orhan Unuvar
+#### 2.9.1 Contributions
+#### 2.9.2 Challenges Encountered
 ### 2.10 Arda Yalcindag
+#### 2.10.1 Contributions
+#### 2.10.2 Challenges Encountered
