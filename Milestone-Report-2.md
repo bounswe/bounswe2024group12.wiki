@@ -33,3 +33,13 @@
 ### 1.8 Challenges Encountered
 
 ## 2. Contributions by Team Members
+### 2.1 Yusuf Aygun
+### 2.2 Ahmet Bayir
+### 2.3 Mehmet Batuhan Cok
+### 2.4 Ahmet Firat Gamsiz
+### 2.5 Isil Su Karakuzu
+### 2.6 Taha Ensar Kukul
+### 2.7 Soner Kuyar
+### 2.8 Asya Su Sen
+### 2.9 Orhan Unuvar
+### 2.10 Arda Yalcindag
