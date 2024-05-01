@@ -10,14 +10,14 @@
 (Instructions for building and deploying the application using Docker)
 ### 1.4 Design Diagrams
 #### 1.4.1 Class Diagram
-You can view our Class Diagram by following this link: [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
+- You can view our Class Diagram by following this link: [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
 #### 1.4.2 Use Case Diagram
-You can view our Use Case Diagram by following this link: [Use Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram)
+- You can view our Use Case Diagram by following this link: [Use Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram)
 #### 1.4.3 Sequence Diagram
-You can view our Sequence Diagrams by following this link: [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams)
+- You can view our Sequence Diagrams by following this link: [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams)
 ### 1.5 Project Plan and RAM
-You can view our Project Plan by following this link: [Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
-You can view our RAM by following this link: [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
+- You can view our Project Plan by following this link: [Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
+- You can view our RAM by following this link: [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
 ### 1.6 Meeting Notes
 (Links to meeting notes specifically pertaining to the practice application)
 ### 1.7 Evaluation of Tools and Processes
