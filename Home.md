@@ -31,6 +31,7 @@ Communication will take place through a series of online and face-to-face meetin
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams)
+* <strong>[Milestone Report 2](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-2)</strong>
 
 ## 📝 General Meeting Notes
 * [Meeting #8 ‐ 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%238-%E2%80%90-17.04.2024)
