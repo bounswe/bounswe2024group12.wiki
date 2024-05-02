@@ -49,8 +49,12 @@ Docker is a tool that simplifies how developers package and run their applicatio
 ##### 1.7.1.8 Digital Ocean
 
 #### 1.7.2 Evaluation of Processes
+
 ##### 1.7.2.1 Team Meetings
+After initially holding weekly meetings on Wednesdays at 20:30, our meeting frequency gradually decreased over time. Following the Ramadan holiday, we faced challenges in regaining focus on our project. Subsequently, following the completion of our first milestone, the frontend, backend, and mobile teams began convening online via Discord to discuss project matters. Moving forward, we aim to enhance the quality and consistency of our meetings.
+
 ##### 1.7.2.2 Issue Management
+We mainly organize our project workflow through GitHub's issue management system. After reaching milestone 1, issues are now divided equally among authors, rather than just one person opening them. Additionally, the quality of our issues has significantly improved. We're adding reviewers more frequently, and we're now having discussions under the relevant issues, as intended. However, one problem we encountered with issues was not knowing which ones to open when initializing our project's code. Unfortunately, we also ended up doing a lot of things last minute, especially in the backend, which made the last few issues a bit messy and incomplete. We'll make an effort to avoid this in the upcoming milestone.
 
 #### 1.7.3 What We Learned?
 
