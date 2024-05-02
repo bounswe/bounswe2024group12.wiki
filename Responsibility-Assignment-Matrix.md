@@ -71,8 +71,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Deployment                                |     |     |     |     |     |     |     |     |     |     |
 | Creating Docker Files | ⬜  |  👀 | ⬜  | ⬜   | 🎯 | ⬜  | ⬜  |⬜    | ⬜  |  ✅ |
 | Deploying app on DigitalOcean | ⬜  | 🎯  | ⬜  | ⬜   | 👀 | ⬜  | ⬜ | ⬜   | ✅  | ⬜ |
-
-
+| Writing the Milestone 2 report | ✅ | ✅ | ✅  | ✅  | 🎯  | ✅  | ✅   |✅ |✅ | ✅ |
 
 
 
