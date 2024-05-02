@@ -19,7 +19,8 @@
 - You can view our Project Plan by following this link: [Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
 - You can view our RAM by following this link: [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
 ### 1.6 Meeting Notes
-(Links to meeting notes specifically pertaining to the practice application)
+- [Backend ‐ Meeting #1 ‐ 21.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Backend-%E2%80%90-Meeting-%231-%E2%80%90-21.04.2024)
+- [Frontend ‐ Meeting #1 ‐ 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Frontend-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
 ### 1.7 Evaluation of Tools and Processes
 #### 1.7.1 Evaluation of Tools
 #### 1.7.2 Evaluation of Processes
