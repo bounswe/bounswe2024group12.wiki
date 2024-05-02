@@ -44,6 +44,7 @@ Django is a Python-based framework that we selected for our backend development.
 Postman is a widely-used API client tool that simplifies testing, documenting, and sharing APIs. It allows users to send requests, inspect responses, and collaborate with team members. We employed Postman to test backend endpoints collaboratively within our team, and its team workspace feature facilitated monitoring of incoming and outgoing JSON data between frontend and backend teams.
 
 ##### 1.7.1.7 Docker
+Docker is a tool that simplifies how developers package and run their applications, ensuring consistency and ease of deployment. We utilized Docker to create three containers: frontend, backend, and database. Containerization enabled us to deploy our project on DigitalOcean and run it anywhere. With Docker Compose, we efficiently managed the three containers, automating tasks such as installing requirements. Additionally, hosting our database on a server rather than locally was crucial, as it allowed us to store data from various sources, making a local setup impractical.
 
 ##### 1.7.1.8 Digital Ocean
 
