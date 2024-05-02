@@ -38,13 +38,14 @@ Django is a Python-based framework that we selected for our backend development.
 
 ##### 1.7.1.4 React
 
-##### 1.7.1.5 Postman
+##### 1.7.1.5 React Native
+
+##### 1.7.1.6 Postman
 Postman is a widely-used API client tool that simplifies testing, documenting, and sharing APIs. It allows users to send requests, inspect responses, and collaborate with team members. We employed Postman to test backend endpoints collaboratively within our team, and its team workspace feature facilitated monitoring of incoming and outgoing JSON data between frontend and backend teams.
 
-##### 1.7.1.6 Docker
+##### 1.7.1.7 Docker
 
-##### 1.7.1.7 Digital Ocean
-
+##### 1.7.1.8 Digital Ocean
 
 #### 1.7.2 Evaluation of Processes
 ##### 1.7.2.1 Team Meetings
