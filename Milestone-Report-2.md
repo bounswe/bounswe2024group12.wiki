@@ -34,9 +34,15 @@ We used our Discord server to communicate effectively with each other. We create
 
 
 ##### 1.7.1.3 Django
+Django is a Python-based framework that we selected for our backend development. We chose Django because Python is notably easy to learn and use, and it offers a wealth of abstractions. Additionally, Django comes with a multitude of pre-implemented functions; for instance, user hashing and authentication are already built-in. Django's extensive documentation proved to be immensely helpful. With numerous Django tutorials available, we easily found solutions to any issues we encountered. Furthermore, Django seamlessly integrates with SQL, simplifying database interactions.
+
 ##### 1.7.1.4 React
+
 ##### 1.7.1.5 Postman
+Postman is a widely-used API client tool that simplifies testing, documenting, and sharing APIs. It allows users to send requests, inspect responses, and collaborate with team members. We employed Postman to test backend endpoints collaboratively within our team, and its team workspace feature facilitated monitoring of incoming and outgoing JSON data between frontend and backend teams.
+
 ##### 1.7.1.6 Docker
+
 ##### 1.7.1.7 Digital Ocean
 
 
