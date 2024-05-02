@@ -172,7 +172,7 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Implementing login and signup functions and bug fixing at backend| - | 480 min |
 | Making presentation | - | 10 min |
 | Deploying frontend and backend | - | 60 min |
-| Ordering project plan | - | 60 min |
+| Ordering project plan | - | 120 min |
 
 
 </details>
