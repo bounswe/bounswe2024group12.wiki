@@ -25,12 +25,13 @@
 #### 1.7.1 Evaluation of Tools
 
 ##### 1.7.1.1 Github
-GitHub is a platform for sharing and collaborating on software code. We chose GitHub for our project due to its useful features, including issue tracking and wiki. GitHub's issue tracking helped us manage tasks and address project-related concerns efficiently. Additionally, the wiki feature provided a centralized space for documentation, making project resources easily accessible to all team members. Overall, GitHub streamlined our project management process, promoting collaboration and organization.
+We utilized GitHub for developing and maintaining our code. GitHub's branch management and issue tracking were invaluable. We established three branches: backend-dev, frontend-dev, and mobile-dev. Each feature was initially merged into one of these branches, then into the 'dev' branch for comprehensive testing. Once testing was complete, we merged our code into the 'main' branch. We extensively utilized the README.md files; each sub-team provided instructions on running their respective parts, enabling us to make changes to our code effortlessly. Additionally, GitHub's commit tracking feature was beneficial; we iterated back and forth between commits to explore different approaches in our codebase.
 
 ##### 1.7.1.2 Discord
-Discord is a popular communication platform for text, voice, and video chat, used by gamers and diverse communities. We chose Discord for communication because it's user-friendly and offers both messaging and voice chat. Its ability to organize topics into different text channels helped us collaborate effectively, ensuring everyone stayed informed. Discord's popularity and frequent use among team members made it the natural choice for our communication platform.
+We used our Discord server to communicate effectively with each other. We created three categories: frontend, backend, and mobile, each with its own voice and text channels. This setup allowed us to discuss our team's progress separately while also viewing the chat from other teams. This feature greatly streamlined our work and communication. Additionally, we utilized voice channels for inter-team gatherings.
 
-Our Discord Server
+<img width="200" alt="github" src="https://github.com/bounswe/bounswe2024group12/assets/107877156/06abba3b-ec05-49c4-81b2-7363276bfdbe">
+
 
 ##### 1.7.1.3 Django
 ##### 1.7.1.4 React
