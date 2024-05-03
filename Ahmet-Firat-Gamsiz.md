@@ -173,6 +173,6 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Making presentation | - | 10 min |
 | Deploying frontend and backend | - | 60 min |
 | Ordering project plan | - | 120 min |
-
+| Writing personal contributions and online deployment guide for milestone | - | 180 min | 
 
 </details>
