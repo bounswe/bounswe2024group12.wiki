@@ -29,8 +29,11 @@ The final phase, Deployment and Delivery, involves making the software available
 ### Milestone 1: Requirement Specification Completion - 18.03.2024
 - **Description**: By this milestone, we will have finalized and reviewed the project's requirements. Set for completion on 18th March 2024, it marks the point where the project's scope and limitations are clearly defined following a thorough requirement specification process.
 
-### Milestone 2: Software Design Finalization - 05.04.2024
-- **Description**: Scheduled for 5th April 2024, this milestone signifies the completion of the software design phase for our project. Following detailed reviews, the design framework essential for the app's development will be fully established.
+### Milestone 2: Software Design Finalization - 21.04.2024
+- **Description**: Scheduled for 21th April 2024, this milestone signifies the completion of the software design phase for our project. Following detailed reviews, the design framework essential for the app's development will be fully established.
 
-### Milestone 3: Project Completion - 27.05.2024
-- **Description**: The final milestone is targeted for 29th May 2024, marking the successful deployment of the our project. This milestone celebrates the culmination of the project, with the app fully developed, tested, and ready for use.
+### Milestone 3: Customer Milestone 2 - 30.04.2024
+- **Description**: The customer milestone includes an initial implementation of our practice application. It includes front-end, back-end and mobile components and also database and API. It also includes the deployment of the MVP.
+
+### Milestone 4: Project Completion - 17.05.2024
+- **Description**: This is the final milestone of our project. It is mostly consist of testing and deployment tasks. Also it contains further implementation of the requirements. This milestone aims to implement as much as we can and produce a properly functioning deployment.
