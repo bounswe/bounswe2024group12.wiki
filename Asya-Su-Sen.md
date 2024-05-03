@@ -90,7 +90,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 </details>
 
 <details>
-<summary>Week 6 (18.03-24.03)</summary>
+<summary>Week 6 </summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -101,7 +101,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 </details>
 
 <details>
-<summary>Week 7 (25.03-31.03)</summary>
+<summary>Week 7 </summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -112,7 +112,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 </details>
 
 <details>
-<summary>Week 8 (01.04-07.04)</summary>
+<summary>Week 8 </summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -122,7 +122,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 </details>
 
 <details>
-<summary>Week 9 (08.04-14.04) (Bayram Week)</summary>
+<summary>Week 9 (Bayram Week)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -133,7 +133,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 </details>
 
 <details>
-<summary>Week 10 (15.04-21.04)</summary>
+<summary>Week 10</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -142,5 +142,23 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 | Creating the first version of the class diagram with Orhan Unuvar | Design | 120 min | 120 min |
 | Making fixes and additions to the class diagram according to feedback | Design | - | 30 min |
 | Meeting with Soner, Ahmet and Yusuf about front-end | Meeting | 120 min | 120 min |
+| Attending the TA feedback meeting | Meeting | 30 min | 30 min |
+
+</details>
+<details>
+<summary>Week 11 </summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Implementing Front-end of Main Page | - | 60 min | 180 min |
+| Implementing Front-end of Game Page | - | 60 min | 120 min |
+| Adding features to game and main page according to feedbacks | - | 30 min | 45 min |
+| Researching UseEffect bug | Research | - | 30 min |
+| Writing front-end implementation guide | Documentation | - | 30 min |
+| Reviewing issues | Issues | - | 60 min |
+| Learning Django  | Research | 120 min | 120 min |
+| Emergency meeting about the back end | Meeting | - | 250 min |
+| Writing personal contributions for milestone | - | 120 min | 120 min |
 
 </details>
