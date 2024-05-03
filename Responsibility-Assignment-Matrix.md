@@ -52,9 +52,10 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ?  | ✅ |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the backend-project| ⬜  |👀    | ⬜   | ⬜   | 🎯 | ⬜  | ⬜  |⬜  | ⬜  |  ⬜   |
-| Implementing endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
+| Implementing endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | 👀 | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
 | Wikidata API endpoints implementation for game properties | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ✅  |  🎯    | ⬜  | ⬜   |
 | Wikidata API endpoints implementation for search and game of day| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  |  🎯    | ⬜  | ⬜   |
+| Adding Swagger for API endpoints | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | ⬜  |  🎯    | ⬜  | ⬜   |
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |👀    | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
 | Designing Login-SignUp page| ⬜  | 👀   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
