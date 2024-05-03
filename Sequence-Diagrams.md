@@ -150,7 +150,6 @@ sequenceDiagram
 sequenceDiagram
     actor U as User
     participant P as Profile
-    participant DB as Database
    
     %logout
     U->>P: logOut()
