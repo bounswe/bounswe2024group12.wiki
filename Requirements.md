@@ -205,9 +205,9 @@ user.<br>
 
 </details>
 <details>
-<summary><strong>2.5. Annotation Requirements </strong></summary>
+<summary><strong>2.6. Annotation Requirements </strong></summary>
 
-*  2.5.2. The system shall comply with W3C Open Annotation Standards. <br>
+*  2.6.1. The system shall comply with W3C Open Annotation Standards. <br>
 
 
 </details>
