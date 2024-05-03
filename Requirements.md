@@ -169,10 +169,11 @@ user.<br>
 
 <details>
 <summary><strong>2.2. Accessibility and Availability</strong></summary>
-
    *  2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
 
    *  2.1.2 The application shall be in English.  <br>
+   *  2.1.3 The application shall comply with Web Content Accessibility Guidelines.  <br>
+   *  2.2.4. The Android application shall support Android 5.0 and upper versions. <br>
 
 
 </details>
@@ -181,6 +182,8 @@ user.<br>
 <summary><strong>2.3. Security</strong></summary>
 
    *  2.3.1. The passwords stored in the database of the system shall be encrypted using the default encryption provided by Django. <br>
+   
+
 
 </details>
 
@@ -197,7 +200,14 @@ user.<br>
 <summary><strong>2.5. Legal </strong></summary>
 
 *  2.5.1. The application shall follow KVCC privacy rules. <br>
+*  2.5.2. The application should block all users that engage in illegal activities through the application. <br>
 
 
 </details>
+<details>
+<summary><strong>2.5. Annotation Requirements </strong></summary>
 
+*  2.5.2. The system shall comply with W3C Open Annotation Standards. <br>
+
+
+</details>
