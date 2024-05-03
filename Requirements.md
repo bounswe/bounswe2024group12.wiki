@@ -169,10 +169,13 @@ user.<br>
 
 <details>
 <summary><strong>2.2. Accessibility and Availability</strong></summary>
+
    *  2.2.1. Users shall be able to access the application from various web browsers, including popular options like Chrome, Firefox, Safari, and Edge. <br>
 
-   *  2.1.2 The application shall be in English.  <br>
-   *  2.1.3 The application shall comply with Web Content Accessibility Guidelines.  <br>
+   *  2.2.2. The application shall be in English.  <br>
+
+   *  2.2.3. The application shall comply with Web Content Accessibility Guidelines.  <br>
+
    *  2.2.4. The Android application shall support Android 5.0 and upper versions. <br>
 
 
