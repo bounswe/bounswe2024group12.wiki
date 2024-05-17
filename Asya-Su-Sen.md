@@ -14,7 +14,7 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 
 * Mail: asyasusen@gmail.com
 * [GitHub](https://github.com/asyasusen)
-* [LinkedIn]()
+* [LinkedIn](https://www.linkedin.com/in/asya-su-%C5%9Fen-9807321b9/)
 
 # Weekly Effort
 
