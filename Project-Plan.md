@@ -41,4 +41,4 @@ The final phase, Deployment and Delivery, involves making the software available
 --
 ## Responsibility Assignment Matrix
 --
-[RAM](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
+[RAM](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
