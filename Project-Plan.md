@@ -37,3 +37,8 @@ The final phase, Deployment and Delivery, involves making the software available
 
 ### Milestone 4: Project Completion - 17.05.2024
 - **Description**: This is the final milestone of our project. It is mostly consist of testing and deployment tasks. Also it contains further implementation of the requirements. This milestone aims to implement as much as we can and produce a properly functioning deployment.
+
+--
+## Responsibility Assignment Matrix
+--
+[RAM](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
