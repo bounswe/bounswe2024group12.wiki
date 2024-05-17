@@ -30,6 +30,7 @@
 - [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams)
 - <strong>[Milestone Report 2](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-2)<strong>
+- <strong>[Milestone Report 3](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-3)</strong>
 
 📝 General Meeting Notes
 ---
