@@ -128,3 +128,15 @@ Hello! It's Batuhan. As a computer engineering student at Boğaziçi University,
 | Reviewing the first version of the class diagram  | Design| 60 min | 45 min |
 
 </details>
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Updating weekly effort page | Wiki| - | 30 min |
+| Learning Django| Research| 120 min | 180 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion| - | 20 min |
+| Writing personal contributions for milestone| - | - | 30 min |
+
+</details>
