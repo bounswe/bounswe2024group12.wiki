@@ -162,3 +162,43 @@ Hi! I am doing a double major of mathematics and computer engineering in Bogazic
 | Writing personal contributions for milestone | - | 120 min | 120 min |
 
 </details>
+
+<details>
+<summary>Week 12 </summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting  | 60 min | 80 min |
+| Bugfixing Game Page and Main page according to requests | - | 60 min | 30 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+
+
+</details>
+<details>
+<summary>Week 13 </summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | - | 60 min | 90 min |
+| Starting to implement review functionality on the front end | - | 60 min | 180 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+
+</details>
+<details>
+
+<summary>Week 14</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | - | 60 min | 90 min |
+| Connecting endpoints for the front end game page, main page and reviews | - | - | 240 min |
+| Reimplementing endpoints for the front end reviews due to change in the back end | - | - | 60 min |
+| Last minute bugfixes and styling for the front end  | - | - | 120 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 120 min |
+| Handling navigation for the front end | Discussion | - | 60 min |
+
+
+</details>
