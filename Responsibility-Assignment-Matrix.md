@@ -74,13 +74,20 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Deploying app on DigitalOcean | ⬜  | 🎯  | ⬜  | ⬜   | 👀 | ⬜  | ⬜ | ⬜   | ✅  | ⬜ |
 | Writing the Milestone 2 report | ✅ | ✅ | ✅  | ✅  | 🎯  | ✅  | ✅   |✅ |✅ | ✅ |
 | Milestone 2                           |     |     |     |     |     |     |     |     |     |     |
+| Milestone 2                           |     |     |     |     |     |     |     |     |     |     |
 | Reorganization of RAM| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
 | Writing Milestone 3 Report| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 | Implementing endpoint and detailed logic for Advanced Search| ⬜  |  ⬜  | ⬜ | ⬜   | ✅ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜   |
+| Implementing endpoint and logic for Follow| ⬜  |  🎯  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
+| Implementing endpoint and logic for Review| ⬜  |  ✅  | ⬜ | 🎯   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
-| Finalizing UI's of all pages| ⬜  | ⬜   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
+| Finalizing UI's of all pages| ⬜  | ✅   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
+| Implementing Property Page and logic | ⬜  |  🎯  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
+| Implementing User Page and logic | ⬜  |  🎯  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
 | Mobile                        |     |     |     |     |     |     |     |     |     |     |
+| Implementing  | ⬜  |  ⬜  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
+| Milestone 3 :tada::tada:                        |     |     |     |     |     |     |     |     |     |     |
 | Milestone 3 :tada::tada:                        |     |     |     |     |     |     |     |     |     |     |
 
 
