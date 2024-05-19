@@ -172,3 +172,42 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 | Writing personal contributions and online deployment guide for milestone | - | - | 180 min | 
 
 </details>
+
+
+<details>
+<summary>Week 12</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Discussion with team members under GitHub issues | Discussion | - | 60 min |
+| Attending the group meeting | Meeting | 60 min | 90 min |
+</details>
+
+<summary>Week 13</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Starting to check and edit frontend from first milestone| Frontend | - | 60 min |
+
+| Design and discuss with frontend team how we can apply the Advanced Search| Frontend | - | 60 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Discussion with team members under GitHub issues | Discussion | - | 60 min |
+| Attending the group meeting | Meeting | 60 min | 90 min |
+</details>
+
+<summary>Week 13</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Implementing Advance search| Coding | - | 400 min |
+
+| UI development on whole app| Frontend | - | 420min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 240 min |
+| Discussion with team members under GitHub issues | Discussion | - | 60 min |
+| Attending the group meeting | Meeting | 60 min | 90 min |
+</details>
+
