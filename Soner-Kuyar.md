@@ -184,7 +184,7 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 | Discussion with team members under GitHub issues | Discussion | - | 60 min |
 | Attending the group meeting | Meeting | 60 min | 90 min |
 </details>
-
+<details>
 <summary>Week 13</summary>
 <br>
 
@@ -198,7 +198,8 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 | Attending the group meeting | Meeting | 60 min | 90 min |
 </details>
 
-<summary>Week 13</summary>
+<details>
+<summary>Week 14</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
