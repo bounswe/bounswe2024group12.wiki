@@ -89,3 +89,86 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 
 
 </details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 90 min |
+| Rearranging Project Roadmap | Documentation | 40| 90 min |
+| Coming up a with potential names for our application | Research | 30 min | 30 min |
+| Reviewing issues | Issues | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 60 min |
+| Rewriting Scenario 5 to diversification | Organizing | 90 min | 120 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 40 min |
+| Studying for CMPE 352 midterm | Study | 180 min | 180 min |
+| Reviewing issues | Issues | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 9  (Bayram Week)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| I've looked at some web development topic CSS's libraries,etc| Design | - | 60 min |
+
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 60 min | 80 min |
+| Attending front-end meeting | Meeting | 120 min | 120 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Discussion with team members under GitHub issues | Discussion | - | 90 min |
+| Research then Creating React app for our project| Issues | - | 180 min |
+
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Learning React | Specification | - | 120min |
+| Coding design and functionality for login-signup-reset-password pages | - | 360 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+
+| Discussion with team members under GitHub issues | Discussion | - | 60 min |
+| Attending the group meeting | Meeting | 60 min | 15 min |
+| Implementing Wikidata API queries at backend| - | - | 120 min |
+| Learning Django | - | - | 120 min |
+| Adding exact search to the app | - | - | 120min |
+| Writing personal contributions and online deployment guide for milestone | - | - | 180 min | 
+
+</details>
