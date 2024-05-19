@@ -176,3 +176,24 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | Writing personal contributions and online deployment guide for milestone | - | - | 180 min | 
 
 </details>
+
+<details>
+<summary>Week 12 & 13</summary>
+
+| Contribution | Issue Link | PR Link | Commit Link |
+| -- | -- | -- | -- |
+| I implemented property page. I created PropertyCard, GamesCard and NotExistCard for the page. I wrote CSS files for the cards' UI. I wrote endpoint connections and handled missing fields on response  | [186](https://github.com/bounswe/bounswe2024group12/issues/186) | [187](https://github.com/bounswe/bounswe2024group12/pull/187) | | |
+| I implemented user page. I implemented user details card that displays user information. I implemented multiple tabs including details, lists, games, reviews, followers that display relevent information. I wrote CSS files for all cards. I wrote endpoint connections. | [193](https://github.com/bounswe/bounswe2024group12/issues/193) |[213](https://github.com/bounswe/bounswe2024group12/pull/213)| | | 
+| I wrote unit tests for login and sign up. |[197](https://github.com/bounswe/bounswe2024group12/issues/197) |[199](https://github.com/bounswe/bounswe2024group12/pull/199) | |
+| I implemented follow functionality in both backend and frontend.|[209](https://github.com/bounswe/bounswe2024group12/issues/209) |[211](https://github.com/bounswe/bounswe2024group12/pull/211) | | 
+| I wrote unit tests for follow functions. |[219](https://github.com/bounswe/bounswe2024group12/issues/219) | |[ce1d693](https://github.com/bounswe/bounswe2024group12/commit/ce1d69353d6fea1f277dd3249abb9dce407ecc0d) |
+| I changed hardcoded endpoint urls to be retrieved from environment files for both frontend and backend and made ports to be modified within environment files. I made research and experimentation on deployment automatization and. |[185](https://github.com/bounswe/bounswe2024group12/issues/185)|[201](https://github.com/bounswe/bounswe2024group12/pull/201) | | |
+| I made necessary changes on Arda's review functions to get them working. I add three more endpoints and did bug fixes with Isil | [200](https://github.com/bounswe/bounswe2024group12/issues/200), [246](https://github.com/bounswe/bounswe2024group12/issues/246) | |[6b17db1](https://github.com/bounswe/bounswe2024group12/commit/6b17db1221d9e339a361c2c41c206cee746f67fa) |
+| I cleared out UI of game page before demo. |[244](https://github.com/bounswe/bounswe2024group12/issues/244)||[844c939](https://github.com/bounswe/bounswe2024group12/commit/844c9394243a5c6d9da3815019312d1960401777)||
+| I made all invalid URLs lead to 404 page |[195](https://github.com/bounswe/bounswe2024group12/issues/195)||[18bff3e](https://github.com/bounswe/bounswe2024group12/commit/19bff3ea298b40c0b4de00572c7354718cab88ad)|
+| I fixed many bugs in different functions. Most of them didn't require an issue, you may check them from "dev" branch commit history |[198](https://github.com/bounswe/bounswe2024group12/issues/198), [245](https://github.com/bounswe/bounswe2024group12/issues/245) | | |
+| I deployed the app on DigitalOcean |[238](https://github.com/bounswe/bounswe2024group12/issues/238) | |[PlayLog](http://165.22.85.172:3000/) |
+| I made demo presentation. | | | |
+| I coordinated the team. | | | |
+
+<br></details>
