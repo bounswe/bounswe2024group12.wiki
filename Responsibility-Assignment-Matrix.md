@@ -73,7 +73,19 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Creating Docker Files | ⬜  |  👀 | ⬜  | ⬜   | 🎯 | ⬜  | ⬜  |⬜    | ⬜  |  ✅ |
 | Deploying app on DigitalOcean | ⬜  | 🎯  | ⬜  | ⬜   | 👀 | ⬜  | ⬜ | ⬜   | ✅  | ⬜ |
 | Writing the Milestone 2 report | ✅ | ✅ | ✅  | ✅  | 🎯  | ✅  | ✅   |✅ |✅ | ✅ |
-| Milestone2                           |     |     |     |     |     |     |     |     |     |     |
+| Milestone 2                           |     |     |     |     |     |     |     |     |     |     |
+| Reorganization of RAM| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
+| Writing Milestone 3 Report| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
+| Backend                               |     |     |     |     |     |     |     |     |     |     |
+| Implementing endpoint and detailed logic for Advanced Search| ⬜  |  ⬜  | ⬜ | ⬜   | ✅ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜   |
+| Frontend                              |     |     |     |     |     |     |     |     |     |     |
+| Finalizing UI's of all pages| ⬜  | ⬜   | ⬜   | ⬜   | ⬜ | ⬜  | ⬜  |🎯  | ⬜  |  ⬜   |
+| Mobile                        |     |     |     |     |     |     |     |     |     |     |
+| Milestone 3 :tada::tada:                        |     |     |     |     |     |     |     |     |     |     |
+
+
+
+
 
 
 
