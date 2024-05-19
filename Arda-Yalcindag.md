@@ -106,5 +106,89 @@ I am a junior computer engineering student at Bogazici University. In addition t
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending to the group meeting | Meeting | 1 hour | 1 hour |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 9 (Spring Break)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | 1 hour | 90 min |
+| Attending the backend meeting | Meeting | 1 hour | 40 min |
+| Researched about Django framework and backend developing in general | Research | 4 hours | 5.5 hours |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+
+Note: This week, I couldn't perform and contributions due to health issues which prevented me from accessing my computer. Therefore I couldn't contribute much for the milestone 2.
+
+</details>
+
+<details>
+<summary>Week 12</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| I filled out the personal part in milestone report 2 | Documentation | 1 hour | 30 min | 
+
+</details>
+
+<details>
+<summary>Week 13</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 40 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Struggled with bugs related to dockerizing and running the application | Bug | - | Not sure but occupied me for 2 days |
+
+</details>
+
+<details>
+<summary>Week 14</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting | Meeting | 1 hour | 40 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 2 hours |
+| Implemented most of the endpoints related to review functionality | Coding | - | 9 hours |
+| Shared the API of my endpoints with the frontend team | Discussion | 1 hour |
+| Written significant part of the milestone report 3 | Documentation | - | 3 hours |
+| Attended to the Demo Session | Presentation | - | 15 min |
 
 </details>
