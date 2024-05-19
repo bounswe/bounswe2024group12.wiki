@@ -34,6 +34,8 @@
 
 📝 General Meeting Notes
 ---
+- [Meeting #10 ‐ 15.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%2310-%E2%80%90-15.05.2024)
+- [Meeting #9 ‐ 08.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%239-%E2%80%90-08.05.2024)
 - [Meeting #8 ‐ 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%238-%E2%80%90-17.04.2024)
 - [Feedback Meeting - 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Feedback-Meeting-%E2%80%90-17.04.2024)
 - [Meeting #7 ‐ 27.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%237-%E2%80%90-27.03.2024)
