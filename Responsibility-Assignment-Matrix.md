@@ -42,14 +42,14 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Preparing the  project plan  | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
 | Organizing, editing and keeping up to date Project page | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
 | Creating roadmap for the project | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜ |
-| Milestone1                            |     |     |     |     |     |     |     |     |     |     |
+| MILESTONE 1 REACHED                            |     |     |     |     |     |     |     |     |     |     |
 | Creating use-case diagram | ⬜  | 🎯  | ⬜  | ⬜   | ⬜ | ⬜  | 👀  | ⬜   | ⬜  | ⬜ |
 | Creating sequence diagrams | ⬜  | 👀  | ⬜  | 👀  | ✅  | ⬜  | ⬜  | ⬜   | ✅   | ✅  |
 | Creating class diagram| ⬜  | ⬜  | ✅  | 👀   | ⬜ | ✅ | ✅  | ⬜   | ⬜  | ⬜ |
 | Arranging project plan and project page | 👀  | 🎯   | 👀  | 👀  | 👀 | 👀  | ✅  | 👀   | 👀  | 👀 |
 | Reviewing and reorganizing RAM | ⬜  | ⬜  | ⬜  | ⬜   | ⬜ | ⬜  | 👀   | ✅   | ⬜  | ✅ |
-| Organizing project plan | ?  | ✅ | ⬜  | ?   | ✅ | ?  | ?  | ⬜   | ✅   | ⬜ |
-| Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ?  | ⬜   | ✅ | ✅ |
+| Organizing project plan | ?  | ✅ | ⬜  | ?   | ✅ | ?  | ✅  | ⬜   | ✅   | ⬜ |
+| Taking meeting notes for sub-teams and adding them to the wiki| ?  | ⬜  | ⬜  | ⬜   | ✅ | ⬜  | ✅  | ⬜   | ✅ | ✅ |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the backend-project| ⬜  |👀    | ⬜   | ⬜   | 🎯 | ⬜  | ⬜  |⬜  | ⬜  |  ⬜   |
 | Implementing endpoint and detailed logic for Login-Signup| ⬜  | 🎯   | ⬜ | ⬜   | 👀 | ⬜  | ⬜  |  ⬜  | ⬜  | ⬜   |
@@ -73,10 +73,8 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Creating Docker Files | ⬜  |  👀 | ⬜  | ⬜   | 🎯 | ⬜  | ⬜  |⬜    | ⬜  |  ✅ |
 | Deploying app on DigitalOcean | ⬜  | 🎯  | ⬜  | ⬜   | 👀 | ⬜  | ⬜ | ⬜   | ✅  | ⬜ |
 | Writing the Milestone 2 report | ✅ | ✅ | ✅  | ✅  | 🎯  | ✅  | ✅   |✅ |✅ | ✅ |
-| Milestone 2                           |     |     |     |     |     |     |     |     |     |     |
-| Milestone 2                           |     |     |     |     |     |     |     |     |     |     |
+| MILESTONE 2 REACHED                           |     |     |     |     |     |     |     |     |     |     |
 | Reorganization of RAM| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
-| Writing Milestone 3 Report| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 | Implementing endpoint and detailed logic for Advanced Search| ⬜  |  ⬜  | ⬜ | ⬜   | ✅ | ⬜  | ⬜  | 🎯  | ⬜  | ⬜   |
 | Implementing endpoint and logic for Follow| ⬜  |  🎯  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
@@ -86,9 +84,12 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Implementing Property Page and logic | ⬜  |  🎯  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
 | Implementing User Page and logic | ⬜  |  🎯  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
 | Mobile                        |     |     |     |     |     |     |     |     |     |     |
-| Implementing  | ⬜  |  ⬜  | ⬜ | ⬜   | ⬜ | ⬜  | ⬜  | ⬜  | ⬜  | ⬜   |
-| Milestone 3 :tada::tada:                        |     |     |     |     |     |     |     |     |     |     |
-| Milestone 3 :tada::tada:                        |     |     |     |     |     |     |     |     |     |     |
+| Finalizing UI's of all pages | ⬜  |  ⬜  | ⬜ | ⬜   | ⬜ | ⬜  |  ✅ | ⬜  |  ✅  | ⬜   |
+| Implementing review creation UI and logic | ⬜  |  ⬜  | ⬜ | ⬜   | ⬜ | ⬜  |  🎯 | ⬜  |  ✅  | ⬜   |
+| Implementing search bar UI and logic | ⬜  |  ⬜  | ⬜ | ⬜   | ⬜ | ⬜  |  ✅ | ⬜  |  🎯  | ⬜   |
+| Report                        |     |     |     |     |     |     |     |     |     |     |
+| Writing the Milestone 3 Report| ✅  | ✅  | ✅| ✅  | ✅ | ✅ | ✅| 🎯  | ✅  | ✅   |
+| MILESTONE 3 REACHED :tada::tada:                        |     |     |     |     |     |     |     |     |     |     |
 
 
 
