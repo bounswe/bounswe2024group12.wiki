@@ -1,7 +1,7 @@
 # Welcome to Group 12's wiki!
 
 ## 🚀 About Project
-Playlog is a social game browsing app. You can semantically browse your favorite games, give ratings, make lists or follow your favorite Youtuber's account and their reviews. Currently you can access our deployment from here: http://165.232.73.154:3000/
+Playlog is a social game browsing app. You can semantically browse your favorite games, give ratings, make lists or follow your favorite Youtuber's account and their reviews. Currently you can access our deployment from here: http://165.22.85.172:3000/
 
 ## 💬 Communication Plan
 Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan](./Communication%20Plan) page._
@@ -32,6 +32,7 @@ Communication will take place through a series of online and face-to-face meetin
 * [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams)
 * <strong>[Milestone Report 2](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-2)</strong>
+* <strong>[Milestone Report 3](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-3)</strong>
 
 ## 📝 General Meeting Notes
 * [Meeting #10 ‐ 15.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%2310-%E2%80%90-15.05.2024)
@@ -53,8 +54,10 @@ Communication will take place through a series of online and face-to-face meetin
 
 ## 📝 Frontend Meeting Notes
 * [Frontend ‐ Meeting #1 ‐ 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Frontend-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
+
 ## 📝 Mobile Meeting Notes
-TBA
+* [Mobile - Meeting #1 - 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
+* [Mobile - Meeting #2 - 14.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%232-%E2%80%90-14.05.2024)
 
 ## 🎓 Who We Are
 * [Ahmet Bayir](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir)
