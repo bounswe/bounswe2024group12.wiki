@@ -146,3 +146,60 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 | Making fixes and additions to the class diagram | Design | - | 120 min |
 
 </details>
+
+<details>
+<summary>Week 11 (22.04-28.04)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 15 min |
+| Discussion with team members under GitHub issues | Discussion | - | 15 min |
+| Making fixes and updates on requirements according to the feedback from the TA and the other team members | Specification | - | 15 min |
+| Implementing the ReviewListCard and MainPageReviewCard components for the mobile app | Implementation | 120 min | 180 min |
+| Creating a SPARQL query to search for game properties using the Wikidata Query Service | Implementation | - | 30 min |
+
+</details>
+
+<details>
+<summary>Week 12 (29.04-05.05)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 45 min |
+| Discussion with team members under GitHub issues | Discussion | - | 30 min |
+| Arranging the project plan for the mobile team | Management | - | 60 min |
+| Updating the RAM for the mobile team | Management | - | 30 min |
+| Implementing the MainPageBanner and SmallRatings components for the mobile app | Implementation | 120 min | 180 min |
+
+</details>
+
+<details>
+<summary>Week 13 (06.05-12.05)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 30 min |
+| Discussion with team members under GitHub issues | Discussion | - | 15 min |
+| Fixing the review card in the mobile application | Implementation | - | 120 min |
+| Fixing the recent reviews and popular reviews lists in the mobile application | Implementation | - | 180 min |
+| Fixing the game of the day banner in the mobile application | Implementation | - | 120 min |
+
+</details>
+
+<details>
+<summary>Week 14 (13.05-19.05)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the group meeting | Meeting | - | 40 min |
+| Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 60 min |
+| Discussion with team members under GitHub issues | Discussion | - | 30 min |
+| Fixing the game page in the mobile application | Implementation | - | 240 min |
+| Implementing the review creation and edit card in the mobile application | Implementation | - | 240 min |
+| Getting an SSL certificate and adding it to our Nginx configuration in the DigitalOcean server | Deployment | - | 240 min |
+
+</details>
