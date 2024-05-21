@@ -56,8 +56,8 @@ Communication will take place through a series of online and face-to-face meetin
 * [Frontend ‐ Meeting #1 ‐ 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Frontend-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
 
 ## 📝 Mobile Meeting Notes
-* [Mobile - Meeting #1 - 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
 * [Mobile - Meeting #2 - 14.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%232-%E2%80%90-14.05.2024)
+* [Mobile - Meeting #1 - 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
 
 ## 🎓 Who We Are
 * [Ahmet Bayir](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir)
