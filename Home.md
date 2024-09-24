@@ -1,75 +1,31 @@
 # Welcome to Group 12's wiki!
 
 ## 🚀 About Project
-Playlog is a social game browsing app. You can semantically browse your favorite games, give ratings, make lists or follow your favorite Youtuber's account and their reviews. Currently you can access our deployment from here: http://165.22.85.172:3000/
+Stay tuned!
 
 ## 💬 Communication Plan
 Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan](./Communication%20Plan) page._
 
 ## 🔎 Research
-* [Domain Analysis - Video Games](https://github.com/bounswe/bounswe2024group12/wiki/Domain-Analysis-%E2%80%90-Video-Games)
-* [Wikidata Research](https://github.com/bounswe/bounswe2024group12/wiki/Wikidata-Research)
-* [Mobile Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-Development-Research)
-* [Web Development Research](https://github.com/bounswe/bounswe2024group12/wiki/Web-Development-Research)
-* [Application Programming Interface (API) Research](https://github.com/bounswe/bounswe2024group12/wiki/Application-Programming-Interface-(API)-Research)
-* [Repository Research](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research)
-* [Useful Resources](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resources)
-
-## 🚀 Practice Project
-* [Requirements](https://github.com/bounswe/bounswe2024group12/wiki/Requirements)
-* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix)
-* [Project Plan](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan)
-* [Elicitation Questions](https://github.com/bounswe/bounswe2024group12/wiki/Elicitation-Questions)
-* [Scenarios](https://github.com/bounswe/bounswe2024group12/wiki/Scenarios)
-  * [Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-1)
-  * [Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-2)
-  * [Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-3)
-  * [Scenario 4](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-4)
-  * [Scenario 5](https://github.com/bounswe/bounswe2024group12/wiki/Scenario-5)
-* [Mockups](https://github.com/bounswe/bounswe2024group12/wiki/Mockups)
-* <strong>[Milestone Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-1)</strong>
-* [Use Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram)
-* [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams)
-* <strong>[Milestone Report 2](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-2)</strong>
-* <strong>[Milestone Report 3](https://github.com/bounswe/bounswe2024group12/wiki/Milestone-Report-3)</strong>
 
 ## 📝 General Meeting Notes
-* [Meeting #10 ‐ 15.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%2310-%E2%80%90-15.05.2024)
-* [Meeting #9 ‐ 08.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%239-%E2%80%90-08.05.2024)
-* [Meeting #8 ‐ 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%238-%E2%80%90-17.04.2024)
-* [Feedback Meeting - 17.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Feedback-Meeting-%E2%80%90-17.04.2024)
-* [Meeting #7 ‐ 27.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%237-%E2%80%90-27.03.2024)
-* [Meeting #6 ‐ 22.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%236-%E2%80%90-22.03.2024)
-* [Customer Meeting ‐ 17.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Customer-Meeting-%E2%80%90-17.03.2024)
-* [Extra Meeting ‐ 15.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Extra-Meeting-%E2%80%90-15.03.2024)
-* [Meeting #5 ‐ 13.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%235-%E2%80%90-13.03.2024)
-* [Meeting #4 ‐ 06.03.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%234-%E2%80%90-06.03.2024)
-* [Meeting #3 ‐ 28.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%233-%E2%80%90-28.02.2024)
-* [Meeting #2 ‐ 21.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-21.02.2024)
-* [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-16.02.2024)
+
 
 ## 📝 Backend Meeting Notes
-* [Backend ‐ Meeting #1 ‐ 21.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Backend-%E2%80%90-Meeting-%231-%E2%80%90-21.04.2024)
 
 ## 📝 Frontend Meeting Notes
-* [Frontend ‐ Meeting #1 ‐ 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Frontend-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
 
 ## 📝 Mobile Meeting Notes
-* [Mobile - Meeting #2 - 14.05.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%232-%E2%80%90-14.05.2024)
-* [Mobile - Meeting #1 - 20.04.2024](https://github.com/bounswe/bounswe2024group12/wiki/Mobile-%E2%80%90-Meeting-%231-%E2%80%90-20.04.2024)
 
 ## 🎓 Who We Are
-* [Ahmet Bayir](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir)
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
-* [Asya Su Sen](./Asya-Su-Sen)
 * [Arda Yalcindag](./Arda%20Yalcindag)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
-* [Mehmet Batuhan Cok](https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok) 
 * [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
 * [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
 * [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
 * [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
+* Ozan Kaymak (Personal Wiki page will be added shortly.)
 
 ## 📂 Templates
 * [Issue Template](https://github.com/bounswe/bounswe2024group12/wiki/Issue-Template)
