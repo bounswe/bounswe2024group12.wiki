@@ -4,7 +4,7 @@
 Stay tuned!
 
 ## 💬 Communication Plan
-Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan](./Communication%20Plan) page._
+Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the Communication Plan page in the upcoming days._
 
 ## 🔎 Research
 
@@ -22,10 +22,10 @@ Communication will take place through a series of online and face-to-face meetin
 * [Arda Yalcindag](./Arda%20Yalcindag)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
 * [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
+* Ozan Kaymak (Personal Wiki page will be added shortly.)
 * [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
 * [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
 * [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
-* Ozan Kaymak (Personal Wiki page will be added shortly.)
 
 ## 📂 Templates
 * [Issue Template](https://github.com/bounswe/bounswe2024group12/wiki/Issue-Template)
