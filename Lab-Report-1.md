@@ -30,7 +30,7 @@ In this lab session, Group 12 focused on establishing team communication, organi
 
 7. **Project Role Division:**
    - Preliminary role divisions were discussed, with team members being assigned to backend, frontend, and mobile development. This is still a draft for now:
-     - **Backend Team**: Işıl Su Karakuzu, Yusuf
+     - **Backend Team**: Işıl Su, Yusuf
      - **Frontend Team**: Ahmet Fırat, Soner, Taha
      - **Mobile Team**: Arda, Orhan, Ozan
    - These roles will help define each member’s responsibilities as we move forward.
