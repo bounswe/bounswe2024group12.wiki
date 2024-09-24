@@ -1,4 +1,4 @@
-**Lab Report for Group 12 (24.09.2024)**  
+**Lab Report 1 (24.09.2024)**  
 *Prepared by Işıl Su Karakuzu*
 
 ---
