@@ -1,5 +1,9 @@
 🏠 [Home](https://github.com/bounswe/bounswe2024group12/wiki)
 ---
+
+<details>
+<summary>CMPE351</summary>
+
 - [Communication Plan](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
 
 🔎 Research
@@ -81,3 +85,5 @@
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group12/wiki/Personal-Page-Template)
 - [Repository Research Template](https://github.com/bounswe/bounswe2024group12/wiki/Repository-Research-Template)
 - [Useful Resource Template](https://github.com/bounswe/bounswe2024group12/wiki/Useful-Resource-Template)
+
+</details>
