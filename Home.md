@@ -22,7 +22,7 @@ Communication will take place through a series of online and face-to-face meetin
 * [Arda Yalcindag](./Arda%20Yalcindag)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
 * [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
-* Ozan Kaymak (Personal Wiki page will be added shortly.)
+* [Ozan Kaymak](https://github.com/bounswe/bounswe2024group12/wiki/Ozan-Kaymak)
 * [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
 * [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
 * [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
