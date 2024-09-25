@@ -5,6 +5,9 @@
 ---
 - [Lab Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-1)
 
+📝 General Meeting Notes
+---
+- [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-25.09.2024)
 
 <details>
 <summary>CMPE351</summary>
