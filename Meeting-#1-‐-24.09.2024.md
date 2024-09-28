@@ -1,6 +1,6 @@
 Meeting Details
 ---
-- 📆 Date: 25.09.2024
+- 📆 Date: 24.09.2024
 - ⌛ Duration: 15.00 - 17.00
 - 📍 Location/Platform: Face-to-face in BM B5
 - 📝 Note-taker: Arda Yalcindag
