@@ -25,7 +25,8 @@ Hi there! I'm Ozan, a fifth year CMPE/MATH double major student in Bogazici Univ
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending to the group meeting. | Meeting | 60 min | 105 min |
-| Updating my personal page. | Wiki | NA | 5 min |
+| Updating my personal page. | Wiki | NA | 10 min |
+| Domain research: Chess. | Research | NA | 60 min |
 
 </details>
 
