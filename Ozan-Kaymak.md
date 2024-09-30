@@ -13,6 +13,20 @@ Hi there! I'm Ozan, a fifth year CMPE/MATH double major student in Bogazici Univ
 * [GitHub](https://github.com/ozankaymak)
 * [LinkedIn](https://www.linkedin.com/in/ozankaymak/)
 
-# Weekly Effort
+# Weekly Effort Table
 
-I am a new member of this group, so no effort for now, except creating this personal page.
+<details>
+<summary>Weekly Effort Table for CMPE451</summary>
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 60 min | 105 min |
+| Updating my personal page. | Wiki | NA | 5 min |
+
+</details>
+
+</details>
