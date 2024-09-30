@@ -7,14 +7,35 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 * Python
 * Java
 * C/C++
+* Spring Framework
+* React
 
 # Contact
 
-* Mail: [yusufaygun2905@icloud.com](mailto:yusufaygun2905@icloud.com)
+* Mail: [yusuf.aygun1@std.bogazici.edu.tr](mailto:yusuf.aygun1@std.bogazici.edu.tr)
 * [GitHub](https://github.com/yusufaygun)
 * [LinkedIn](www.linkedin.com/in/yusuf-aygün-a6a114241)
 
-# Weekly Effort
+# Weekly Effort Table
+
+<details>
+<summary>Weekly Effort Table for CMPE451</summary>
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending to the group meeting. | Meeting | 60 min | 105 min |
+| Updating my personal page. | Wiki | NA | 10 min |
+
+</details>
+
+</details>
+
+<details>
+<summary>Weekly Effort Table for CMPE352</summary>
 
 <details>
 <summary>Week 1</summary>
@@ -189,5 +210,6 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Updating weekly effort page | Wiki | - | 60 min |
 
 
+</details>
 </details>
 
