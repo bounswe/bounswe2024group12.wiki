@@ -1,5 +1,6 @@
 🏠 [Home](https://github.com/bounswe/bounswe2024group12/wiki)
 ---
+- [Communication Plan for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan-for-CMPE451)
 
 🔬 Lab Reports
 ---
@@ -13,7 +14,7 @@
 <details>
 <summary>CMPE351</summary>
 
-- [Communication Plan for 351](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
+- [Communication Plan for CMPE352](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan-for-CMPE352)
 
 🔎 Research
 ---
