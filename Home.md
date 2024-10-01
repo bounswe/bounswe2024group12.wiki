@@ -6,16 +6,13 @@ Stay tuned!
 ## 💬 Communication Plan
 Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the Communication Plan page in the upcoming days._
 
-## 🔎 Research
+## 🔬 Lab Reports
+* [Lab Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-1)
 
-## 📝 General Meeting Notes
-- [Meeting #1 ‐ 16.02.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-25.09.2024)
+## 📝 Online Meeting Notes
 
-## 📝 Backend Meeting Notes
-
-## 📝 Frontend Meeting Notes
-
-## 📝 Mobile Meeting Notes
+* [Meeting #1 ‐ 24.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-24.09.2024)
+* [Meeting #2 ‐ 26.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-26.09.2024)
 
 ## 👥 Who We Are
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
