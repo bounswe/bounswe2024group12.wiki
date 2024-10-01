@@ -18,6 +18,29 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 # Weekly Effort
 
 <details>
+<summary>CMPE 451</summary>
+<br>
+
+<details>
+<summary>Week 1</summary>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|------------|------------|
+| Attending to the group meeting | Meeting |60 min| 60 min |
+| Archiving old project and deleting unnecessary branches | Github | NA| 20 minutes |
+| Opening, closing and checking completeness of issues. | Issues |-| 10 minutes |
+| Updating Personal Page | Documentation | NA | 15 minutes|
+
+</details>
+
+</details>
+
+---
+
+<details>
+<summary>CMPE 352</summary>
+<br>
+<details>
 <summary>Week 1</summary>
 <br>
 
@@ -210,5 +233,7 @@ I've done two internship in the field of AI, as a Machine Learning Engineer Inte
 | Off-meeting discussion with team members on Discord and WhatsApp | Discussion | - | 240 min |
 | Discussion with team members under GitHub issues | Discussion | - | 60 min |
 | Attending the group meeting | Meeting | 60 min | 90 min |
+</details>
+
 </details>
 
