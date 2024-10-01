@@ -13,7 +13,7 @@
 - [Meeting #2 ‐ 26.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-26.09.2024)
 
 <details>
-<summary>CMPE351</summary>
+<summary>CMPE352</summary>
 
 - [Communication Plan for CMPE352](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan-for-CMPE352)
 
