@@ -4,7 +4,7 @@
 Stay tuned!
 
 ## 💬 Communication Plan
-Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the Communication Plan page in the upcoming days._
+Communication will take place through a series of online and face-to-face meetings, scheduled on specific dates. In addition to scheduled online and face-to-face meetings, written communication will occur on various platforms to suit different occasions. _Learn more on the [Communication Plan for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan-for-CMPE451) page._
 
 ## 🔬 Lab Reports
 * [Lab Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-1)
