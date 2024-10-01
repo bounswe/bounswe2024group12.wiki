@@ -17,15 +17,20 @@ Communication will take place through a series of online and face-to-face meetin
 
 ## 📝 Mobile Meeting Notes
 
-## 🎓 Who We Are
+## 👥 Who We Are
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
-* [Arda Yalcindag](./Arda%20Yalcindag)
 * [Isil Su Karakuzu](https://github.com/bounswe/bounswe2024group12/wiki/Isil-Su-Karakuzu)
 * [Orhan Unuvar](https://github.com/bounswe/bounswe2024group12/wiki/Orhan-Unuvar)
 * [Ozan Kaymak](https://github.com/bounswe/bounswe2024group12/wiki/Ozan-Kaymak)
 * [Soner Kuyar](https://github.com/bounswe/bounswe2024group12/wiki/Soner-Kuyar)
-* [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
 * [Yusuf Aygun](https://github.com/bounswe/bounswe2024group12/wiki/Yusuf-Aygun)
+
+## 🎓 Previous Members
+* [Ahmet Bayir](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Bayir)
+* [Arda Yalcindag](https://github.com/bounswe/bounswe2024group12/wiki/Arda-Yalcindag)
+* [Asya Su Sen](https://github.com/bounswe/bounswe2024group12/wiki/Asya-Su-Sen)
+* [Mehmet Batuhan Cok](https://github.com/bounswe/bounswe2024group12/wiki/Mehmet-Batuhan-Cok)
+* [Taha Ensar Kukul](https://github.com/bounswe/bounswe2024group12/wiki/Taha-Ensar-Kukul)
 
 ## 📂 Templates
 * [Issue Template](https://github.com/bounswe/bounswe2024group12/wiki/Issue-Template)
