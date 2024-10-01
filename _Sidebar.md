@@ -5,7 +5,7 @@
 ---
 - [Lab Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-1)
 
-📝 General Meeting Notes
+📝 Online Meeting Notes
 ---
 - [Meeting #1 ‐ 24.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-24.09.2024)
 - [Meeting #2 ‐ 26.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-26.09.2024)
@@ -13,7 +13,7 @@
 <details>
 <summary>CMPE351</summary>
 
-- [Communication Plan](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
+- [Communication Plan for 351](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan)
 
 🔎 Research
 ---
