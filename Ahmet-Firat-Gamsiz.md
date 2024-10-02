@@ -1,6 +1,6 @@
 # About Me
-<img align="right" src="https://avatars.githubusercontent.com/u/69598652?v=4" width="100" height="100" title="Obviously, this is not me. This is my Github pfp and it is an AI generated David Bowie picture but I like it pretty much.">
-Hello there! I am a junior computer engineering student at Bogazici University. My main interest of domain is machine learning. I am currently working at CoLoRs Lab as research assistant.
+<img align="right" src="https://avatars.githubusercontent.com/u/69598652?v=4" width="100" height="100" title="anime me">
+Hello there! I am a junior computer engineering student at Bogazici University. I am mainly interested in large language models and vision language models. I am currently working at CoLoRs Lab as a research assistant.
 
 # Programming Languages
 
@@ -17,8 +17,25 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 * [GitHub](https://github.com/ahmetfirat23)
 * [LinkedIn](https://www.linkedin.com/in/firatgam/)
 
-# Weekly Effort
+# Weekly Effort Table
+<details>
+<summary>Weekly Effort Table for CMPE451</summary>
+<br>
+<details>
+<summary>Week 1</summary>
+<br>
 
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Reading meeting notes to catch up with team | Meeting | 30 min | 30 min |
+
+I was abroad the first week, doing my internship so I couldn't attend the team activities. 
+
+</details>
+</details>
+<details>
+<summary>Weekly Effort Table for CMPE352</summary>
+<br>
 <details>
 <summary>Week 1</summary>
 <br>
@@ -197,3 +214,4 @@ Hello there! I am a junior computer engineering student at Bogazici University. 
 | I coordinated the team. | | | |
 
 <br></details>
+</details>
