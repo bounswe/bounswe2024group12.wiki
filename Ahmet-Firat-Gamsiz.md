@@ -1,6 +1,6 @@
 # About Me
 <img align="right" src="https://avatars.githubusercontent.com/u/69598652?v=4" width="100" height="100" title="anime me">
-Hello there! I am a junior computer engineering student at Bogazici University. I am mainly interested in large language models and vision language models. I am currently working at CoLoRs Lab as a research assistant.
+Hello there! I am a senior computer engineering student at Bogazici University. I am mainly interested in large language models and vision language models. I am currently working at CoLoRs Lab as a research assistant.
 
 # Programming Languages
 
