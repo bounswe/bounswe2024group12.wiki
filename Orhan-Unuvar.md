@@ -17,6 +17,36 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 # Weekly Effort
 
 <details>
+<summary>Weekly Effort Table for CMPE451</summary>
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Attending the group meeting | Meeting | 60 min | 105 min |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Updating my personal page | Wiki | - | 15 min |
+
+</details>
+
+</details>
+
+<details>
+<summary>Weekly Effort Table for CMPE352</summary>
+
+<details>
 <summary>Week 1 (12.02-18.02)</summary>
 <br>
 
@@ -201,5 +231,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 | Fixing the game page in the mobile application | Implementation | - | 240 min |
 | Implementing the review creation and edit card in the mobile application | Implementation | - | 240 min |
 | Getting an SSL certificate and adding it to our Nginx configuration in the DigitalOcean server | Deployment | - | 240 min |
+
+</details>
 
 </details>
