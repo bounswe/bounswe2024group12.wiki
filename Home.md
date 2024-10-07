@@ -14,6 +14,7 @@ Communication will take place through a series of online and face-to-face meetin
 
 * [Meeting #1 ‐ 24.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%231-%E2%80%90-24.09.2024)
 * [Meeting #2 ‐ 26.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-26.09.2024)
+* [Meeting #3 - 01.10.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%233-%E2%80%90-01.10.2024)
 
 ## 👥 Who We Are
 * [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
