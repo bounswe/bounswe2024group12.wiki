@@ -10,9 +10,9 @@
 
 ## Goals
 
-* Alex wants to learn more about different chess openings and review popular strategies.
+* Alex wants to learn more about different chess openings.
 
-* He wants to share his insights with the community.
+* He wants to review insights from other users of the community.
 
 ## Pre-conditions
 
@@ -23,11 +23,11 @@
 
 1.  Alex navigates to the `appName` website and clicks on `Sign Up`, he creates a new account by providing his email, setting a password, and choosing a username.
 
-2. Alex is successfully signed up and redirected to the homepage where he sees the game of the day and popular openings.
+2. Alex is successfully signed up and redirected to the homepage where he sees a login button. He clicks on `Login` and enter his credentials.
 
-3. Alex returns to the main menu and clicks on `Openings`. He sees a list of popular openings and clicks on the Sicilian Defense to learn more. The page loads with a detailed explanation, including variations, strategies, and community-contributed insights on the Sicilian Defense. 
+3. After logging in, Alex clicks on `Openings` from navigation bar. He sees a list of popular openings and clicks on the Sicilian Defense to learn more. 
 
-4. Inspired, Alex decides to share his own thoughts about the Sicilian Defense. He navigates to the `Create Post` button, writes about his experiences, and attaches a diagram of a recent game where he used this opening.
+4. The page loads with a detailed explanation, including variations, strategies, and community-contributed insights on the Sicilian Defense. Alex reviews several posts from other users about Sicilian Defense.  
 
 5. After a productive session, Alex decides to log out. He clicks on his profile icon and selects `Log Out`, Alex is securely logged out of his account and redirected to the homepage. The homepage now displays the login screen, indicating he has logged out successfully.
 
