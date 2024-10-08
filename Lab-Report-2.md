@@ -5,7 +5,6 @@
 ---
 
 **Introduction**
-
 In this meeting, our group discussed the design and features for a chess community platform. We talked about things like game replays, user interaction, and how to store game data. The goal is to create a fun platform for chess players to connect and share content.
 
 ---
