@@ -1,3 +1,5 @@
+*will be edited after requirements and mockups finalized
+
 ## Persona
 
 ***Name***: Alex Kane
