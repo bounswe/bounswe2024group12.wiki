@@ -17,7 +17,7 @@
 ---
 - [User Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-1)
 - [User Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-2)
-- [User Scenario 3]()
+- [User Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-3)
 - [User Scenario 4]()
 - [User Scenario 5]()
 
