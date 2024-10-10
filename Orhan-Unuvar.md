@@ -20,7 +20,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 <summary>Weekly Effort Table for CMPE451</summary>
 
 <details>
-<summary>Week 1</summary>
+<summary>Week 1 (23.09-29.09)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
@@ -31,13 +31,25 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 </details>
 
 <details>
-<summary>Week 2</summary>
+<summary>Week 2 (30.09-06.10)</summary>
 <br>
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending the lab | Meeting | 120 min | 120 min |
 | Updating my personal page | Wiki | - | 15 min |
+
+</details>
+
+<details>
+<summary>Week 3 (07.10-13.10)</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Updating my personal page | Wiki | - | 15 min |
+| Writing the initial login and home page for the mobile app | Development | 120 min | 180 min |
 
 </details>
 
