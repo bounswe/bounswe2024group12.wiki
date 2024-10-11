@@ -50,6 +50,7 @@ Hi! I'm Orhan. I'm a senior computer engineering student at Bogazici University.
 | Attending the lab | Meeting | 120 min | 120 min |
 | Updating my personal page | Wiki | - | 15 min |
 | Writing the initial login and home page for the mobile app | Development | 120 min | 180 min |
+| Writing the requirements document | Requirements | 60 min | 45 min |
 
 </details>
 
