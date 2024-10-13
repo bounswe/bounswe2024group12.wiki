@@ -56,6 +56,7 @@ I was abroad the first week, doing my internship so I couldn't attend the team a
 | Revising and commenting on requirements | Requirements | 120 min | 120 min |
 | Researching UI frameworks | Research | 30 min | 60 min |
 | Initializing home page | Development | 60 min | 60 min |
+| Post functions | Development | 60 min | 60 min |
 </details>
 </details>
 <details>
