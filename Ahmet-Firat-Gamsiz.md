@@ -54,6 +54,8 @@ I was abroad the first week, doing my internship so I couldn't attend the team a
 | Attending the lab | Meeting | 120 min | 120 min |
 | Attending frontend meeting, frontend initialization | Meeting, Development | 120 min | 100 min |
 | Revising and commenting on requirements | Requirements | 120 min | 120 min |
+| Researching UI frameworks | Research | 30 min | 60 min |
+| Initializing home page | Development | 60 min | 60 min |
 </details>
 </details>
 <details>
