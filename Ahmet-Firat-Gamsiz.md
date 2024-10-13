@@ -32,6 +32,29 @@ Hello there! I am a senior computer engineering student at Bogazici University. 
 I was abroad the first week, doing my internship so I couldn't attend the team activities. 
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Taking meeting notes | Meeting | - | - |
+| Formatting and uploading meeting notes | Wiki | 30 min | 30 min |
+| Updating personal page | Wiki | 15 min | 20 min |
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Attending frontend meeting, frontend initialization | Meeting, Development | 120 min | 100 min |
+| Revising and commenting on requirements | Requirements | 120 min | 120 min |
+</details>
 </details>
 <details>
 <summary>Weekly Effort Table for CMPE352</summary>
