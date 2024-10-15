@@ -30,8 +30,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the backend-project|| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Implementing endpoint and detailed logic for Login-Signup| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Wikidata API endpoints implementation for game properties | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Wikidata API endpoints implementation for search and game of day| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Wikidata API endpoints implementations | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Adding Swagger for API endpoints | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
@@ -43,7 +42,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Initalizing the mobile-project| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Designing Login-SignUp page| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Implementing main screen design | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Implementing game screen design| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Implementing archive screen design| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Implementing fundamental components and text styles | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Design additional pages/widgets | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Deployment                                |     |     |     |     |     |     |     |     |     |     |
