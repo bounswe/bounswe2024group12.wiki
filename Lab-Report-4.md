@@ -27,13 +27,13 @@ This week, our team made further progress in the design and the development of t
 ### 2. User and Post Services
 - The team is working on creating user authentication and post services for posting functionalities.
 - The endpoints for these services will be specified by **16.10.2024**.
+- Soner worked on backend deployment.
 
 ### 3. Diagram Development
 - We discussed different user types (such as "Rookie") and their abilities, which will be reflected in our system's diagrams.
 - Sequence Diagram: Işıl and Ozan worked on **sequence diagrams**.
 - Class Diagram: Yusuf was responsible for **class diagrams**, while Ahmet Fırat, and Orhan focused on **requirements** documentation.
 - Use Case Diagram: Ahmet Fırat and Orhan will work on the **use case diagrams**.
-- Soner worked on backend deployment.
 
 ## Discussions
 
