@@ -19,10 +19,10 @@ This week, our team made further progress in the design and the development of t
 - First steps were made to connect the login page to the database for retrieving posts.
 - We also began working on mockups for the **Login Page**, **Signup Page**, **Home Page**, and a basic **Chessboard Display**.
 
-## Tasks in Progress
+## During the Lab
 
 ### 1. Finalizing FEN Display and Image Previews
-- Before a user submits a post, we plan to implement a preview of the chessboard in FEN format and an option to upload images.
+- Concluded "Before a user submits a post, we plan to implement a preview of the chessboard in FEN format and an option to upload images."
 
 ### 2. User and Post Services
 - The team is working on creating user authentication and post services for posting functionalities.
@@ -30,8 +30,10 @@ This week, our team made further progress in the design and the development of t
 
 ### 3. Diagram Development
 - We discussed different user types (such as "Rookie") and their abilities, which will be reflected in our system's diagrams.
-- Assignments were made: Işıl and Ozan worked on **sequence diagrams**, while Soner handled backend deployment.
-- Yusuf was responsible for **class diagrams**, while Ahmet Fırat, and Orhan focused on **requirements** documentation.
+- Sequence Diagram: Işıl and Ozan worked on **sequence diagrams**.
+- Class Diagram: Yusuf was responsible for **class diagrams**, while Ahmet Fırat, and Orhan focused on **requirements** documentation.
+- Use Case Diagram: Ahmet Fırat and Orhan will work on the **use case diagrams**.
+- Soner worked on backend deployment.
 
 ## Discussions
 
