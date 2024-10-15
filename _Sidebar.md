@@ -22,6 +22,13 @@
 - [User Scenario 4](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-4)
 - [User Scenario 5 - not exist]()
 
+📑 UML Diagrams
+---
+- [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram-%E2%80%90-451)
+- [Use-Case Diagram]()
+- [Sequence Diagrams]()
+
+
 🎓 Who We Are
 ---
 - [Ahmet Firat Gamsiz](https://github.com/bounswe/bounswe2024group12/wiki/Ahmet-Firat-Gamsiz)
