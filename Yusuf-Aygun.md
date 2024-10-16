@@ -27,8 +27,46 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
-| Attending to the group meeting. | Meeting | 60 min | 105 min |
-| Updating my personal page. | Wiki | NA | 10 min |
+| Attending the lab | Meeting | 120 min | 120 min |
+| Attending to the group meeting | Meeting | 60 min | 105 min |
+| Updating my personal page | Wiki | NA | 10 min |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Writing 2 user scenarios | Wiki | 40 min | 40 min |
+| Researching about Django and backend development | Research | 100 min | 100 min |
+| Researching about Swagger | Research | 60 min | 60 min |
+| Initializing Swagger integration to backend | Documentation | 30 min | 30 min |
+
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+
 
 </details>
 
@@ -47,7 +85,6 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Learning the Git and GitHub | Research | 100 min |100 min |
 | Setting up a personal page | Wiki | 15 min |30 min |
 | Researching and reporting about a repository | Research | 60 min | 90 min |
-
 
 
 </details>
