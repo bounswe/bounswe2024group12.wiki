@@ -58,6 +58,28 @@ I was abroad the first week, doing my internship so I couldn't attend the team a
 | Initializing home page | Development | 60 min | 60 min |
 | Post functions | Development | 60 min | 60 min |
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the lab | Meeting | 120 min | 120 min |
+| Implementing chess rendering | Development | 120 min | 180 min |
+| Refining Post functions | Development | 60 min | 60 min |
+</details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Attending the presentation | Meeting | 10 min | ? min |
+| Implementing post feed | Developmnet | 120 min | 180 min |
+</details>
+
 </details>
 <details>
 <summary>Weekly Effort Table for CMPE352</summary>
