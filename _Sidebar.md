@@ -2,7 +2,7 @@
 ---
 - [Communication Plan for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan-for-CMPE451)
 -  [Responsibility Assignment Matrix(RAM) for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix-CMPE451)
-- [Requirements Document for CMPE 451](https://github.com/bounswe/bounswe2024group12/wiki/Requirements-Document)
+- [Requirements Document for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Requirements-Document-for-CMPE451)
 
 🔬 Lab Reports
 ---
