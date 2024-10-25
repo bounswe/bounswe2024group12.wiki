@@ -18,8 +18,9 @@
 - [Meeting #2 ‐ 26.09.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%232-%E2%80%90-26.09.2024)
 - [Meeting #3 - 01.10.2024](https://github.com/bounswe/bounswe2024group12/wiki/Meeting-%233-%E2%80%90-01.10.2024)
 
-📹 User Scenarios
+📹 User Scenarios and Mockups
 ---
+- [Mockups](https://github.com/bounswe/bounswe2024group12/wiki/Mockups-%E2%80%90-CMPE451)
 - [User Scenario 1](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-1)
 - [User Scenario 2](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-2)
 - [User Scenario 3](https://github.com/bounswe/bounswe2024group12/wiki/User-Scenario-3)
