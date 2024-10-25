@@ -29,7 +29,7 @@
 📑 UML Diagrams
 ---
 - [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram-%E2%80%90-451)
-- [Use-Case Diagram]()
+- [Use-Case Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Use-Case-Diagram-%E2%80%90-451)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams-%E2%80%90-CMPE451)
 
 
