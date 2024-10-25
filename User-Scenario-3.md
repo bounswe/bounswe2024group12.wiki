@@ -30,11 +30,22 @@
 
 4. After finalizing her post, Sarah clicks the “Publish” button at the bottom of the page. Her post is published to the ChessHub community and appears on the homepage and within the “Openings” section under “Queen's Gambit.” Sarah receives a confirmation message that her post is successfully published, and she sees it appear on the homepage feed.
 
-5. Sarah starts receiving notifications about comments and likes on her post. She reads through the comments, responding to users who have questions and thanking those who congratulate her. The engagement from other users encourages Sarah to keep contributing to the platform. She can also follow users who provided particularly insightful comments and save any useful feedback for future reference. Sarah’s post garners positive engagement, and she connects with other chess enthusiasts who share her passion for the Queen’s Gambit.
+5. Sarah starts receiving comments and likes on her post. She reads through the comments, responding to users who have questions and thanking those who congratulate her. The engagement from other users encourages Sarah to keep contributing to the platform. She can also follow users who provided particularly insightful comments and save any useful feedback for future reference. Sarah’s post garners positive engagement, and she connects with other chess enthusiasts who share her passion for the Queen’s Gambit.
 
 6. After interacting with the community, Sarah decides to log out. She clicks on her profile icon and selects “Log Out.” Sarah is securely logged out of her account and redirected to the ChessHub homepage. The login screen appears, confirming that Sarah has successfully logged out of her account.
 
 ## Acceptance Criteria
+
+* 1.1.1.2 Registered users shall be able to log in using email and password.
+* 1.1.1.3 Registered users shall be able to securely log out of their accounts.
+* 1.1.4.1.1 Specialist users shall be able to create posts.
+* 1.1.4.1.2 The platform shall support text, images, FEN notation, and PGN notation inside posts.
+* 1.1.4.1.3 Users shall be able to add tags to categorize their posts.
+* 1.1.4.1.4 Posts shall be commentable by specialist users.
+* 1.1.4.1.6 Like/Dislike functionality shall be available for all registered users.
+* 1.1.4.1.7 A main feed shall display posts from the entire site.
+* 1.1.3.1 Registered users shall be able to follow or unfollow other registered users.
+* 1.1.2.2 Forum rating shall accumulate based on user interactions such as posts, likes, puzzle upvotes, and comments.
 
 ## Mockups
 
