@@ -8,6 +8,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 - 👀 Reviewer - Who reviews the task.
 - ⬜ Not Contributed - Who shows no contribution to task.
 
+
 ## Initials
 
 
@@ -22,16 +23,14 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 
 | Task                                  | AFG | ISK | OK | OU  | SK  | YA  |
 |---------------------------------------|-----|-----|-----|-----|-----|-----|
-| Domain Analysis & Requirements Elicitation | ⬜ | 🎯  | ⬜  | ⬜  | ✅  | ⬜  | 
-| Requirements Specification            | ⬜  | 🎯  | ✅  | ⬜  | ⬜  | ⬜  | ✅   |
-| Create RAM table                      | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Writing and conducting user scenarios according to requirements | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Writing the Milestone 1 report | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Requirements Specification            | ⬜  | ⬜    | ⬜    | ⬜  | ⬜  | ⬜  |  ⬜  |
+| Create an extensive Project Plan(RAM, Roadmap,Github Projects, Milestones) | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
+| Writing and conducting user scenarios according to requirements | ⬜  |⬜ | ⬜ | ⬜   | ✅  | ⬜  | 
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
-| Initalizing the backend-project|| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Implementing endpoint and detailed logic for Login-Signup| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Wikidata API endpoints implementations | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Adding Swagger for API endpoints | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Initalizing backend-db with Django-Mysql |⬜ | ⬜  |⬜ | ⬜ | ⬜   | 🎯  | 👀 | 
+| Implementing Authentication and Login-Signup-Healthcheck endpoints| ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
+| Implementing Posts(create, get, list) endpoints| ⬜  |⬜ | ⬜ | ⬜   | 👀 | ⬜  | 
+| Adding Swagger for API endpoints | ⬜  |⬜ | ⬜ | ⬜   | ✅ 👀| ⬜  | 
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Designing Login-SignUp page| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
@@ -46,9 +45,12 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Implementing fundamental components and text styles | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Design additional pages/widgets | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Deployment                                |     |     |     |     |     |     |     |     |     |     |
-| Creating Docker Files | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Deploying app on DigitalOcean | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Writing the Milestone 2 report | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Creating Docker Files for Backend and Database | ⬜  |⬜ | ⬜ | ⬜   | 🎯  | ⬜  | 
+| Creating Docker File for Frontend | ⬜  |⬜ | ⬜ | ⬜   |  ⬜  | ⬜  |
+| Deploying Backend app on DigitalOcean | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
+| Deploying Frontend app on DigitalOcean | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
+| Configuring Host Machine configurations(Firewalls, CORS, SSL) | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
+| Writing the Milestone 1 report | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
                   
 
 
