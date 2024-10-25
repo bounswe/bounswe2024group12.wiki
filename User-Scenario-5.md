@@ -1,4 +1,4 @@
-*will be edited after requirements and mockups finalized
+*will be edited after mockups finalized
 
 ## Persona
 
