@@ -32,11 +32,11 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Implementing Posts(create, get, list) endpoints| ⬜  |⬜ | ⬜ | ⬜   | 👀 | ⬜  | 
 | Adding Swagger for API endpoints | ⬜  |⬜ | ⬜ | ⬜   | ✅ 👀| ⬜  | 
 | Frontend                              |     |     |     |     |     |     |     |     |     |     |
-| Initalizing the frontend-project, setting a theme, and arranging file structure| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Designing Login-SignUp page| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Adding Functionality to Login-Signup Page| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Design Main Page| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
-| Adding Functionality to Main Page| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Initalizing the frontend-project, setting a theme, and arranging file structure| ✅  |🎯 | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Designing Login-SignUp page| 👀  |🎯 | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Adding Functionality to Login-Signup Page| 👀  |🎯 | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Design Main Page| 🎯  |👀 | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Adding Functionality to Main Page| 🎯  |👀 | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Mobile                                |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the mobile-project| ⬜  |⬜ | ✅ | ⬜   | ⬜ | ⬜  | 
 | Designing Login-SignUp page| ⬜  |⬜ | ✅ | ⬜   | ⬜ | ⬜  | 
