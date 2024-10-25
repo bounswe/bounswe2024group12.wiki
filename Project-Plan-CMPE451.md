@@ -3,6 +3,9 @@
 We've done our project schedule through [Github Projects Roadmap](https://github.com/orgs/bounswe/projects/83/views/4).
 - Visitors can also see the Major activities detail and minor activities by inspecting the issues in this page.
 
+## Communication Plan
+[Communication Plan](https://github.com/bounswe/bounswe2024group12/wiki/Communication-Plan-for-CMPE451)
+
 ## Major activities 
 ---
 ### 1. Researching and Planning
