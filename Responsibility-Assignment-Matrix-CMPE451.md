@@ -27,7 +27,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Create an extensive Project Plan(RAM, Roadmap,Github Projects, Milestones) | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
 | Writing and conducting user scenarios according to requirements | ⬜  |⬜ | ⬜ | ⬜   | ✅  | ⬜  | 
 | Backend                               |     |     |     |     |     |     |     |     |     |     |
-| Initalizing backend-db with Django-Mysql |⬜ | ⬜  |⬜ | ⬜ | ⬜   | 🎯  | 👀 | 
+| Initalizing backend-db with Django-Mysql |⬜ | ⬜  |⬜ | ⬜ |  🎯  | 👀 | 
 | Implementing Authentication and Login-Signup-Healthcheck endpoints| ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
 | Implementing Posts(create, get, list) endpoints| ⬜  |⬜ | ⬜ | ⬜   | 👀 | ⬜  | 
 | Adding Swagger for API endpoints | ⬜  |⬜ | ⬜ | ⬜   | ✅ 👀| ⬜  | 
