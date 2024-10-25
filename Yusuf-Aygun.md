@@ -66,11 +66,34 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Task | Type | Estimated Time | Time Taken |
 |------|------|----------------|------------|
 | Attending the lab | Meeting | 120 min | 120 min |
+| Adding Swagger to backend without errors| Documentation | 45 min | 45 min |
+| Defining Posts app endpoints | Development | 120 min | 180 min |
+| Implementing Posts app logic | Development | 180 min | 200 min |
+
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Type | Estimated Time | Time Taken |
+|------|------|----------------|------------|
+| Fixing endpoints and adding some enhancements | Development | 120 min | 120 min |
+| Attending the presentation | Meeting | 15 min | 25 min |
+| Creating class diagram | Wiki | 30 min | 45 min |
+| Creating scenario 5 and fixing scenarios 1 and 3 | Wiki | 60 min | 60 min |
+| Editing my personal page | Wiki | 15 min | 20 min |
+
 
 
 </details>
 
 </details>
+
+
+***
+
 
 <details>
 <summary>Weekly Effort Table for CMPE352</summary>
