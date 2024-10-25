@@ -40,7 +40,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Mobile                                |     |     |     |     |     |     |     |     |     |     |
 | Initalizing the mobile-project| ⬜  |⬜ | ✅ | ⬜   | ⬜ | ⬜  | 
 | Designing Login-SignUp page| ⬜  |⬜ | ✅ | ⬜   | ⬜ | ⬜  | 
-| Implementing main screen design | ⬜  |✅ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Implementing main screen design | ⬜  |⬜| ✅ | ⬜   | ⬜ | ⬜  | 
 | Implementing archive screen design| ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Implementing fundamental components and text styles | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
 | Design additional pages/widgets | ⬜  |⬜ | ✅ | ⬜   | ⬜ | ⬜  | 
