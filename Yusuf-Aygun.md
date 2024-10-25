@@ -84,6 +84,8 @@ Hi, I am Yusuf, a junior computer engineering student at Bogazici University. Cu
 | Creating class diagram | Wiki | 30 min | 45 min |
 | Creating scenario 5 and fixing scenarios 1 and 3 | Wiki | 60 min | 60 min |
 | Editing my personal page | Wiki | 15 min | 20 min |
+| Contrubuting Milestone Report | Documentation | 60 min | 60 min |
+
 
 
 
