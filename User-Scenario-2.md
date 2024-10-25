@@ -36,8 +36,20 @@ In his childhood, Ediz learned how to play chess from his grandfather, Hacı Ahm
 
 
 ## Acceptance Criteria
-
-
+* 1.1.4.2.3.3 Users (including guests) shall be able to view tournament information, including year, place, and other details, on the tournament page.
+* 1.1.4.2.3.1 Users (including guests) shall be able to access a list of games played in a tournament from the tournament page.
+* 1.1.5.1.1 Users (including guests) shall be able to perform full-text searches across all content types, including tournaments and player names, to find specific tournaments or players.
+* 1.1.5.1.3 The search bar shall provide real-time autocomplete suggestions and relevant search prompts to assist users in finding tournaments and players.
+* 1.1.4.2.2.1 Users (including guests) shall be able to jump from a player’s profile to the games he/she has played.
+* 1.1.4.2.2.2 Users (including guests) shall be able to jump from a player’s profile to tournaments he/she has participated in.
+* 1.1.4.2.1.3 Users (including guests) shall be able to explore games using a visually animated chess board that allows replaying each move of the match.
+* 1.1.4.2.1.5 At every board position during game replay, users (including guests) shall be able to see several other games that reached the same position.
+* 1.1.4.2.1.6 Users (including guests) shall be able to read comments under each board position of the game to see discussions and insights from other users.
+* 1.1.4.2.3.2 Users (including guests) shall be able to jump from a tournament page to the profiles of players who participated in it.
+* 1.1.4.2.1.2 Users (including guests) shall be able to jump from a game to the tournament in which it was played.
+* 2.1.1 The application shall feature an intuitive user interface with clear navigation paths, allowing users (including guests) to easily explore content without requiring account registration.
+* 1.1.5.1.4 Search results shall be categorized by content type (e.g., tournaments, players, games) to facilitate easy navigation for users (including guests).
+* 2.2.1 The application shall be accessible via various web browsers, ensuring that users like Hacı Ahmet İlyas can access the platform regardless of their browser choice.
 
 ## Mockups
 
