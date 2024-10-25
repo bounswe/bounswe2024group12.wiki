@@ -50,7 +50,7 @@ This page contains Group 12's Responsibility Assignment Matrix with five differe
 | Deploying Backend app on DigitalOcean | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
 | Deploying Frontend app on DigitalOcean | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
 | Configuring Host Machine configurations(Firewalls, CORS, SSL) | ⬜  |⬜ | ⬜ | ⬜   | 🎯 | ⬜  | 
-| Writing the Milestone 1 report | ⬜  |⬜ | ⬜ | ⬜   | ⬜ | ⬜  | 
+| Writing the Milestone 1 report | ⬜  |⬜ | ⬜ | ⬜   | ✅ | ⬜  | 
                   
 
 
