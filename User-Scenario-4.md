@@ -40,8 +40,8 @@
 
 
 ## Acceptance Criteria
-	•	1.1.1.1 Users shall be able to sign up by providing email, username, and password.
-	•	1.1.1.7 Email addresses shall be verified for account activation; users shall receive a confirmation email and must click on a link to verify their account.
+* 1.1.1.1 Users shall be able to sign up by providing email, username, and password.
+* 1.1.1.7 Email addresses shall be verified for account activation; users shall receive a confirmation email and must click on a link to verify their account.
 * 1.1.1.2 Registered users shall be able to log in using email and password.
 * 1.1.1.3 Registered users shall be able to securely log out of their accounts.
 * (New Requirement Needed) Upon logging in, users shall be taken to their personal page or profile dashboard.
