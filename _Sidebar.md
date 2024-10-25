@@ -30,7 +30,7 @@
 ---
 - [Class Diagram](https://github.com/bounswe/bounswe2024group12/wiki/Class-Diagram-%E2%80%90-451)
 - [Use-Case Diagram]()
-- [Sequence Diagrams]()
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2024group12/wiki/Sequence-Diagrams-%E2%80%90-CMPE451)
 
 
 🎓 Who We Are
