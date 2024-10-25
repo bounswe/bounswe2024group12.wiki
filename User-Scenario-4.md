@@ -40,10 +40,21 @@
 
 
 ## Acceptance Criteria
-
-* The user can successfully sign up with a username, email, and password.
-* The user can confirm their email and log in to the website.
-* The user can add a favorite chess opening and player to their profile.
+	•	1.1.1.1 Users shall be able to sign up by providing email, username, and password.
+	•	1.1.1.7 Email addresses shall be verified for account activation; users shall receive a confirmation email and must click on a link to verify their account.
+* 1.1.1.2 Registered users shall be able to log in using email and password.
+* 1.1.1.3 Registered users shall be able to securely log out of their accounts.
+* (New Requirement Needed) Upon logging in, users shall be taken to their personal page or profile dashboard.
+* (New Requirement Needed) Users shall be able to add favorite chess openings to their personal profile.
+* (New Requirement Needed) Users shall be able to add favorite players to their personal profile.
+*1.1.4.2.2.3 Players’ information shall be listed (name, age, nationality, etc.), allowing users to view details about players like Magnus Carlsen.
+*1.1.4.2.3.1 Users shall be able to jump from a tournament to games played in it, enabling them to follow upcoming tournaments and watch games.
+* 1.1.4.3.1 Users shall be able to play puzzles available on the platform.
+* (New Requirement Needed) Users shall be able to read and post comments on puzzles to engage with the community.
+* 2.1.1 The application shall feature an intuitive user interface with clear navigation paths and interactive elements, allowing users to easily find features like adding favorite openings and players.
+* 2.1.2 Users shall be able to easily find and access all essential features and functionalities, such as puzzles and tournament information.
+* 1.1.5.1.1 The platform shall support full-text search capabilities, allowing users to search for players like Magnus Carlsen and tournaments they are participating in.
+* 1.1.5.1.3 The search bar should provide real-time autocomplete suggestions and relevant search prompts to assist users in finding players and tournaments.
 
 ## Mockups
 
