@@ -1,5 +1,3 @@
-# Web Annotation Data Model (WADM) Documentation
-
 ## 1. Purpose and Benefits
 
 **Purpose**: The Web Annotation Data Model (WADM) provides a structured, standardized way to attach comments to various types of content within our project, including specific chess moves, posts, games, players, and tournaments. By using WADM, we ensure that each comment is accurately linked to its relevant content, making discussions clear and organized.
