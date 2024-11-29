@@ -4,7 +4,7 @@
 -  [Responsibility Assignment Matrix(RAM) for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Responsibility-Assignment-Matrix-CMPE451)
 - [Requirements Document for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Requirements-Document-for-CMPE451)
 - [Project Plan for CMPE451](https://github.com/bounswe/bounswe2024group12/wiki/Project-Plan-CMPE451)
-
+- [Web Annotation Data Model (WADM) Documentation](https://github.com/bounswe/bounswe2024group12/wiki/Web-Annotation-Data-Model-(WADM)-Documentation)
 
 🔬 Lab Reports
 ---
