@@ -11,6 +11,8 @@
 - [Lab Report 1](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-1)
 - [Lab Report 2](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-2)
 - [Lab Report 3](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-3)
+- [Lab Report 4](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-4)
+- [Lab Report 9](https://github.com/bounswe/bounswe2024group12/wiki/Lab-Report-9)
 
 📝 Online Meeting Notes
 ---
