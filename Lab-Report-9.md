@@ -9,7 +9,7 @@ For mobile, a user logs in and searches the archive for one of Carlsen's games. 
 
 That evening, they return to make a post about the saved game. They go to their profile, find the game in their bookmarks/likes, and open it in the analysis board. They copy a position from the game, go to the feed to make a new post, and tag it with "Tactics."
 
-The frontend flow starts with someone seeing this post while browsing their feed. The "Tactics" tag catches their interest, so they click it to see related posts. During this part, we'll showcase the new annotation system. The user can click through to see other games containing the same tactical pattern in a given position. After picking one of these games, they explore alternative moves and can input their own suggested variation - either a single move or a sequence. Finally, they select a move and add their annotation to it.
+The frontend flow starts with someone seeing this post while browsing their feed. The "Tactics" tag catches their interest, so they click it to see related posts. The user selects one post they want to object to and can input their own suggested variation - either a single move or a sequence. They search for a specific game to ensure they remember the sequence correctly. The user can click through to see other games containing the same tactical pattern in a given position. After picking one of these games, they explore alternative moves. Then, the user wants to explore more games in that tournament and clicks on the name. They click on another game. Finally, they select a move and add their annotation to it.
 
 This walkthrough covers the key features: analysis tools, content sharing, community interaction, and finding tactical patterns across different games.
 
