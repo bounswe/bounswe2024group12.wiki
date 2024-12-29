@@ -71,4 +71,74 @@ Hi there! I'm Ozan, a fifth year CMPE/MATH double major student in Bogazici Univ
 
 </details>
 
+<details>
+<summary>Week 6</summary>
+N/A
+
+</details>
+
+<details>
+<summary>Week 7</summary>
+
+Absent due to health reasons.
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+
+Absent due to health reasons.
+
+</details>
+
+<details>
+<summary>Week 9</summary>
+
+| Task                             | Type      | Estimated Time | Time Taken |
+|---------------------------------- |-----------|----------------|------------|
+| Working on the Mobile App  | Implementation  | N/A         | 8 hrs     |
+| Attending to the group meeting.        | Meeting      | 120 min   | 120 min     |
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+
+| Task                             | Type      | Estimated Time | Time Taken |
+|---------------------------------- |-----------|----------------|------------|
+| Working on the Mobile App  | Implementation  | N/A         | 8 hrs     |
+| Attending to the group presentation.        | Presentation      | N/A   | 60 min     |
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+
+| Task                             | Type      | Estimated Time | Time Taken |
+|---------------------------------- |-----------|----------------|------------|
+| Working on the Mobile App  | Implementation  | N/A         | 4 hrs     |
+| Attending to the group meeting.        | Meeting      | 120 min   | 120 min     |
+
+</details>
+
+<details>
+<summary>Week 12</summary>
+
+| Task                             | Type      | Estimated Time | Time Taken |
+|---------------------------------- |-----------|----------------|------------|
+| Working on the Mobile App  | Implementation  | N/A         | 4 hrs     |
+| Attending to the group meeting.        | Meeting      | 120 min   | 120 min     |
+
+</details>
+
+<details>
+<summary>Week 13</summary>
+
+| Task                             | Type      | Estimated Time | Time Taken |
+|---------------------------------- |-----------|----------------|------------|
+| Working on the Mobile App  | Implementation  | N/A         | 10 hrs     |
+| Attending to the group presentation.        | Meeting      | N/A   | 90 min     |
+
+</details>
+
 </details>
